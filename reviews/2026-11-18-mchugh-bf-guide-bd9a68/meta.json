@@ -9,5 +9,16 @@
   "post_id": "new (draft, not pasted)",
   "sha256": "54a1f6afb37cebb5a0e5697b889b8446aceab8e7f50b1ac52d21e6502832cdec",
   "created": "2026-11-18",
-  "status": "tested"
+  "status": "tested",
+  "paste": {
+    "status_note": "Example data from the 11/18 draft. This post still needs its Year-End rewording and Sean's approval before any paste.",
+    "post_title": "Is Black Friday a Good Time to Buy a Jeep, Ram or Dodge in Zanesville?",
+    "slug": "black-friday-jeep-ram-dodge-zanesville-oh",
+    "publish_date": "2026-11-17 (re-date if pasted later)",
+    "expected_url": "https://www.mchughdodgejeep.com/blog/black-friday-jeep-ram-dodge-zanesville-oh",
+    "category": "Jeep Dealer, Ram Dealer or Dodge Dealer",
+    "meta_title": "Black Friday Jeep, Ram & Dodge Guide | McHugh Zanesville",
+    "meta_description": "Is Black Friday a good time to buy a Jeep, Ram or Dodge? What to line up before you visit McHugh in Zanesville, OH, and where to find current offers.",
+    "image_alt": "Green Ram 1500 pickup by a red barn, red Jeep Wrangler on a fall creek trail, and Dodge Durango SUVs in a brick alley"
+  }
 }
