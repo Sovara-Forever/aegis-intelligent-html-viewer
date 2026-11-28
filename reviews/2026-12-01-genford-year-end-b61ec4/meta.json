@@ -1,0 +1,48 @@
+{
+  "slug": "2026-12-01-genford-year-end-b61ec4",
+  "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+  "title": "Gen Ford Year-End post: Roush, Super Duty and your financing plan",
+  "store": "genford",
+  "store_label": "Generations Ford",
+  "cms": "Dealer.com",
+  "cms_rules": "dealer-com",
+  "post_id": "new (draft, not pasted)",
+  "sha256": "b61ec4ffd798d3683971d2ff2fb0edc23dd7126fb25d25aef5604a1ceb4ca9e7",
+  "created": "2026-11-28",
+  "status": "draft",
+  "paste": {
+    "status_note": "Draft for Sean's review. Publish on or after Tuesday, December 1, 2026 (Black Friday offers end Nov 30). If the publish date changes, the URL and JSON-LD dates must change too.",
+    "post_title": "Ford Year-End in Hurricane, WV: Roush Trucks, Super Duty and Your Financing Plan",
+    "publish_date": "2026-12-01",
+    "expected_url": "https://www.generationsford.com/blog/2026/december/1/ford-year-end-in-hurricane-wv-roush-trucks-super-duty-and-your-financing-plan.htm",
+    "category": "New Inventory",
+    "meta_title": "Ford Year-End Guide: Roush & Super Duty | Generations Ford",
+    "meta_description": "Ford year-end at Generations Ford in Hurricane, WV: West Virginia's only Roush dealer, Super Duty Section 179 before Dec 31, and a December financing plan.",
+    "meta_keywords": "ford year end sales event hurricane wv, end of year car deals wv, roush trucks for sale west virginia, roush f-150 dealer wv, ford super duty section 179, ford dealer charleston wv, ford dealer huntington wv",
+    "og_title": "Ford Year-End in Hurricane, WV: Roush, Super Duty, Financing",
+    "og_description": "West Virginia's only Roush dealer, Super Duty Section 179 before Dec 31, and a 3-step December financing plan at Generations Ford.",
+    "excerpt": "Black Friday is over. Here is how to finish 2026 in the right Ford at Generations Ford in Hurricane, WV: Roush trucks you will not find anywhere else in West Virginia, Super Duty before the Dec 31 Section 179 date, and a three-step December financing plan.",
+    "faq": [
+      {
+        "q": "Does Generations Ford sell Roush Performance trucks?",
+        "a": "Yes. Generations Ford in Hurricane is West Virginia's only authorized Ford Roush Performance dealer. On November 28, 2026, our Roush inventory page listed three trucks: one Roush F-150 and two Roush F-250 Super Duty builds. Check the Roush inventory page for what is on the lot today."
+      },
+      {
+        "q": "What warranty comes with a 2026 Roush F-150?",
+        "a": "Roush backs every 2026 Roush F-150 with its own 3-year / 36,000-mile limited warranty. Ask us how it works alongside the Ford factory warranty on the truck you pick."
+      },
+      {
+        "q": "Do I need to take delivery of a Super Duty by December 31 for 2026 Section 179?",
+        "a": "For the 2026 tax year, the truck has to be bought and placed in service in your business during 2026. The 2026 Section 179 limit is $2,560,000, and it starts to phase out above $4,090,000 of qualifying purchases. This is general information, not tax advice; confirm your situation with a CPA."
+      },
+      {
+        "q": "What are Ford's December offers at Generations Ford?",
+        "a": "Ford's Black Friday programs ended Monday, November 30, 2026. Ford updates its retail programs during the year, so check our New Vehicle Specials page or call (304) 562-3315 for the programs on the truck you want before you drive over."
+      },
+      {
+        "q": "Can I start my financing before I visit?",
+        "a": "Yes. Start the online finance application, and our finance team will finish the numbers on the vehicle you choose. Financing is subject to credit approval."
+      }
+    ]
+  }
+}
