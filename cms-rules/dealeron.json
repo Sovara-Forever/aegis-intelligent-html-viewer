@@ -1,11 +1,54 @@
 {
   "id": "dealeron",
   "label": "DealerOn",
-  "cms_notes": "Proprietary CMS with strict HTML sanitizing. H2 in content sections locks to the viewport on scroll (known DealerOn bug): use H3 for sub-headers. No tables. No divs.",
-  "forbidden_tags": ["h1","script","style","iframe","html","head","body","table","div"],
-  "h2_float_risk": true,
-  "h2_float_warning": "Replace ALL h2 with h3 in content blocks.",
+  "cms_notes": "DealerOn CMS. The post title prints as the H1, so the body starts at H2. Verified 2026-11-28 on a live Moses post (P-005): divs, inline styles and H2s are kept. The old 'H2 locks to the viewport on scroll' bug is NOT confirmed: keep H2s and check the live page on scroll. Tables not tested yet.",
+  "forbidden_tags": [
+    "h1",
+    "script",
+    "style",
+    "iframe",
+    "html",
+    "head",
+    "body"
+  ],
+  "h2_float_risk": "unverified",
   "json_ld_in_cms": false,
-  "render_rules": { "wpautop": false, "wptexturize": [], "strip_json_ld": true, "strip_css": [], "flag_tags": ["h2","table","div"] },
-  "stores": {}
+  "render_rules": {
+    "wpautop": false,
+    "wptexturize": [],
+    "strip_json_ld": true,
+    "strip_css": [],
+    "flag_tags": [
+      "table"
+    ]
+  },
+  "stores": {},
+  "allowed_tags": [
+    "p",
+    "h2",
+    "h3",
+    "h4",
+    "ul",
+    "ol",
+    "li",
+    "a",
+    "strong",
+    "em",
+    "small",
+    "div",
+    "span"
+  ],
+  "verified": {
+    "date": "2026-11-28",
+    "by": "Alpha (Treg/Firecrawl P-005)",
+    "pages": [
+      "Moses blog (58 divs, 139 inline styles, 4 H2)",
+      "McHugh A-023"
+    ],
+    "unverified": [
+      "JSON-LD in body",
+      "tables",
+      "H2 scroll behavior"
+    ]
+  }
 }

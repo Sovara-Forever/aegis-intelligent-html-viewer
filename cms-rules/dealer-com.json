@@ -1,12 +1,53 @@
 {
   "id": "dealer_com",
   "label": "Dealer.com",
-  "cms_notes": "Dealer.com (Cox Automotive) WYSIWYG with limited HTML. Strips divs.",
-  "allowed_tags": ["p","h2","h3","ul","li","a"],
-  "forbidden_tags": ["h1","script","style","iframe","html","head","body","div","table"],
-  "h2_float_risk": true,
-  "json_ld_in_cms": false,
-  "output_hint": "Stick to p, h2, h3, ul, li, a only. Test preview after paste.",
-  "render_rules": { "wpautop": false, "wptexturize": [], "strip_json_ld": true, "strip_css": [], "flag_tags": ["div","table"] },
-  "stores": {}
+  "cms_notes": "Dealer.com (Cox Automotive). The platform prints the H1; body starts at H2. Desktop and Mobile content fields. Verified 2026-11-27: divs and our JSON-LD are kept (Holman A-004, Gen Ford A-038). SmartBlog also injects its own Article schema with the wrong domain (holmanbuickgmc.com): ticket A-041.",
+  "allowed_tags": [
+    "p",
+    "h2",
+    "h3",
+    "h4",
+    "ul",
+    "ol",
+    "li",
+    "a",
+    "strong",
+    "em",
+    "small",
+    "div",
+    "span"
+  ],
+  "forbidden_tags": [
+    "h1",
+    "script",
+    "style",
+    "iframe",
+    "html",
+    "head",
+    "body"
+  ],
+  "h2_float_risk": false,
+  "json_ld_in_cms": true,
+  "output_hint": "Fill both Desktop and Mobile fields. Check the live page for SmartBlog's extra Article schema.",
+  "render_rules": {
+    "wpautop": false,
+    "wptexturize": [],
+    "strip_json_ld": false,
+    "strip_css": [],
+    "flag_tags": [
+      "table"
+    ]
+  },
+  "stores": {},
+  "verified": {
+    "date": "2026-11-27",
+    "by": "Alpha (built-in browser)",
+    "pages": [
+      "Holman A-004",
+      "Gen Ford A-038"
+    ],
+    "unverified": [
+      "tables"
+    ]
+  }
 }
