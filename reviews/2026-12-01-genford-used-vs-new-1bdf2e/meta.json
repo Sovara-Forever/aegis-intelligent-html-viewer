@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-01-genford-used-vs-new-1bdf2e",
+  "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+  "title": "Gen Ford Memorial Day page refactor: used vs new at year-end",
+  "store": "genford",
+  "store_label": "Generations Ford",
+  "cms": "Dealer.com",
+  "cms_rules": "dealer-com",
+  "post_id": "existing page /memorial-day-car-deals-the-pre-owned-guide-generations-ford.htm",
+  "sha256": "1bdf2e642458754f4f239657a17c22b8257a8a3782d4a35531363316e0ef809f",
+  "created": "2026-11-29",
+  "status": "draft",
+  "paste": {
+    "status_note": "Replace the body of the EXISTING page (keep the URL until Dealer.com support answers the rename/301 ticket). Paste on or after Tue Dec 1, 2026, after the Year-End post is live, because this page links to it. Delete the old article block fully: the old body carries its own H1, which makes 2 H1s.",
+    "post_title": "Used vs New Ford at Year-End: Compare the Loan, Not the Sticker",
+    "expected_url": "https://www.generationsford.com/memorial-day-car-deals-the-pre-owned-guide-generations-ford.htm",
+    "category": "Pre-Owned / Financing",
+    "meta_title": "Used vs New Ford at Year-End | Generations Ford Hurricane WV",
+    "meta_description": "Used or new Ford at year-end in Hurricane, WV? Used-car loans averaged 10.6% APR vs 7.0% new in Q3 2026. Compare both payments at Generations Ford.",
+    "meta_keywords": "used vs new car year end, end of the year car deals wv, used car interest rates 2026, ford blue advantage gold certified hurricane wv, certified pre-owned ford charleston wv, ford dealer huntington wv",
+    "og_title": "Used vs New Ford at Year-End: Compare the Loan",
+    "og_description": "Used-car loans averaged 10.6% APR vs 7.0% new in Q3 2026. Compare both payments side by side at Generations Ford in Hurricane, WV.",
+    "excerpt": "A lower sticker can still cost more per month. Compare used and new Ford payments side by side at year-end, with Q3 2026 rate data and Ford Blue Advantage coverage.",
+    "faq": [
+      {
+        "q": "Is the end of the year a good time to buy a used car?",
+        "a": "It can be, if you compare the full loan and not the sticker. In the third quarter of 2026, Edmunds reported an average APR of 10.6% on used-car loans and 7.0% on new-car loans. That rate gap can close much of the price gap, so ask for both payments side by side before you choose."
+      },
+      {
+        "q": "Should I buy a used or new Ford at year-end?",
+        "a": "Start with the rate you qualify for. If a new Ford comes with a lower rate or a Ford program, the payment on a new truck can land close to a used one, with a full factory warranty. If you pay cash or qualify for a low used rate, used often costs less."
+      },
+      {
+        "q": "How much more interest does a used-car rate cost?",
+        "a": "On every $10,000 borrowed for 72 months, a 10.6% rate costs about $1,282 more in interest than a 7.0% rate. Multiply by the amount you plan to finance to see your own gap."
+      },
+      {
+        "q": "What comes with a Ford Blue Advantage Gold Certified used vehicle?",
+        "a": "Gold Certified Fords are up to six years old with fewer than 80,000 miles and pass a 172-point inspection. Each one comes with a 12-Month/12,000-Mile Comprehensive Limited Warranty and a 7-Year/100,000-Mile Powertrain Limited Warranty, whichever comes first."
+      },
+      {
+        "q": "Can I get pre-approved before I visit Generations Ford?",
+        "a": "Yes. Start the online finance application from home. Our finance team will show you the payment on the used vehicle and the new one you are weighing, on the same sheet. Financing is subject to credit approval."
+      }
+    ]
+  }
+}

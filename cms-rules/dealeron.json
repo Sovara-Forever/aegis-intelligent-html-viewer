@@ -52,6 +52,7 @@
     ]
   },
   "paste_steps": [
+    "Before pasting: the paste file must pass tools/paste_gate.py (starts with <div>, no doctype/html/head/body/title/meta/style/H1). Only files named *_PASTE-INTO-<CMS>.html are pasted; DO-NOT-PASTE_* files are previews.",
     "New blog post: paste the Post title into the Title field (DealerOn prints it as the H1; the body starts at H2).",
     "Set the slug and category; upload the featured image in its field and fill the alt text.",
     "Paste the Body in the HTML/source view, not the visual editor.",

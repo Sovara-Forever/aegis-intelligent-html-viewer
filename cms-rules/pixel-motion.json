@@ -39,7 +39,7 @@
     "wptexturize": [
       {
         "pattern": "(\\d)x(\\d)",
-        "replace": "$1×$2",
+        "replace": "$1\u00d7$2",
         "notes": "4x4 saves as 4&#215;4"
       }
     ],
@@ -92,6 +92,7 @@
     ]
   },
   "paste_steps": [
+    "Before pasting: the paste file must pass tools/paste_gate.py (starts with <div>, no doctype/html/head/body/title/meta/style/H1). Only files named *_PASTE-INTO-<CMS>.html are pasted; DO-NOT-PASTE_* files are previews.",
     "New post: paste the Post title into the title field (the theme does not print it; our body carries the H1).",
     "Set the Publish date before saving: it sets the /YYYY/MM/DD/ part of the URL. Match the JSON-LD dates.",
     "Set the slug.",

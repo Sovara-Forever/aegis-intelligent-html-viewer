@@ -21,6 +21,7 @@ Verification records live in the Carsignment Agency Ops Tracker (Data Pulls P-00
 | O-9 | (none) | **Pixel Motion paste is one line** (no newlines: wpautop turns them into `<br>`); wptexturize turns 4x4 into 4×4; pin color, font-size, font-weight and a ratio line-height inline because the theme forces div/p/li to #333 14px; the publish date sets the /YYYY/MM/DD/ URL; clear the PM cache after every update. | Live checks 11/27 to 11/28 |
 | O-10 | (none) | **No hedging words** in copy: real, honest, actually, usually, we found, we checked, no games, just. Use "Full", not "Real". | Sean's rule, 11/27 |
 | O-11 | (none) | **JSON-LD: never assume, always verify.** A scheduled check reviews Google's structured-data docs on the first workday of each month. | Approved 11/28 |
+| O-12 | (none) | **Paste gate on the delivered file.** Run tools/paste_gate.py on the exact file handed over, not its source. Paste files: *_PASTE-INTO-<CMS>.html. Previews: DO-NOT-PASTE_* or screenshots. | Approved 11/29 |
 
 Machine-readable versions of O-1, O-4, O-7, O-8 and O-9 are in `cms-rules/*.json`.
 

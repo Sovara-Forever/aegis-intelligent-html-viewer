@@ -51,6 +51,7 @@
     ]
   },
   "paste_steps": [
+    "Before pasting: the paste file must pass tools/paste_gate.py (starts with <div>, no doctype/html/head/body/title/meta/style/H1). Only files named *_PASTE-INTO-<CMS>.html are pasted; DO-NOT-PASTE_* files are previews.",
     "New SmartBlog post: paste the Post title into the Title field (Dealer.com prints it as the H1).",
     "Paste the Body into BOTH the Desktop and the Mobile content fields (source view).",
     "Set the slug, category, meta title and meta description.",
