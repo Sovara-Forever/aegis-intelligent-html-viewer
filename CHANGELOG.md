@@ -54,3 +54,7 @@ Evidence is logged in the Carsignment Agency Ops Tracker (Data Pulls P-001 to P-
 **Still unverified (tracked, not assumed):** DealerOn JSON-LD in body, DealerOn tables, the DealerOn H2 scroll behavior, Dealer.com tables.
 
 **Next (not in this change):** move the Paste Desk items (McHugh, Moses AutoMall, Generations Ford, plus GMB posts) into `reviews/`, and archive (not delete) a review once its live URL is on the tracker.
+
+## 2026-11-29 · PR #4 (for Val's review)
+- New review page reviews/2026-12-01-genford-used-vs-new-1bdf2e/: Gen Ford Memorial Day page refactored into an evergreen used-vs-new year-end guide (Dealer.com, existing URL kept).
+- reviews/index.json entry added. No kit or rule changes.
