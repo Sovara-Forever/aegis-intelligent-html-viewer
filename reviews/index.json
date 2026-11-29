@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-18",
+  "generated": "2026-11-28",
   "statuses": [
     "draft",
     "tested",
@@ -87,6 +87,16 @@
       "status": "tested",
       "side_by_side": false,
       "url": "https://sovara-forever.github.io/aegis-intelligent-html-viewer/reviews/2026-11-18-mchugh-bf-guide-bd9a68/"
+    },
+    {
+      "slug": "2026-12-01-genford-year-end-b61ec4",
+      "client": "Generations Ford",
+      "store": "genford",
+      "page_id": "new (publishes 12/1)",
+      "date": "2026-11-28",
+      "status": "draft",
+      "side_by_side": false,
+      "url": "https://sovara-forever.github.io/aegis-intelligent-html-viewer/reviews/2026-12-01-genford-year-end-b61ec4/"
     }
   ]
 }

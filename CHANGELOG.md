@@ -2,6 +2,18 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-11-28: Gen Ford Year-End post review page (Alpha, for Sean) — PR #3
+
+Branch `alpha/2026-11-28-genford-year-end`, built on PR #2 (merge #1, then #2, then this). Nothing deleted.
+
+| File | Change |
+|---|---|
+| `reviews/2026-12-01-genford-year-end-b61ec4/` | New review: `page.html` (Dealer.com body, SHA-256 b61ec4…), `meta.json` with a full `paste` block, `notes.md` with sources and open items, `index.html`. Status: draft. |
+| `reviews/index.json` | One new entry for the review above. |
+
+**Content rules met:** no H1 in body (Dealer.com prints the title), FAQs as H3 + P, no unit prices or stock numbers, no hedging words, JSON-LD @graph (BlogPosting, AutoDealer, FAQPage, BreadcrumbList).
+**Tested:** headless Chrome: SHA match, Paste panel with 21 copy buttons, no script errors, no sideways scroll at 390px or 900px.
+
 ## 2026-11-28: Paste panel on review pages (Alpha, for Sean) — PR #2
 
 Branch `alpha/2026-11-28-paste-panel`, built on top of PR #1 (merge PR #1 first). Nothing deleted.
