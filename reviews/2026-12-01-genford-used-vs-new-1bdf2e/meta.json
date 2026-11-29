@@ -7,11 +7,11 @@
   "cms": "Dealer.com",
   "cms_rules": "dealer-com",
   "post_id": "existing page /memorial-day-car-deals-the-pre-owned-guide-generations-ford.htm",
-  "sha256": "1bdf2e642458754f4f239657a17c22b8257a8a3782d4a35531363316e0ef809f",
+  "sha256": "c8f431c4cd86fb12dc647fc78bc45ba34b7c73378205b2b012647ac21974aaee",
   "created": "2026-11-29",
   "status": "draft",
   "paste": {
-    "status_note": "Replace the body of the EXISTING page (keep the URL until Dealer.com support answers the rename/301 ticket). Paste on or after Tue Dec 1, 2026, after the Year-End post is live, because this page links to it. Delete the old article block fully: the old body carries its own H1, which makes 2 H1s.",
+    "status_note": "Replace the body of the EXISTING page (keep the URL until Dealer.com support answers the rename/301 ticket). Paste on or after Tue Dec 1, 2026, after the Year-End post is live, because this page links to it. Sean changed the title field 11/29 (live). Delete the old article block fully: the old body carries its own H1, which makes 2 H1s.",
     "post_title": "Used vs New Ford at Year-End: Compare the Loan, Not the Sticker",
     "expected_url": "https://www.generationsford.com/memorial-day-car-deals-the-pre-owned-guide-generations-ford.htm",
     "category": "Pre-Owned / Financing",

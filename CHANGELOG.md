@@ -60,3 +60,4 @@ Evidence is logged in the Carsignment Agency Ops Tracker (Data Pulls P-001 to P-
 - reviews/index.json entry added. No kit or rule changes.
 - Paste gate (approved by Sean 11/29): tools/paste_gate.py; first step added to paste_steps in every cms-rules file; AGENT_RULES O-12. Reason: on 11/29 a full preview document (doctype, head, H1) was handed over in place of the body and Dealer.com's editor rejected it. Nothing was published.
 - Gate run on all review pages 11/29: legacy October Pixel Motion pages and the unpasted McHugh tires draft (A-024: 'actually', 'just' x2) fail the hedge-word check. Not retrofitted; fix A-024 before any paste.
+- Memorial Day review page: byline set to Jim Rider, Dealer Principal, per Sean 11/29 (matches the 11/23 BF post). SHA updated in meta.json.

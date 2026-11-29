@@ -18,8 +18,7 @@
 - Ford Blue Advantage: ford.com/used/about-certified (Gold 172-pt, 12M/12K comprehensive, 7Y/100K powertrain, up to 6 yrs/<80K mi; Blue 139-pt, 90-day/4,000-mi, up to 10 yrs/<100K mi)
 
 ## Still open
-- Jim's title: this page says Owner; the Year-End post says Dealer Principal. Pick one.
-- Phone: confirm (304) 562-3315 vs 757-2000.
+- Jim's title and phone: Dealer Principal, (304) 562-3315 (matches the live 11/23 BF post; Sean 11/29).
 - Page title field (prints the H1) still says Memorial Day: change it in the editor if allowed, else via the support ticket.
 - Rename + 301: Dealer.com support ticket (draft in Zoho).
 - CPO link: /used-inventory/certified-used-vehicles.htm not verified; Shop Pre-Owned uses /used-inventory/index.htm.
