@@ -1,5 +1,32 @@
-# AEGIS AGENT PROTOCOL — E-E-A-T CONTENT RULES FOR STELLANTIS DEALERSHIPS
-## Version 3.0 | Updated: March 2026 | Applies to: All Stellantis OEM Dealers
+# AEGIS AGENT PROTOCOL: E-E-A-T CONTENT RULES FOR STELLANTIS DEALERSHIPS
+## Version 3.1 | Updated: 2026-11-28 | Applies to: All Stellantis OEM Dealers
+
+---
+
+## v3.1 OVERRIDES: VERIFIED ON LIVE PAGES, NOVEMBER 2026 (READ FIRST)
+
+Where this section disagrees with v3.0 below, this section wins. Each override says how it was verified.
+Verification records live in the Carsignment Agency Ops Tracker (Data Pulls P-001 to P-005, Run Log 11/26 to 11/28).
+
+| # | v3.0 rule | v3.1 rule | Evidence |
+|---|---|---|---|
+| O-1 | Rule 1: no H1 in body | **Pixel Motion: our body carries exactly one H1 plus the breadcrumb.** The PM theme prints no post title. DealerOn and Dealer.com still print their own H1: no H1 in body there. | RC A-009 live 11/27 had no H1; fixed; A-001 and A-010 pass with 1 H1 (P-004) |
+| O-2 | Rule 2 / 3.4: prices with VIN allowed in articles | **Blogs carry no unit prices and no stock numbers.** Use dated ranges or averages of verified values ("on November 27, 2026, ... about $5,000 more in posted discounts") and link to the inventory page. Inventory and price pages are the exception. | Sean's rule, 11/27 |
+| O-3 | Rule 4: rtrvr attributes required | **Do not add rtrvr-ls / rtrvr-ro.** UNVERIFIED as a dealer retargeting requirement; they look like attributes injected by an AI browser extension. Remove them from new content. | No platform documentation found |
+| O-4 | Rule 5: no JSON-LD in body | **Per store, as verified:** Weekley (PM) keeps body JSON-LD; RC (PM) strips it (goes through Val); Dealer.com keeps it (Holman A-004, Gen Ford A-038) but SmartBlog adds its own Article schema with the wrong domain (ticket A-041); DealerOn: not yet tested. | Browser 11/27, P-004 |
+| O-5 | (none) | **One FAQPage per page.** On Pixel Motion the "FAQ Schema" box generates FAQPage JSON-LD, so FAQPage is never in our @graph there; supply the Q/A pairs for the box. FAQ rich results ended May 7, 2026; FAQPage stays for meaning only. | Google Search Central, PM admin screenshot |
+| O-6 | Part 5: FAQ questions as bold `<p>` | **FAQs are H3 question + P answer**, visible on the page, so they still work where JSON-LD can't be added. | Sean's rule, 11/27 |
+| O-7 | Rule 6: DealerOn H2 -> H3 | **Keep H2s on DealerOn.** A live Moses post keeps divs, inline styles and H2s. The scroll "float" bug is UNVERIFIED: check the live page on scroll. | P-005, 11/28 |
+| O-8 | Part 9: Dealer.com strips divs | **Dealer.com keeps divs and inline styles.** Fill both Desktop and Mobile fields. | Holman A-004, Gen Ford A-038 |
+| O-9 | (none) | **Pixel Motion paste is one line** (no newlines: wpautop turns them into `<br>`); wptexturize turns 4x4 into 4×4; pin color, font-size, font-weight and a ratio line-height inline because the theme forces div/p/li to #333 14px; the publish date sets the /YYYY/MM/DD/ URL; clear the PM cache after every update. | Live checks 11/27 to 11/28 |
+| O-10 | (none) | **No hedging words** in copy: real, honest, actually, usually, we found, we checked, no games, just. Use "Full", not "Real". | Sean's rule, 11/27 |
+| O-11 | (none) | **JSON-LD: never assume, always verify.** A scheduled check reviews Google's structured-data docs on the first workday of each month. | Approved 11/28 |
+
+Machine-readable versions of O-1, O-4, O-7, O-8 and O-9 are in `cms-rules/*.json`.
+
+---
+
+## v3.0 (MARCH 2026) FOLLOWS. KEPT FOR HISTORY; OVERRIDDEN WHERE NOTED ABOVE
 
 ---
 
