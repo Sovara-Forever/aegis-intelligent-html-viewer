@@ -50,5 +50,14 @@
       "tables",
       "H2 scroll behavior"
     ]
-  }
+  },
+  "paste_steps": [
+    "New blog post: paste the Post title into the Title field (DealerOn prints it as the H1; the body starts at H2).",
+    "Set the slug and category; upload the featured image in its field and fill the alt text.",
+    "Paste the Body in the HTML/source view, not the visual editor.",
+    "Fill the SEO meta title and meta description.",
+    "Save as Draft first. Preview: check H2s on scroll, divs and inline styles kept, links work.",
+    "View source on the Draft and search 'ld+json' to see whether our schema survived.",
+    "Publish after Sean's OK. Mark PASTED in the tracker."
+  ]
 }

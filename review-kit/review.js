@@ -51,6 +51,7 @@
     sec.querySelectorAll('iframe').forEach(f=>{f.srcdoc=wrap((f.dataset.k==='live'?A:B).body.innerHTML); if(f.dataset.w==='390'){f.style.width='390px';}});
   }
   document.body.dataset.sha=match?'match':'mismatch'; document.body.dataset.ready='1';
+  if(meta.paste){const ps=document.createElement('script');ps.src=base+'review-kit/paste.js';document.body.appendChild(ps);}
   function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
   function inl(t){return esc(t).replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>');}
   function mdToHtml(src){const out=[];let list=false,tbl=false,code=false;

@@ -49,5 +49,13 @@
     "unverified": [
       "tables"
     ]
-  }
+  },
+  "paste_steps": [
+    "New SmartBlog post: paste the Post title into the Title field (Dealer.com prints it as the H1).",
+    "Paste the Body into BOTH the Desktop and the Mobile content fields (source view).",
+    "Set the slug, category, meta title and meta description.",
+    "Save and preview desktop and mobile.",
+    "View source: our JSON-LD present, and note SmartBlog's own Article schema (ticket A-041).",
+    "Publish after Sean's OK. Mark PASTED in the tracker."
+  ]
 }

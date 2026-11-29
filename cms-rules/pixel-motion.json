@@ -90,5 +90,15 @@
       "RC A-009",
       "RC A-010"
     ]
-  }
+  },
+  "paste_steps": [
+    "New post: paste the Post title into the title field (the theme does not print it; our body carries the H1).",
+    "Set the Publish date before saving: it sets the /YYYY/MM/DD/ part of the URL. Match the JSON-LD dates.",
+    "Set the slug.",
+    "Add a Custom HTML block, Text tab only, and paste the Body as one line. Never use Visual mode.",
+    "Fill Meta Title, Meta Description, Meta Keywords, Facebook title and description, and the Excerpt.",
+    "Paste each FAQ question and answer into the 'FAQ Schema' box.",
+    "Save, then PM Clear Cache.",
+    "Open the live URL: one H1, breadcrumb, FAQs as headings, no line-break gaps. Mark PASTED in the tracker."
+  ]
 }

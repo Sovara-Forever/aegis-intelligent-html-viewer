@@ -2,6 +2,24 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-11-28: Paste panel on review pages (Alpha, for Sean) — PR #2
+
+Branch `alpha/2026-11-28-paste-panel`, built on top of PR #1 (merge PR #1 first). Nothing deleted.
+
+**Why:** the Drive "Paste Desk" had copy-ready fields but no preview; the repo review pages had preview, rules and feedback but no copy-ready fields. This puts both on one link per post.
+
+| File | Change |
+|---|---|
+| `review-kit/paste.js` | New. Reads `meta.json` → `paste` and shows, in paste order, each field with a Copy button and a length check (meta title 60, meta description 160, OG 60/160, excerpt 300, image alt 125, GBP 1,500). Copies the body exactly as it sits between the PASTE-BODY markers. FAQ pairs get their own copy buttons. |
+| `review-kit/review.js` | One line: loads `paste.js` only when `meta.json` has a `paste` block. Pages without it are unchanged. |
+| `cms-rules/*.json` | New `paste_steps` list per CMS (Pixel Motion, DealerOn, Dealer.com). A store can override with `stores.<store>.paste_steps`. |
+| `reviews/2026-11-18-mchugh-bf-guide-bd9a68/meta.json` | Example `paste` block (from the 11/18 draft) so the panel can be seen working. That post is still not approved. |
+
+**`meta.json` → `paste` fields (all optional; empty ones are hidden):**
+`post_title`, `slug`, `publish_date`, `expected_url`, `category`, `meta_title`, `meta_description`, `meta_keywords`, `og_title`, `og_description`, `excerpt`, `image_alt`, `gbp_post`, `faq` (list of `{q, a}`), `steps` (overrides the CMS steps), `status_note`.
+
+**Tested:** headless Chrome on the McHugh example: panel renders, 9 copy buttons, length checks shown, no script errors.
+
 ## 2026-11-28: CMS rules updated to verified live behavior (Alpha, for Sean)
 
 Branch `alpha/2026-11-28-verified-cms-rules`. Nothing here deletes files. Review pages are unchanged.
