@@ -1,0 +1,34 @@
+{
+  "slug": "2026-12-04-kbw-part3-00dd5e",
+  "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+  "title": "KBW Year-End Part 3 of 6: Winter Bathroom Remodeling: Tub-to-Shower & Vanity Guide",
+  "store": "kbw",
+  "store_label": "Kitchens By Woody's",
+  "cms": "WordPress (Divi + Rank Math)",
+  "cms_rules": "wordpress-divi",
+  "post_id": "new (not pasted)",
+  "sha256": "00dd5e0f158396dd2cc64a41a425dff809540d77771c8f248fa9557ec0b8ab49",
+  "created": "2026-11-30",
+  "status": "draft",
+  "paste": {
+    "status_note": "Owner-verify claims are highlighted in yellow (<mark>). The paste gate stays FAIL until each is confirmed (remove the <mark> tags) or the claim is cut. Open claims: 3 to 6 weeks (x2), 4-year workmanship warranty. Images already point to the KBW Media Library (checked 11/30).",
+    "post_title": "Reclaim Your Routine After Holiday Houseguests: A Winter Guide to Tub-to-Shower Conversions & Custom Vanities",
+    "slug": "winter-bathroom-remodel-tub-to-shower-guide",
+    "publish_date": "2026-12-04 8:30 AM ET (schedule)",
+    "expected_url": "https://kitchensbywoodys.com/winter-bathroom-remodel-tub-to-shower-guide/",
+    "category": "Bathroom Remodeling (not on the site yet: use 'kitchen remodeling' or General until an Admin adds it)",
+    "meta_title": "Winter Bathroom Remodeling: Tub-to-Shower & Vanity Guide",
+    "meta_description": "Hosted holiday guests with an outdated bath? Discover how a 3-to-6-week bathroom remodel, tub-to-shower conversion, and 4-year warranty refresh your home.",
+    "image_alt": "Contemporary walk-in shower and custom bathroom remodel in West Virginia by Kitchens By Woody's",
+    "excerpt": "Featured image = Image 1: https://kitchensbywoodys.com/wp-content/uploads/2025/10/Woodys-Mobile-edits-54.png | Image 2: https://kitchensbywoodys.com/wp-content/uploads/2023/01/master_2-242-800-650-100-c-640w-copy.webp (alt: Brandywine wood master bathroom vanity with double sinks and stone countertop by Kitchens By Woody's)",
+    "steps": [
+      "Before pasting: the paste file must pass tools/paste_gate.py --cms wordpress-divi (no doctype/head/body/H1, no REPLACE_WITH_IMAGE token, no open <mark data-claim> owner checks).",
+      "Posts > Add New. Paste the Post title into Add title (WordPress prints it as the H1).",
+      "Add a Custom HTML block (+ > Custom HTML) and paste the Body.",
+      "Post sidebar: set the URL slug, Category (use 'kitchen remodeling' or General until an Admin adds the series categories), Featured image = Image 1, Author if available.",
+      "Rank Math icon > Edit Snippet: paste the meta title and meta description.",
+      "Preview desktop and mobile: 1 H1, both images load, the Part X of 6 badge shows, /contact/ link works.",
+      "Publish (Parts 1-2) or Schedule at 8:30 AM for the listed date after Sean's OK. Mark PASTED in the tracker."
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "2026-11-30-kbw-part1-9ce002",
+  "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+  "title": "KBW Year-End Part 1 of 6: Why Year-End Is the Smartest Time to Plan a Kitchen Remodel",
+  "store": "kbw",
+  "store_label": "Kitchens By Woody's",
+  "cms": "WordPress (Divi + Rank Math)",
+  "cms_rules": "wordpress-divi",
+  "post_id": "new (not pasted)",
+  "sha256": "9ce002f94a9d314707bde1e3bf0164ab9fc166e39a7f93e48122767142ed9183",
+  "created": "2026-11-30",
+  "status": "draft",
+  "paste": {
+    "status_note": "Owner-verify claims are highlighted in yellow (<mark>). The paste gate stays FAIL until each is confirmed (remove the <mark> tags) or the claim is cut. Open claims: 8 in-house crews, 4-year workmanship warranty, Lifetime Product Warranties, up to 60% more storage. Images already point to the KBW Media Library (checked 11/30).",
+    "post_title": "Did Holiday Hosting Expose Your Kitchen\u2019s Flaws? Why Year-End Is the Smartest Time to Plan Your 2027 Remodel",
+    "slug": "year-end-kitchen-remodeling-guide-tri-state",
+    "publish_date": "2026-11-30 (publish)",
+    "expected_url": "https://kitchensbywoodys.com/year-end-kitchen-remodeling-guide-tri-state/",
+    "category": "Kitchen Remodeling (not on the site yet: use 'kitchen remodeling' or General until an Admin adds it)",
+    "meta_title": "Why Year-End Is the Smartest Time to Plan a Kitchen Remodel",
+    "meta_description": "Did Thanksgiving hosting expose your kitchen's flaws? Learn why planning your Huntington, WV, OH, or KY remodel in December locks in winter build schedules.",
+    "image_alt": "Completed open-concept kitchen remodel in Barboursville WV by Kitchens By Woody's",
+    "excerpt": "Featured image = Image 1: https://kitchensbywoodys.com/wp-content/uploads/2025/08/KBW-After.jpg | Image 2: https://kitchensbywoodys.com/wp-content/uploads/2022/11/traditional_kitchen_3-537-800-650-100-c-1920w.webp (alt: Traditional kitchen remodel with custom island seating and stone countertops by Kitchens By Woody's)",
+    "steps": [
+      "Before pasting: the paste file must pass tools/paste_gate.py --cms wordpress-divi (no doctype/head/body/H1, no REPLACE_WITH_IMAGE token, no open <mark data-claim> owner checks).",
+      "Posts > Add New. Paste the Post title into Add title (WordPress prints it as the H1).",
+      "Add a Custom HTML block (+ > Custom HTML) and paste the Body.",
+      "Post sidebar: set the URL slug, Category (use 'kitchen remodeling' or General until an Admin adds the series categories), Featured image = Image 1, Author if available.",
+      "Rank Math icon > Edit Snippet: paste the meta title and meta description.",
+      "Preview desktop and mobile: 1 H1, both images load, the Part X of 6 badge shows, /contact/ link works.",
+      "Publish (Parts 1-2) or Schedule at 8:30 AM for the listed date after Sean's OK. Mark PASTED in the tracker."
+    ]
+  }
+}
