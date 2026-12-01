@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-01-moses-used-trade-tax-a8fa99",
+  "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+  "title": "Moses A-007: Used Cars in Huntington, WV: Year-End Buying Guide and Your WV, KY and OH Trade-In Tax",
+  "store": "moses",
+  "store_label": "Moses AutoMall",
+  "cms": "DealerOn",
+  "cms_rules": "dealeron",
+  "post_id": "new (not pasted)",
+  "sha256": "a8fa99acd0c9720cf3611917dfa2158bf7956e5f13687dd01738ea4c58905ccd",
+  "created": "2026-11-30",
+  "status": "draft",
+  "paste": {
+    "status_note": "No offers in this post (all Moses specials ended 11/30); it links to the live specials pages instead. Publish all 3 Moses posts the same day: they link to each other. Paste gate PASS 11/30.",
+    "post_title": "Used Cars in Huntington, WV: Year-End Buying Guide and Your WV, KY and OH Trade-In Tax",
+    "slug": "used-cars-huntington-wv-trade-in-tax-wv-ky-oh",
+    "publish_date": "2026-12-01",
+    "expected_url": "https://www.mosesmeansmore.com/blog/used-cars-huntington-wv-trade-in-tax-wv-ky-oh",
+    "category": "Huntington Used Cars",
+    "meta_title": "Used Cars in Huntington, WV + Trade-In Tax | Moses AutoMall",
+    "meta_description": "Shopping used cars in Huntington, WV at year-end? How the West Virginia, Kentucky and Ohio vehicle taxes treat a trade-in, plus a 4-step used-car checklist.",
+    "meta_keywords": "used cars huntington wv, used vehicles in west virginia, wv car sales tax, kentucky car sales tax, ohio car sales tax, trade in tax credit",
+    "og_title": "Used Cars in Huntington, WV + Trade-In Tax | Moses AutoMall",
+    "og_description": "Shopping used cars in Huntington, WV at year-end? How the West Virginia, Kentucky and Ohio vehicle taxes treat a trade-in, plus a 4-step used-car checklist.",
+    "excerpt": "Shopping used cars in Huntington, WV at year-end? How the West Virginia, Kentucky and Ohio vehicle taxes treat a trade-in, plus a 4-step used-car checklist.",
+    "faq": [
+      {
+        "q": "How much is the car sales tax in West Virginia?",
+        "a": "West Virginia charges a 6% titling tax. With a trade-in, the tax is figured on the purchase price minus the trade-in, and the trade-in must be titled in West Virginia in your name. Manufacturer rebates are taxable."
+      },
+      {
+        "q": "Does Kentucky give a trade-in tax credit?",
+        "a": "Kentucky charges a 6% motor vehicle usage tax when you register the vehicle. On a used vehicle, a trade-in allowance can lower the taxable amount; on a new vehicle, the trade-in does not lower it. Your county clerk confirms the final figure."
+      },
+      {
+        "q": "Does Ohio tax the trade-in?",
+        "a": "Ohio subtracts the trade-in from the taxable price on a new vehicle bought from a licensed dealer, and you pay Ohio's state rate plus your county's rate where you title it. For a used purchase, confirm the trade-in treatment with your county title office before you sign."
+      },
+      {
+        "q": "Which state's tax do I pay if I buy in Huntington but live in Ohio or Kentucky?",
+        "a": "You pay your home state's tax where you title the vehicle. West Virginia does not charge its 6% titling tax to non-residents who title the vehicle in another state."
+      },
+      {
+        "q": "How do I see used inventory before I visit?",
+        "a": "Search used inventory on the Moses AutoMall site, or open Used Specials and Vehicles Under $20K. Each listing shows the price and the documentation fee; ask for the vehicle history report."
+      }
+    ],
+    "steps": [
+      "Before pasting: the paste file must pass tools/paste_gate.py (starts with <div>, no doctype/html/head/body/title/meta/style/H1). Only files named *_PASTE-INTO-<CMS>.html are pasted; DO-NOT-PASTE_* files are previews.",
+      "New blog post: paste the Post title into the Title field (DealerOn prints it as the H1; the body starts at H2).",
+      "Set the slug and category; upload the featured image in its field and fill the alt text.",
+      "Paste the Body in the HTML/source view, not the visual editor.",
+      "Fill the SEO meta title and meta description.",
+      "Save as Draft first. Preview: check H2s on scroll, divs and inline styles kept, links work.",
+      "View source on the Draft and search 'ld+json' to see whether our schema survived.",
+      "Publish after Sean's OK. Mark PASTED in the tracker."
+    ]
+  }
+}

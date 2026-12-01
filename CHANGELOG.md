@@ -67,3 +67,7 @@ Evidence is logged in the Carsignment Agency Ops Tracker (Data Pulls P-001 to P-
 - cms-rules/wordpress-divi.json: rules checked live 11/30 in wp-admin (Editor login): Custom HTML block, <style> allowed, H1 printed by WordPress, Editor cannot add categories, Rank Math prints #organization sitewide.
 - tools/paste_gate.py: new --cms wordpress-divi mode; all CMSs now fail on a REPLACE_WITH_IMAGE token or an open <mark data-claim> owner check; "real estate" no longer counts as a hedge word.
 - 6 review pages (Parts 1-6) with Paste panels. Each stays gate-FAIL until the owner confirms the highlighted claims.
+
+## 2026-11-30 · PR #6 (Moses year-end posts + client-tab Apps Script; for Val's review)
+- 3 Moses AutoMall review pages (A-065 year-end deals, A-007 used cars + WV/KY/OH trade-in tax, A-008 Section 179 trucks). No offers (all Moses specials ended 11/30). Topics from Treg/Serpstat pulls 11/30. Sonnet fact cross-check + Haiku mechanical check; fixes applied.
+- tools/apps-script/ClientTabRules.gs: Sheet rules Sean asked for (time stamps, cancelled clients, "call held" closes a request, client tabs from template, Halsey View client list, dropdown ranges). Installed by Sean in Extensions > Apps Script.
