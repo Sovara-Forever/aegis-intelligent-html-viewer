@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-01-moses-section-179-7e8a06",
+  "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+  "title": "Moses A-008: Section 179 Trucks Before December 31: A Year-End Guide for Huntington Business Owners",
+  "store": "moses",
+  "store_label": "Moses AutoMall",
+  "cms": "DealerOn",
+  "cms_rules": "dealeron",
+  "post_id": "new (not pasted)",
+  "sha256": "7e8a06ebe9e34baee8bb285bc38290115d68edb4bc7d2ebe73581163c2113ea6",
+  "created": "2026-11-30",
+  "status": "draft",
+  "paste": {
+    "status_note": "No offers in this post (all Moses specials ended 11/30); it links to the live specials pages instead. Publish all 3 Moses posts the same day: they link to each other. Paste gate PASS 11/30.",
+    "post_title": "Section 179 Trucks Before December 31: A Year-End Guide for Huntington Business Owners",
+    "slug": "section-179-trucks-before-december-31-huntington-wv",
+    "publish_date": "2026-12-01",
+    "expected_url": "https://www.mosesmeansmore.com/blog/section-179-trucks-before-december-31-huntington-wv",
+    "category": "Huntington New GMC Trucks",
+    "meta_title": "Section 179 Trucks Before Dec 31 | Moses AutoMall Huntington",
+    "meta_description": "Section 179 trucks before Dec 31: the 2026 limits, the $32,000 SUV cap and the 6-foot bed rule for GMC Sierra and work trucks at Moses AutoMall.",
+    "meta_keywords": "section 179 trucks, section 179 vehicles, section 179 deduction 2026, gmc year end deals, work truck huntington wv",
+    "og_title": "Section 179 Trucks Before Dec 31 | Moses AutoMall Huntington",
+    "og_description": "Section 179 trucks before Dec 31: the 2026 limits, the $32,000 SUV cap and the 6-foot bed rule for GMC Sierra and work trucks at Moses AutoMall.",
+    "excerpt": "Section 179 trucks before Dec 31: the 2026 limits, the $32,000 SUV cap and the 6-foot bed rule for GMC Sierra and work trucks at Moses AutoMall.",
+    "faq": [
+      {
+        "q": "What is the 2026 Section 179 limit?",
+        "a": "For tax years beginning in 2026, the Section 179 deduction limit is $2,560,000, and it starts to phase out once qualifying purchases pass $4,090,000. This is general information, not tax advice; confirm your situation with a CPA."
+      },
+      {
+        "q": "Does a truck have to be delivered by December 31?",
+        "a": "For the 2026 tax year, the vehicle has to be bought and placed in service in your business during 2026. Taking delivery and putting it to work before December 31 matters, not only signing the paperwork."
+      },
+      {
+        "q": "Which trucks avoid the $32,000 SUV cap?",
+        "a": "The $32,000 cap applies to heavy SUVs over 6,000 lbs gross vehicle weight. A pickup with a cargo bed at least 6 feet long that you cannot reach from the cabin is not held to that cap. A short-box crew cab may fall under it, so check the bed length of the exact truck."
+      },
+      {
+        "q": "How do I check a truck's GVWR?",
+        "a": "Look at the certification label on the driver's door jamb, or ask the GMC sales team at Moses AutoMall to show it on the exact truck before you buy."
+      },
+      {
+        "q": "Can I finance a business truck and still use Section 179?",
+        "a": "Yes. Section 179 is based on the purchase and the date you place the vehicle in service, and financing is subject to credit approval. Ask your CPA how it fits your return."
+      }
+    ],
+    "steps": [
+      "Before pasting: the paste file must pass tools/paste_gate.py (starts with <div>, no doctype/html/head/body/title/meta/style/H1). Only files named *_PASTE-INTO-<CMS>.html are pasted; DO-NOT-PASTE_* files are previews.",
+      "New blog post: paste the Post title into the Title field (DealerOn prints it as the H1; the body starts at H2).",
+      "Set the slug and category; upload the featured image in its field and fill the alt text.",
+      "Paste the Body in the HTML/source view, not the visual editor.",
+      "Fill the SEO meta title and meta description.",
+      "Save as Draft first. Preview: check H2s on scroll, divs and inline styles kept, links work.",
+      "View source on the Draft and search 'ld+json' to see whether our schema survived.",
+      "Publish after Sean's OK. Mark PASTED in the tracker."
+    ]
+  }
+}

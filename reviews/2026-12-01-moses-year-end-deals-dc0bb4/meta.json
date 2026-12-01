@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-01-moses-year-end-deals-dc0bb4",
+  "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+  "title": "Moses A-065: Year-End Car Deals in Huntington, WV: How to Shop Nissan, GMC and Cadillac in December",
+  "store": "moses",
+  "store_label": "Moses AutoMall",
+  "cms": "DealerOn",
+  "cms_rules": "dealeron",
+  "post_id": "new (not pasted)",
+  "sha256": "dc0bb4e1ffec9c593274acce4984fb966c39c6eb0baef737d00a8fedcde9635a",
+  "created": "2026-11-30",
+  "status": "draft",
+  "paste": {
+    "status_note": "No offers in this post (all Moses specials ended 11/30); it links to the live specials pages instead. Publish all 3 Moses posts the same day: they link to each other. Paste gate PASS 11/30.",
+    "post_title": "Year-End Car Deals in Huntington, WV: How to Shop Nissan, GMC and Cadillac in December",
+    "slug": "year-end-car-deals-huntington-wv-nissan-gmc-cadillac",
+    "publish_date": "2026-12-01",
+    "expected_url": "https://www.mosesmeansmore.com/blog/year-end-car-deals-huntington-wv-nissan-gmc-cadillac",
+    "category": "Huntington New Nissan",
+    "meta_title": "Year-End Car Deals in Huntington, WV | Moses AutoMall",
+    "meta_description": "How to shop year-end car deals at Moses AutoMall in Huntington, WV: where December Nissan, GMC and Cadillac offers live, and a 4-step plan before Dec 31.",
+    "meta_keywords": "year end car deals huntington wv, end of year car deals, december car deals, nissan year end sales event, gmc year end deals, car dealerships huntington wv",
+    "og_title": "Year-End Car Deals in Huntington, WV | Moses AutoMall",
+    "og_description": "How to shop year-end car deals at Moses AutoMall in Huntington, WV: where December Nissan, GMC and Cadillac offers live, and a 4-step plan before Dec 31.",
+    "excerpt": "How to shop year-end car deals at Moses AutoMall in Huntington, WV: where December Nissan, GMC and Cadillac offers live, and a 4-step plan before Dec 31.",
+    "faq": [
+      {
+        "q": "When are year-end car deals at Moses AutoMall?",
+        "a": "Through December 31. Offers change during the year, and Moses AutoMall posts the current ones on the New Vehicle Specials page and on each brand's specials page. Every offer lists its own end date, so check that date before you visit."
+      },
+      {
+        "q": "Where do I see this month's offers?",
+        "a": "Open New Vehicle Specials for all three brands, or the Nissan, GMC or Cadillac specials page for one brand. Used and certified pre-owned specials have their own pages. Each listing shows the price math, the documentation fee and the end date."
+      },
+      {
+        "q": "Is a Nissan year-end sales event the same as a dealer special?",
+        "a": "No. A factory event such as a Nissan year-end sales event comes from the manufacturer and applies at participating dealers. A dealer special is the store's own discount. Ask your salesperson which parts of an offer come from each."
+      },
+      {
+        "q": "Can I get pre-approved before I visit?",
+        "a": "Yes. Start the online finance application, and the finance team at Moses AutoMall will finish the numbers on the vehicle you choose. Financing is subject to credit approval."
+      },
+      {
+        "q": "How do I get a trade-in value first?",
+        "a": "Use the trade appraisal form on the Moses AutoMall site, then bring the title or payoff letter, both keys and service records. The appraisal stays on its own line of the deal."
+      }
+    ],
+    "steps": [
+      "Before pasting: the paste file must pass tools/paste_gate.py (starts with <div>, no doctype/html/head/body/title/meta/style/H1). Only files named *_PASTE-INTO-<CMS>.html are pasted; DO-NOT-PASTE_* files are previews.",
+      "New blog post: paste the Post title into the Title field (DealerOn prints it as the H1; the body starts at H2).",
+      "Set the slug and category; upload the featured image in its field and fill the alt text.",
+      "Paste the Body in the HTML/source view, not the visual editor.",
+      "Fill the SEO meta title and meta description.",
+      "Save as Draft first. Preview: check H2s on scroll, divs and inline styles kept, links work.",
+      "View source on the Draft and search 'ld+json' to see whether our schema survived.",
+      "Publish after Sean's OK. Mark PASTED in the tracker."
+    ]
+  }
+}
