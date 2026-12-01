@@ -61,3 +61,9 @@ Evidence is logged in the Carsignment Agency Ops Tracker (Data Pulls P-001 to P-
 - Paste gate (approved by Sean 11/29): tools/paste_gate.py; first step added to paste_steps in every cms-rules file; AGENT_RULES O-12. Reason: on 11/29 a full preview document (doctype, head, H1) was handed over in place of the body and Dealer.com's editor rejected it. Nothing was published.
 - Gate run on all review pages 11/29: legacy October Pixel Motion pages and the unpasted McHugh tires draft (A-024: 'actually', 'just' x2) fail the hedge-word check. Not retrofitted; fix A-024 before any paste.
 - Memorial Day review page: byline set to Jim Rider, Dealer Principal, per Sean 11/29 (matches the 11/23 BF post). SHA updated in meta.json.
+
+## 2026-11-30 · PR #5 (KBW year-end series; for Val's review)
+- New client Kitchens By Woody's (Matt Jaquint account, billed under Carsignment).
+- cms-rules/wordpress-divi.json: rules checked live 11/30 in wp-admin (Editor login): Custom HTML block, <style> allowed, H1 printed by WordPress, Editor cannot add categories, Rank Math prints #organization sitewide.
+- tools/paste_gate.py: new --cms wordpress-divi mode; all CMSs now fail on a REPLACE_WITH_IMAGE token or an open <mark data-claim> owner check; "real estate" no longer counts as a hedge word.
+- 6 review pages (Parts 1-6) with Paste panels. Each stays gate-FAIL until the owner confirms the highlighted claims.

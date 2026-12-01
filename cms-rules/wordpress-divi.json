@@ -1,0 +1,72 @@
+{
+  "id": "wordpress_divi",
+  "label": "WordPress (Divi + Rank Math, Editor login)",
+  "cms_notes": "Kitchens By Woody's. Checked live 11/30/2026 in the built-in browser with Andrea Merritt's Editor login: Block editor + Divi + Rank Math + Link Whisper. Editor has no Appearance, Users, Settings and cannot add categories. Rank Math already prints HomeAndConstructionBusiness #organization sitewide. Posts live at /<slug>/. WordPress prints the post title as the H1.",
+  "allowed_tags": [
+    "style",
+    "div",
+    "section",
+    "p",
+    "h2",
+    "h3",
+    "h4",
+    "ul",
+    "ol",
+    "li",
+    "a",
+    "strong",
+    "em",
+    "span",
+    "img",
+    "figure",
+    "figcaption",
+    "mark"
+  ],
+  "forbidden_tags": [
+    "h1",
+    "script",
+    "iframe",
+    "html",
+    "head",
+    "body"
+  ],
+  "h2_float_risk": false,
+  "json_ld_in_cms": false,
+  "output_hint": "Paste into ONE Custom HTML block in the Block editor. The <style> block at the top is intentional (Editor cannot add site CSS).",
+  "render_rules": {
+    "wpautop": false,
+    "wptexturize": [],
+    "strip_json_ld": false,
+    "strip_css": [],
+    "flag_tags": []
+  },
+  "stores": {
+    "kbw": {
+      "site": "https://kitchensbywoodys.com",
+      "contact": "/contact/",
+      "phone": "(304) 736-2007"
+    }
+  },
+  "verified": {
+    "date": "2026-11-30",
+    "by": "Alpha (built-in browser)",
+    "pages": [
+      "wp-admin dashboard",
+      "post-new.php",
+      "/wp-json pages + media"
+    ],
+    "unverified": [
+      "Custom HTML block keeps <style> after save",
+      "scheduled publish timezone"
+    ]
+  },
+  "paste_steps": [
+    "Before pasting: the paste file must pass tools/paste_gate.py --cms wordpress-divi (no doctype/head/body/H1, no REPLACE_WITH_IMAGE token, no open <mark data-claim> owner checks).",
+    "Posts > Add New. Paste the Post title into Add title (WordPress prints it as the H1).",
+    "Add a Custom HTML block (+ > Custom HTML) and paste the Body.",
+    "Post sidebar: set the URL slug, Category (use 'kitchen remodeling' or General until an Admin adds the series categories), Featured image = Image 1, Author if available.",
+    "Rank Math icon > Edit Snippet: paste the meta title and meta description.",
+    "Preview desktop and mobile: 1 H1, both images load, the Part X of 6 badge shows, /contact/ link works.",
+    "Publish (Parts 1-2) or Schedule at 8:30 AM for the listed date after Sean's OK. Mark PASTED in the tracker."
+  ]
+}
