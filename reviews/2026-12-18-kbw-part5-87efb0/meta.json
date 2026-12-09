@@ -14,7 +14,7 @@
     "status_note": "Owner-verify claims are highlighted in yellow (<mark>). The paste gate stays FAIL until each is confirmed (remove the <mark> tags) or the claim is cut. Open claims: 8 dedicated teams, 28-Person team, 98% customer satisfaction, 4-year warranty, Lifetime Product Warranties. Images already point to the KBW Media Library (checked 11/30).",
     "post_title": "In-House Crews vs. Subcontractors: Why Our 4-Year Workmanship Warranty Protects Your 2027 Remodel",
     "slug": "in-house-installers-4-year-remodeling-warranty",
-    "publish_date": "2026-12-18 8:30 AM ET (schedule)",
+    "publish_date": "2026-12-19 8:30 AM ET",
     "expected_url": "https://kitchensbywoodys.com/in-house-installers-4-year-remodeling-warranty/",
     "category": "Kitchen Remodeling (not on the site yet: use 'kitchen remodeling' or General until an Admin adds it)",
     "meta_title": "In-House Remodelers vs. Subcontractors & a 4-Year Warranty",
@@ -28,7 +28,8 @@
       "Post sidebar: set the URL slug, Category (use 'kitchen remodeling' or General until an Admin adds the series categories), Featured image = Image 1, Author if available.",
       "Rank Math icon > Edit Snippet: paste the meta title and meta description.",
       "Preview desktop and mobile: 1 H1, both images load, the Part X of 6 badge shows, /contact/ link works.",
-      "Publish (Parts 1-2) or Schedule at 8:30 AM for the listed date after Sean's OK. Mark PASTED in the tracker."
+      "Forward link: this post links to Part 6 (/barboursville-kitchen-bath-showroom-prep-checklist/), which goes live 12/29. Until then, unlink that one anchor in the draft (keep the words) and log a back-fill.",
+      "Click Save draft only (never Publish or Schedule). Sean or Shay publishes after the KBW owner confirms every yellow claim. Mark DRAFT SAVED in the tracker with the draft's edit link."
     ]
   }
 }

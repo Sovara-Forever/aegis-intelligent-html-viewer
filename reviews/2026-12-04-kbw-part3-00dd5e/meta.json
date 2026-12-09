@@ -14,7 +14,7 @@
     "status_note": "Owner-verify claims are highlighted in yellow (<mark>). The paste gate stays FAIL until each is confirmed (remove the <mark> tags) or the claim is cut. Open claims: 3 to 6 weeks (x2), 4-year workmanship warranty. Images already point to the KBW Media Library (checked 11/30).",
     "post_title": "Reclaim Your Routine After Holiday Houseguests: A Winter Guide to Tub-to-Shower Conversions & Custom Vanities",
     "slug": "winter-bathroom-remodel-tub-to-shower-guide",
-    "publish_date": "2026-12-04 8:30 AM ET (schedule)",
+    "publish_date": "2026-12-12 (publish with Parts 1 and 2, after owner claims are confirmed)",
     "expected_url": "https://kitchensbywoodys.com/winter-bathroom-remodel-tub-to-shower-guide/",
     "category": "Bathroom Remodeling (not on the site yet: use 'kitchen remodeling' or General until an Admin adds it)",
     "meta_title": "Winter Bathroom Remodeling: Tub-to-Shower & Vanity Guide",
@@ -28,7 +28,8 @@
       "Post sidebar: set the URL slug, Category (use 'kitchen remodeling' or General until an Admin adds the series categories), Featured image = Image 1, Author if available.",
       "Rank Math icon > Edit Snippet: paste the meta title and meta description.",
       "Preview desktop and mobile: 1 H1, both images load, the Part X of 6 badge shows, /contact/ link works.",
-      "Publish (Parts 1-2) or Schedule at 8:30 AM for the listed date after Sean's OK. Mark PASTED in the tracker."
+      "Forward link: this post links to Part 4 (/2027-kitchen-outdoor-design-trends-west-virginia/), which goes live 12/16. Until then, unlink that one anchor in the draft (keep the words) and log a back-fill.",
+      "Click Save draft only (never Publish or Schedule). Sean or Shay publishes after the KBW owner confirms every yellow claim. Mark DRAFT SAVED in the tracker with the draft's edit link."
     ]
   }
 }

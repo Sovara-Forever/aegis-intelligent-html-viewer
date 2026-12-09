@@ -12,9 +12,9 @@
   "status": "draft",
   "paste": {
     "status_note": "Owner-verify claims are highlighted in yellow (<mark>). The paste gate stays FAIL until each is confirmed (remove the <mark> tags) or the claim is cut. Open claims: 8 in-house crews, 4-year workmanship warranty, Lifetime Product Warranties, up to 60% more storage. Images already point to the KBW Media Library (checked 11/30).",
-    "post_title": "Did Holiday Hosting Expose Your Kitchen\u2019s Flaws? Why Year-End Is the Smartest Time to Plan Your 2027 Remodel",
+    "post_title": "Did Holiday Hosting Expose Your Kitchen’s Flaws? Why Year-End Is the Smartest Time to Plan Your 2027 Remodel",
     "slug": "year-end-kitchen-remodeling-guide-tri-state",
-    "publish_date": "2026-11-30 (publish)",
+    "publish_date": "2026-12-12 (publish with Parts 2 and 3, after owner claims are confirmed)",
     "expected_url": "https://kitchensbywoodys.com/year-end-kitchen-remodeling-guide-tri-state/",
     "category": "Kitchen Remodeling (not on the site yet: use 'kitchen remodeling' or General until an Admin adds it)",
     "meta_title": "Why Year-End Is the Smartest Time to Plan a Kitchen Remodel",
@@ -28,7 +28,7 @@
       "Post sidebar: set the URL slug, Category (use 'kitchen remodeling' or General until an Admin adds the series categories), Featured image = Image 1, Author if available.",
       "Rank Math icon > Edit Snippet: paste the meta title and meta description.",
       "Preview desktop and mobile: 1 H1, both images load, the Part X of 6 badge shows, /contact/ link works.",
-      "Publish (Parts 1-2) or Schedule at 8:30 AM for the listed date after Sean's OK. Mark PASTED in the tracker."
+      "Click Save draft only (never Publish or Schedule). Sean or Shay publishes after the KBW owner confirms every yellow claim. Mark DRAFT SAVED in the tracker with the draft's edit link."
     ]
   }
 }
