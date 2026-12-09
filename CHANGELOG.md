@@ -2,6 +2,26 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-09: Gen Ford First Responder (3) and J3 December blogs (4) review pages (Alpha, for Sean)
+
+Branch `alpha/2026-12-09-first-responder-j3`. Nothing deleted. All 7 reviews are status draft; each has one yellow-marked owner claim set, so the paste gate stays FAIL by design until the owners confirm.
+
+| File | Change |
+|---|---|
+| `reviews/2026-12-09-genford-first-responder-offer-2aa45d/` | Gen Ford First Responder specials subpage (Dealer.com, publish 12/9). `page.html`, `meta.json` with `paste` block and Composer steps, `notes.md`, `index.html`. |
+| `reviews/2026-12-10-genford-first-responder-blog-b9cfea/` | Gen Ford blog 1 (publish 12/10), with a Google Business Profile post in the paste block. |
+| `reviews/2026-12-15-genford-first-responder-guide-25b833/` | Gen Ford blog 2 (publish 12/15). |
+| `reviews/2026-12-11-j3-freeze-thaw-checklist-f7bfda/`, `2026-12-16-j3-shingle-vs-metal-69284e/`, `2026-12-21-j3-siding-winter-c3ab92/`, `2026-12-28-j3-storm-leak-financing-387f11/` | J3 Roofing December articles 1 to 4 (Base44 BlogPost records, proposal for Jordan and Alejandro). Actions A-050 to A-053 move to the packet dates 12/11, 12/16, 12/21, 12/28. |
+| `cms-rules/base44.json` | New CMS rule set for Base44 (Vegas Solutions): no H1, script or style; JSON-LD comes from the useBlogSeoAndSchema hook. Not yet verified live. |
+| `tools/paste_gate.py` | New `--cms base44`: same as `wordpress-divi` (H1 and `<script>` forbidden) plus `<style>` forbidden. Existing behavior unchanged. |
+| `reviews/index.json` | 7 new entries. |
+
+**Content rules met:** no H1 in body; Dealer.com bodies are one line with one JSON-LD @graph (subpage: AutoDealer, WebPage, Offer, FAQPage, BreadcrumbList; blogs: BlogPosting, AutoDealer, FAQPage, BreadcrumbList); FAQs as H3 + P; no unit prices or stock numbers; no hedging words; Gen Ford phone (304) 562-3315 (packet's 877 number not used); no "statutory cap"; J3 tables rebuilt as stacked cards; owner claims wrapped in `<mark data-claim>`.
+
+**Retire rule (Sean, 12/9):** each review folder is removed after its live URL is verified.
+
+**Tested:** paste gate on every body extracted from `page.html`: FAIL only on "N owner-verify claim(s) still open"; PASS with the marks stripped. Every JSON-LD block and `meta.json` parses; SHA-256 of the pasted body matches `meta.json`. Pages load over a local HTTP server (meta.json, page.html, notes.md, cms rules all 200).
+
 ## 2026-11-28: Gen Ford Year-End post review page (Alpha, for Sean) — PR #3
 
 Branch `alpha/2026-11-28-genford-year-end`, built on PR #2 (merge #1, then #2, then this). Nothing deleted.

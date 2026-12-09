@@ -1,0 +1,63 @@
+{
+  "id": "base44",
+  "label": "Base44 (Vegas Solutions)",
+  "cms_notes": "React SPA built in Base44 by Vegas Solutions. Posts are BlogPost entity records rendered by /BlogPost?slug=...; JSON-LD is injected by the useBlogSeoAndSchema hook, not pasted in the body. Not yet verified live.",
+  "allowed_tags": [
+    "div",
+    "section",
+    "p",
+    "h2",
+    "h3",
+    "h4",
+    "ul",
+    "ol",
+    "li",
+    "a",
+    "strong",
+    "em",
+    "span",
+    "img",
+    "figure",
+    "figcaption",
+    "mark"
+  ],
+  "forbidden_tags": [
+    "h1",
+    "script",
+    "style",
+    "iframe",
+    "html",
+    "head",
+    "body"
+  ],
+  "h2_float_risk": false,
+  "json_ld_in_cms": false,
+  "output_hint": "Body HTML goes in the BlogPost record's body field. Inline styles only (no <style> block, no <script>). The post title is printed by the BlogPost page, so the body has no H1.",
+  "render_rules": {
+    "wpautop": false,
+    "wptexturize": [],
+    "strip_json_ld": false,
+    "strip_css": [],
+    "flag_tags": []
+  },
+  "stores": {
+    "j3": {
+      "site": "https://j3roofingwv.com",
+      "contact": "/contact",
+      "phone": "(304) 397-0550"
+    }
+  },
+  "verified": {
+    "date": null,
+    "unverified": [
+      "all: blog not built yet"
+    ]
+  },
+  "paste_steps": [
+    "Before anything is added: the body must pass tools/paste_gate.py --cms base44 (no doctype/head/body/H1, no script or style tag, no open <mark data-claim> owner checks).",
+    "Vegas Solutions (Alejandro) creates the BlogPost entity (Public Read / Admin Write).",
+    "Add the record: title, slug, publish date (ET), category, byline, meta title, meta description, body HTML.",
+    "Preview at /Blog?preview=true on mobile and desktop.",
+    "Publish on the date after Jordan's and Sean's OK. Mark PASTED in the tracker."
+  ]
+}

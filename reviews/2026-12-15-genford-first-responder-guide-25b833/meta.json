@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-15-genford-first-responder-guide-25b833",
+  "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+  "title": "Gen Ford blog 2: Top new Ford trucks and SUVs for WV first responders",
+  "store": "genford",
+  "store_label": "Generations Ford",
+  "cms": "Dealer.com",
+  "cms_rules": "dealer-com",
+  "post_id": "new (A-031 parent, not pasted)",
+  "sha256": "25b833c869df6f952ca441c2c3873ab5f0d45605bfb8f7630a5b8e90549383e0",
+  "created": "2026-12-09",
+  "status": "draft",
+  "paste": {
+    "status_note": "Draft for Sean's review. Publish Dec 15, 2026. Gate stays FAIL by design until Jim confirms 3 owner claims (yellow marks): dealer offer terms and Dec 31 end date, Ford model exclusions, ID.me eligibility. If the publish date changes, the URL (/2026/december/15/) and JSON-LD dates must change too.",
+    "post_title": "Top New Ford Trucks & SUVs for WV First Responders: Year-End Invoice Savings",
+    "slug": "best-new-ford-trucks-suvs-wv-first-responders",
+    "publish_date": "2026-12-15",
+    "expected_url": "https://www.generationsford.com/blog/2026/december/15/best-new-ford-trucks-suvs-wv-first-responders.htm",
+    "category": "New Inventory",
+    "meta_title": "Best New Ford Trucks & SUVs for WV First Responders",
+    "meta_description": "Compare the new Ford F-150, Super Duty, Explorer and Bronco with $500 off Factory Invoice for first responders at Generations Ford in Hurricane, WV.",
+    "og_title": "Top New Ford Trucks & SUVs for WV First Responders",
+    "og_description": "F-150, Super Duty, Explorer and Bronco picks for WV first responders, with year-end invoice savings at Generations Ford.",
+    "excerpt": "Which new Ford fits a first responder's shift? F-150 and Super Duty for towing, Explorer for family and gear, Bronco for winter traction, with $500 off Factory Invoice through December 31, 2026.",
+    "faq": [
+      {
+        "q": "Which new Fords are best for first responders in West Virginia?",
+        "a": "For snow, rotating shifts, and gear, first responders near Hurricane often look at the F-150 and Super Duty for towing and utility, the Explorer for family room plus cargo space, and the Bronco and Bronco Sport for winter traction. Our team matches the model to your shift and budget."
+      },
+      {
+        "q": "Does the $500 off Factory Invoice apply to every new Ford?",
+        "a": "The Generations Ford dealer offer applies to new in-stock Ford inventory through December 31, 2026 for qualifying first responders. Ford's separate OEM cash reward through January 4, 2027 excludes Mustang Dark Horse, Mustang GTD, F-150 Raptor, F-150 Raptor R, Ranger Raptor, Bronco Stroppe, and Bronco Raptor."
+      },
+      {
+        "q": "How do I check my Ford OEM first responder reward?",
+        "a": "Visit fordrecognizesu.com, enter your registration ZIP code, and verify through ID.me. Then call Generations Ford at (304) 562-3315 and we confirm stacking on your chosen VIN in SmartVINcent."
+      }
+    ]
+  }
+}
