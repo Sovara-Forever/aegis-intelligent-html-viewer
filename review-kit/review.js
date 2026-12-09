@@ -50,6 +50,15 @@
     document.getElementById('dstat').textContent='+'+add+' / −'+del+' words';
     sec.querySelectorAll('iframe').forEach(f=>{f.srcdoc=wrap((f.dataset.k==='live'?A:B).body.innerHTML); if(f.dataset.w==='390'){f.style.width='390px';}});
   }
+  // Preview-first layout (Sean, 12/9): previews on top; everything Sean uses to enter the page goes in one closed drop-down below.
+  (function(){ const main=document.querySelector('main'); if(!main||$('team')) return;
+    const det=document.createElement('details'); det.id='team'; det.className='team';
+    det.innerHTML='<summary>Back-end details (for Sean): paste panel, notes, checks</summary><div class="team-tools"></div><div class="team-body"></div>';
+    main.after(det); const tools=det.querySelector('.team-tools'), tb=det.querySelector('.team-body');
+    ['status','sha','mode','notes-link'].forEach(id=>{const el=$(id); if(el) tools.appendChild(el);});
+    const nt=document.querySelector('.note'); if(nt) tb.appendChild(nt);
+    const ns=$('notes')&&$('notes').closest('section'); if(ns) tb.appendChild(ns);
+    document.body.classList.add('preview-first'); fit(); })();
   document.body.dataset.sha=match?'match':'mismatch'; document.body.dataset.ready='1';
   if(meta.paste){const ps=document.createElement('script');ps.src=base+'review-kit/paste.js';document.body.appendChild(ps);}
   function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}

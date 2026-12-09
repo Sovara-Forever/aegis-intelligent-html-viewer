@@ -63,7 +63,8 @@
     h+='</div><div></div></div>';
   }
   sec.innerHTML=h;
-  const main=document.querySelector('main'); main.insertBefore(sec,main.firstChild);
+  const team=document.querySelector('#team .team-body'), main=document.querySelector('main');
+  if(team) team.insertBefore(sec,team.firstChild); else main.insertBefore(sec,main.firstChild);
   sec.addEventListener('click',async e=>{ const b=e.target.closest('button.cp'); if(!b) return;
     const v=fields[+b.dataset.i].value;
     try{ await navigator.clipboard.writeText(v); }catch(err){ const t=document.createElement('textarea'); t.value=v; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }

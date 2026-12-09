@@ -2,6 +2,19 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-09: Preview-first layout on every review page (Alpha, for Sean)
+
+Branch `alpha/2026-12-09-preview-first-layout`. Nothing deleted; no review folder changed.
+
+| File | Change |
+|---|---|
+| `review-kit/review.js` | After load, moves the status, SHA, view switch, Leave notes link, rules note and Review notes into one closed drop-down, "Back-end details (for Sean)", placed below the previews. |
+| `review-kit/paste.js` | The Paste panel now goes inside that drop-down (falls back to the old spot if it's missing). |
+| `review-kit/review.css` | Desktop and phone previews take the full top of the page. Below 760px only the phone preview shows, full width. |
+
+**Why:** clients open these links; Sean asked for the preview first and the back-end detail tucked away.
+**Tested:** headless Chrome at 1440px and 600px on a Gen Ford and a J3 page: previews on top, drop-down closed, paste panel and notes inside it, SHA match, no kit errors.
+
 ## 2026-12-09: Gen Ford First Responder (3) and J3 December blogs (4) review pages (Alpha, for Sean)
 
 Branch `alpha/2026-12-09-first-responder-j3`. Nothing deleted. All 7 reviews are status draft; each has one yellow-marked owner claim set, so the paste gate stays FAIL by design until the owners confirm.
