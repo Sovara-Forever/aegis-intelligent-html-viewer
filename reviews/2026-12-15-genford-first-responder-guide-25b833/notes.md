@@ -1,0 +1,30 @@
+# Review notes: Gen Ford First Responder blog 2
+
+- Date: 2026-12-09 (draft) · Publish target: Tue 12/15/2026
+- Status: draft (Alpha-built, waiting on Sean and Jim Rider)
+- Page: Generations Ford, Dealer.com SmartBlog, new post (https://www.generationsford.com/blog/2026/december/15/best-new-ford-trucks-suvs-wv-first-responders.htm)
+- Tracker: Intake R-010, Actions A-031 parent; new Actions rows to add when Sean approves (subpage + 2 blogs)
+
+## Why this post
+- Model-focused year-end guide (F-150, Super Duty, Explorer, Bronco) that routes shoppers to the specials page.
+
+## Checks
+- No H1 in body (Dealer.com prints the title), H2 sections, 3 FAQs as H3 + P, one line, one JSON-LD script at the end
+- JSON-LD @graph: BlogPosting, AutoDealer, FAQPage, BreadcrumbList (one FAQPage); author Jim Rider, Dealer Principal; publisher = AutoDealer @id
+- Dealer.com blog URLs include the day segment; the packet left it out, so the URL and every @id use the day
+- No unit prices or stock numbers; the only dollar figures are the $500 offer and the $575 dealer documentation fee
+- No hedging words; blue and white only; phone (304) 562-3315 (the packet's 877 number is not used); "statutory cap" not used
+- Gate: FAIL only on the open owner marks; PASS with the marks stripped
+
+## Sources
+- Ford program terms: fordrecognizesu.com (PGM# 32898, through 1/4/2027)
+- haleyford.com corroborates PGM# 32898 and the Jan 4, 2027 end date
+- Packet: [Generations_Ford_First_Responder_SEO_Schema_Master.docx](https://drive.google.com/file/d/1cOD_lSKPNofOMYpMIaq9nu3DmUpmq8jh/view)
+
+## Still open
+- **Owner marks (yellow, 3 claims):** dealer offer terms and Dec 31 end date (dealer-offer-approved-by-Jim); Ford model exclusion list (ford-exclusions); eligible roles and ID.me documents (idme-eligibility). The gate stays FAIL until Jim confirms and the marks are removed.
+- Google Ads campaign is a separate deliverable, not in this review.
+- Confirm Co-Op rules with the Ford rep before any "below invoice" ads.
+- The packet's phone (877) 403-3892 was not used; (304) 562-3315 was verified on earlier Gen Ford reviews.
+- Link target: the First Responder Offer page (Dec 9) must be live before this post publishes. Model pages for F-150, Explorer and Bronco are not linked yet (only New Inventory and Super Duty URLs are verified).
+- Packet changes: Bronco Sport described with standard AWD (packet said standard 4x4 for both); Escape not named (confirm it is still in stock before adding); the line about MSRP vs invoice spread was cut as an unsupported claim.

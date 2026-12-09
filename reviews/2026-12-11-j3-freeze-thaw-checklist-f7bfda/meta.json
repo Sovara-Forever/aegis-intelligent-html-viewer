@@ -1,0 +1,38 @@
+{
+  "slug": "2026-12-11-j3-freeze-thaw-checklist-f7bfda",
+  "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+  "title": "J3 December blog 1 of 4: Built for WV Winters: How Freeze-Thaw Cycles Test Your Roof and Gutters Every December",
+  "store": "j3",
+  "store_label": "J3 Roofing & Contracting",
+  "cms": "Base44",
+  "cms_rules": "base44",
+  "post_id": "new (A-050, not added)",
+  "sha256": "f7bfda4ecb3e1a7163f70f85ac8cbf17454c6ba5889e69d7f3391dc16067222d",
+  "created": "2026-12-09",
+  "status": "draft",
+  "paste": {
+    "status_note": "Proposal draft for Jordan (owner) and Alejandro (Vegas Solutions). Not approved; nothing is pasted until both approve.",
+    "post_title": "Built for WV Winters: How Freeze-Thaw Cycles Test Your Roof and Gutters Every December",
+    "slug": "wv-winter-freeze-thaw-roof-gutter-checklist",
+    "publish_date": "2026-12-11 8:00 AM ET (auto-unlock)",
+    "expected_url": "https://j3roofingwv.com/BlogPost?slug=wv-winter-freeze-thaw-roof-gutter-checklist",
+    "category": "Seamless Gutters",
+    "meta_title": "Winter Roof & Gutter Checklist | J3 Roofing Huntington WV",
+    "meta_description": "Freeze-thaw cycles test roofs and gutters across the Tri-State. Use this 15-minute ground check from J3 Roofing & Contracting (WV #WV064662). Free estimates!",
+    "excerpt": "A 15-minute ground-level December check for roofs and gutters in the Tri-State, plus why seamless gutters and gutter guards make sense for freeze-thaw winters.",
+    "faq": [
+      {
+        "q": "How often should I check my roof and gutters in winter?",
+        "a": "A quick ground-level check in December is a good start: look at shingle edges and valleys, gutter seams and pitch, leaf dams, and downspout runoff. Repeat it after any hard freeze or heavy storm."
+      },
+      {
+        "q": "Why do freeze-thaw cycles damage gutters?",
+        "a": "Meltwater trapped along the roof edge expands as it refreezes. That pushes beneath shingles, strains fascia boards, and pulls heavy gutters loose, and repeated freezes wear out the sealant at every sectional gutter seam."
+      },
+      {
+        "q": "Do gutter guards remove all gutter maintenance?",
+        "a": "No. Gutter guards cut down late-fall leaf clogs dramatically, but no guard eliminates occasional seasonal upkeep altogether."
+      }
+    ]
+  }
+}
