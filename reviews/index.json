@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-12-10",
   "statuses": [
     "draft",
     "tested",
@@ -267,6 +267,16 @@
       "status": "draft",
       "side_by_side": false,
       "url": "https://sovara-forever.github.io/aegis-intelligent-html-viewer/reviews/2026-12-28-j3-storm-leak-financing-387f11/"
+    },
+    {
+      "slug": "2026-12-10-rc-featured-vehicles-f241ef",
+      "client": "RC Auto Group",
+      "store": "rc",
+      "page_id": "new (featured-vehicles-in-newell-wv)",
+      "date": "2026-12-10",
+      "status": "draft",
+      "side_by_side": false,
+      "url": "https://sovara-forever.github.io/aegis-intelligent-html-viewer/reviews/2026-12-10-rc-featured-vehicles-f241ef/"
     }
   ]
 }
