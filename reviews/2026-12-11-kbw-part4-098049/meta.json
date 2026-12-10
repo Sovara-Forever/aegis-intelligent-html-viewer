@@ -14,11 +14,11 @@
     "status_note": "Owner-verify claims are highlighted in yellow (<mark>). The paste gate stays FAIL until each is confirmed (remove the <mark> tags) or the claim is cut. Open claims: 4-year workmanship warranty. Images already point to the KBW Media Library (checked 11/30).",
     "post_title": "Looking Ahead to 2027: Timeless Kitchen Craftsmanship & Outdoor Living Ideas Across West Virginia",
     "slug": "2027-kitchen-outdoor-design-trends-west-virginia",
-    "publish_date": "2026-12-11 8:30 AM ET (schedule)",
+    "publish_date": "2026-12-16 8:30 AM ET",
     "expected_url": "https://kitchensbywoodys.com/2027-kitchen-outdoor-design-trends-west-virginia/",
     "category": "Design Trends (not on the site yet: use 'kitchen remodeling' or General until an Admin adds it)",
     "meta_title": "2027 Kitchen & Outdoor Living Design Forecast for WV Homes",
-    "meta_description": "From Morgantown to Huntington, explore 2027 kitchen design trends\u2014warm natural wood cabinetry, low-maintenance quartz, and spring-ready outdoor kitchens.",
+    "meta_description": "From Morgantown to Huntington, explore 2027 kitchen design trends—warm natural wood cabinetry, low-maintenance quartz, and spring-ready outdoor kitchens.",
     "image_alt": "Warm Hazelnut stained wood kitchen cabinetry and stone countertops installed by Kitchens By Woody's",
     "excerpt": "Featured image = Image 1: https://kitchensbywoodys.com/wp-content/uploads/2023/01/hazelnut_1-526-800-650-100-c-640w-copy.webp | Image 2: https://kitchensbywoodys.com/wp-content/uploads/2023/12/outdoor-kitchen-wv.webp (alt: Custom built-in outdoor kitchen and grill island for West Virginia entertaining by Kitchens By Woody's)",
     "steps": [
@@ -28,7 +28,8 @@
       "Post sidebar: set the URL slug, Category (use 'kitchen remodeling' or General until an Admin adds the series categories), Featured image = Image 1, Author if available.",
       "Rank Math icon > Edit Snippet: paste the meta title and meta description.",
       "Preview desktop and mobile: 1 H1, both images load, the Part X of 6 badge shows, /contact/ link works.",
-      "Publish (Parts 1-2) or Schedule at 8:30 AM for the listed date after Sean's OK. Mark PASTED in the tracker."
+      "Forward link: this post links to Part 5 (/in-house-installers-4-year-remodeling-warranty/), which goes live 12/19. Until then, unlink that one anchor in the draft (keep the words) and log a back-fill.",
+      "Click Save draft only (never Publish or Schedule). Sean or Shay publishes after the KBW owner confirms every yellow claim. Mark DRAFT SAVED in the tracker with the draft's edit link."
     ]
   }
 }
