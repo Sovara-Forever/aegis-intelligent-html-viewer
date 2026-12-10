@@ -1,0 +1,59 @@
+{
+ "_note": "Page-level settings. Swapping vehicles = edit vehicles.json only. Change this file only when the page itself changes (slug, phone, dates).",
+ "site": "https://www.gorcauto.com",
+ "slug": "/featured-vehicles-in-newell-wv/",
+ "nav_label": "Featured",
+ "breadcrumb_label": "Featured Vehicles",
+ "h1": "Featured New & Used Vehicles in Newell, WV",
+ "meta_title": "Featured New & Used Vehicles in Newell, WV | RC Auto Group",
+ "meta_description": "New and used vehicles picked by our managers at RC Chrysler Dodge Jeep Ram in Newell, WV. Every card shows the stock number, VIN and RC Price.",
+ "prices_as_of": "December 10, 2026",
+ "date_published": "2026-12-10",
+ "date_modified": "2026-12-10",
+ "phone_display": "(304) 387-3100",
+ "phone_tel": "+13043873100",
+ "phone_source": "Google Business Profile (DataForSEO via Treg, 12/09/2026 8:31 PM ET, place_id ChIJH8rPjQgXNIgR6vZa7QfHEPc)",
+ "address": "845 Washington St, Newell, WV 26050",
+ "hours_line": "Sales hours: Monday to Friday 9:00 AM to 8:00 PM, Saturday 9:00 AM to 5:00 PM, closed Sunday.",
+ "doc_fee_usd": 575,
+ "used_discount_condition": "Used-vehicle RC Prices include a dealer discount (the RC Assistance Discount) that requires in-house financing, a trade-in, loyalty or affiliate status to qualify. See dealer for details.",
+ "comparisons": [
+  {
+   "title": "Wrangler 2-Door Sport vs 4-Door 85th Anniversary Edition",
+   "stocks": [
+    "J26068",
+    "J26113"
+   ],
+   "cheaper_note": "The 4-door adds rear doors and the 3.6L V6."
+  },
+  {
+   "title": "RAM 1500 Big Horn: new vs used",
+   "stocks": [
+    "R26049",
+    "P297"
+   ],
+   "cheaper_note": "Both are Big Horn Crew Cab 4x4 trucks with the same engine."
+  },
+  {
+   "title": "New Jeep SUVs by price",
+   "stocks": [
+    "J26036",
+    "J26105",
+    "J26163"
+   ],
+   "cheaper_note": ""
+  }
+ ],
+ "authors": {
+  "writer": {
+   "name": "Sean Broadbent",
+   "role": "Sales Manager",
+   "image": "/wp-content/uploads/2026/02/3.png"
+  },
+  "reviewer": {
+   "name": "Roger Wood",
+   "role": "General Sales Manager",
+   "image": "/wp-content/uploads/2026/02/2.png"
+  }
+ }
+}

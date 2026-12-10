@@ -1,0 +1,559 @@
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "@id": "https://www.gorcauto.com/featured-vehicles-in-newell-wv/#webpage",
+   "url": "https://www.gorcauto.com/featured-vehicles-in-newell-wv/",
+   "name": "Featured New & Used Vehicles in Newell, WV",
+   "description": "RC Chrysler Dodge Jeep Ram in Newell, WV is featuring 16 vehicles picked by our managers: 8 new and 8 used. Every card shows the stock number, VIN, mileage and price as of December 10, 2026, with a link to the vehicle's detail page for today's price and photos.",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@id": "https://www.gorcauto.com#website"
+   },
+   "about": {
+    "@id": "https://www.gorcauto.com#organization"
+   },
+   "publisher": {
+    "@id": "https://www.gorcauto.com#organization"
+   },
+   "author": {
+    "@id": "https://www.gorcauto.com/featured-vehicles-in-newell-wv/#author-sean-broadbent"
+   },
+   "reviewedBy": {
+    "@id": "https://www.gorcauto.com/featured-vehicles-in-newell-wv/#reviewer-roger-wood"
+   },
+   "datePublished": "2026-12-10",
+   "dateModified": "2026-12-10",
+   "breadcrumb": {
+    "@id": "https://www.gorcauto.com/featured-vehicles-in-newell-wv/#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://www.gorcauto.com/featured-vehicles-in-newell-wv/#itemlist"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://www.gorcauto.com/featured-vehicles-in-newell-wv/#author-sean-broadbent",
+   "name": "Sean Broadbent",
+   "jobTitle": "Sales Manager",
+   "worksFor": {
+    "@id": "https://www.gorcauto.com#organization"
+   },
+   "url": "https://www.gorcauto.com/meet-the-staff/",
+   "image": "https://www.gorcauto.com/wp-content/uploads/2026/02/3.png"
+  },
+  {
+   "@type": "Person",
+   "@id": "https://www.gorcauto.com/featured-vehicles-in-newell-wv/#reviewer-roger-wood",
+   "name": "Roger Wood",
+   "jobTitle": "General Sales Manager",
+   "worksFor": {
+    "@id": "https://www.gorcauto.com#organization"
+   },
+   "url": "https://www.gorcauto.com/meet-the-staff/",
+   "image": "https://www.gorcauto.com/wp-content/uploads/2026/02/2.png"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.gorcauto.com/featured-vehicles-in-newell-wv/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.gorcauto.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Featured Vehicles",
+     "item": "https://www.gorcauto.com/featured-vehicles-in-newell-wv/"
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://www.gorcauto.com/featured-vehicles-in-newell-wv/#itemlist",
+   "name": "Featured new and used vehicles at RC Chrysler Dodge Jeep Ram",
+   "numberOfItems": 16,
+   "itemListOrder": "https://schema.org/ItemListUnordered",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "Car",
+      "@id": "https://www.gorcauto.com/inventory/display/new/2026/Dodge/Durango/1C4RDJDG5TC180314/#vehicle",
+      "name": "New 2026 Dodge Durango GT Plus AWD",
+      "url": "https://www.gorcauto.com/inventory/display/new/2026/Dodge/Durango/1C4RDJDG5TC180314/",
+      "image": "https://images.otf3.pixelmotiondemo.com/800x600/Tfw5N-20260720065937.jpg",
+      "brand": {
+       "@type": "Brand",
+       "name": "Dodge"
+      },
+      "model": "Durango",
+      "vehicleModelDate": "2026",
+      "vehicleConfiguration": "GT Plus AWD",
+      "vehicleIdentificationNumber": "1C4RDJDG5TC180314",
+      "sku": "D26006",
+      "color": "White Knuckle Clear Coat",
+      "vehicleInteriorColor": "Black",
+      "itemCondition": "https://schema.org/NewCondition",
+      "mileageFromOdometer": {
+       "@type": "QuantitativeValue",
+       "value": 15,
+       "unitCode": "SMI"
+      },
+      "driveWheelConfiguration": "https://schema.org/AllWheelDriveConfiguration",
+      "vehicleTransmission": "8-speed automatic"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "Car",
+      "@id": "https://www.gorcauto.com/inventory/display/new/2026/Jeep/Wrangler-Unlimited/1C4PJXDG6TW282674/#vehicle",
+      "name": "New 2026 Jeep Wrangler 4-Door 85th Anniversary Edition",
+      "url": "https://www.gorcauto.com/inventory/display/new/2026/Jeep/Wrangler-Unlimited/1C4PJXDG6TW282674/",
+      "image": "https://images.otf3.pixelmotiondemo.com/800x600/n7t96-20260720070303.jpg",
+      "brand": {
+       "@type": "Brand",
+       "name": "Jeep"
+      },
+      "model": "Wrangler Unlimited",
+      "vehicleModelDate": "2026",
+      "vehicleConfiguration": "4-Door 85th Anniversary Edition",
+      "vehicleIdentificationNumber": "1C4PJXDG6TW282674",
+      "sku": "J26113",
+      "color": "Black Clear Coat",
+      "vehicleInteriorColor": "Black",
+      "itemCondition": "https://schema.org/NewCondition",
+      "mileageFromOdometer": {
+       "@type": "QuantitativeValue",
+       "value": 14,
+       "unitCode": "SMI"
+      },
+      "driveWheelConfiguration": "https://schema.org/FourWheelDriveConfiguration",
+      "vehicleTransmission": "8-speed automatic"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "Car",
+      "@id": "https://www.gorcauto.com/inventory/display/new/2026/RAM/1500/1C6SRFFT1TN317710/#vehicle",
+      "name": "New 2026 RAM 1500 Big Horn Crew Cab 4x4",
+      "url": "https://www.gorcauto.com/inventory/display/new/2026/RAM/1500/1C6SRFFT1TN317710/",
+      "image": "https://images.otf3.pixelmotiondemo.com/800x600/VrEkV-20261111054819.jpg",
+      "brand": {
+       "@type": "Brand",
+       "name": "RAM"
+      },
+      "model": "1500",
+      "vehicleModelDate": "2026",
+      "vehicleConfiguration": "Big Horn Crew Cab 4x4",
+      "vehicleIdentificationNumber": "1C6SRFFT1TN317710",
+      "sku": "R26049",
+      "color": "Forged Blue Metallic",
+      "vehicleInteriorColor": "Black",
+      "itemCondition": "https://schema.org/NewCondition",
+      "mileageFromOdometer": {
+       "@type": "QuantitativeValue",
+       "value": 372,
+       "unitCode": "SMI"
+      },
+      "driveWheelConfiguration": "https://schema.org/FourWheelDriveConfiguration",
+      "vehicleTransmission": "8-speed automatic"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "Car",
+      "@id": "https://www.gorcauto.com/inventory/display/new/2026/Jeep/Wrangler/1C4PJXAN9TW205591/#vehicle",
+      "name": "New 2026 Jeep Wrangler 2-Door Sport 4x4",
+      "url": "https://www.gorcauto.com/inventory/display/new/2026/Jeep/Wrangler/1C4PJXAN9TW205591/",
+      "image": "https://images.otf3.pixelmotiondemo.com/800x600/ZQFAB-20260720104727.jpg",
+      "brand": {
+       "@type": "Brand",
+       "name": "Jeep"
+      },
+      "model": "Wrangler",
+      "vehicleModelDate": "2026",
+      "vehicleConfiguration": "2-Door Sport 4x4",
+      "vehicleIdentificationNumber": "1C4PJXAN9TW205591",
+      "sku": "J26068",
+      "color": "Bright White Clear Coat",
+      "vehicleInteriorColor": "Black",
+      "itemCondition": "https://schema.org/NewCondition",
+      "mileageFromOdometer": {
+       "@type": "QuantitativeValue",
+       "value": 10,
+       "unitCode": "SMI"
+      },
+      "driveWheelConfiguration": "https://schema.org/FourWheelDriveConfiguration",
+      "vehicleTransmission": "8-speed automatic"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "Car",
+      "@id": "https://www.gorcauto.com/inventory/display/new/2027/RAM/2500/3C6UR5CJ6VG373272/#vehicle",
+      "name": "New 2027 RAM 2500 Black Express Crew Cab 4x4",
+      "url": "https://www.gorcauto.com/inventory/display/new/2027/RAM/2500/3C6UR5CJ6VG373272/",
+      "image": "https://images.otf3.pixelmotiondemo.com/800x600/PqjdT-20260923040928.jpg",
+      "brand": {
+       "@type": "Brand",
+       "name": "RAM"
+      },
+      "model": "2500",
+      "vehicleModelDate": "2027",
+      "vehicleConfiguration": "Black Express Crew Cab 4x4",
+      "vehicleIdentificationNumber": "3C6UR5CJ6VG373272",
+      "sku": "R27003",
+      "color": "Bright White Clear Coat",
+      "vehicleInteriorColor": "Black",
+      "itemCondition": "https://schema.org/NewCondition",
+      "mileageFromOdometer": {
+       "@type": "QuantitativeValue",
+       "value": 10,
+       "unitCode": "SMI"
+      },
+      "driveWheelConfiguration": "https://schema.org/FourWheelDriveConfiguration",
+      "vehicleTransmission": "8-speed automatic"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "Car",
+      "@id": "https://www.gorcauto.com/inventory/display/new/2026/Jeep/Compass/3C4NJDBN2TT199143/#vehicle",
+      "name": "New 2026 Jeep Compass Latitude Altitude 4x4",
+      "url": "https://www.gorcauto.com/inventory/display/new/2026/Jeep/Compass/3C4NJDBN2TT199143/",
+      "image": "https://images.otf3.pixelmotiondemo.com/800x600/SUM5i-20260720065541.jpg",
+      "brand": {
+       "@type": "Brand",
+       "name": "Jeep"
+      },
+      "model": "Compass",
+      "vehicleModelDate": "2026",
+      "vehicleConfiguration": "Latitude Altitude 4x4",
+      "vehicleIdentificationNumber": "3C4NJDBN2TT199143",
+      "sku": "J26036",
+      "color": "Bright White Clear Coat",
+      "vehicleInteriorColor": "Black",
+      "itemCondition": "https://schema.org/NewCondition",
+      "mileageFromOdometer": {
+       "@type": "QuantitativeValue",
+       "value": 24,
+       "unitCode": "SMI"
+      },
+      "driveWheelConfiguration": "https://schema.org/FourWheelDriveConfiguration",
+      "vehicleTransmission": "8-speed automatic"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "item": {
+      "@type": "Car",
+      "@id": "https://www.gorcauto.com/inventory/display/new/2026/Jeep/Cherokee/3C4PJMB29TT236722/#vehicle",
+      "name": "New 2026 Jeep Cherokee Limited 4x4",
+      "url": "https://www.gorcauto.com/inventory/display/new/2026/Jeep/Cherokee/3C4PJMB29TT236722/",
+      "image": "https://images.otf3.pixelmotiondemo.com/800x600/R1GNd-20260720070146.jpg",
+      "brand": {
+       "@type": "Brand",
+       "name": "Jeep"
+      },
+      "model": "Cherokee",
+      "vehicleModelDate": "2026",
+      "vehicleConfiguration": "Limited 4x4",
+      "vehicleIdentificationNumber": "3C4PJMB29TT236722",
+      "sku": "J26105",
+      "color": "Diamond Black Crystal Pearl Coat",
+      "vehicleInteriorColor": "Global Black",
+      "itemCondition": "https://schema.org/NewCondition",
+      "mileageFromOdometer": {
+       "@type": "QuantitativeValue",
+       "value": 1614,
+       "unitCode": "SMI"
+      },
+      "driveWheelConfiguration": "https://schema.org/FourWheelDriveConfiguration"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "item": {
+      "@type": "Car",
+      "@id": "https://www.gorcauto.com/inventory/display/new/2026/Jeep/Grand-Cherokee/1C4RJHAR1TC306708/#vehicle",
+      "name": "New 2026 Jeep Grand Cherokee Laredo Altitude 4x4",
+      "url": "https://www.gorcauto.com/inventory/display/new/2026/Jeep/Grand-Cherokee/1C4RJHAR1TC306708/",
+      "image": "https://images.otf3.pixelmotiondemo.com/800x600/Asqw8-20260923041059.jpg",
+      "brand": {
+       "@type": "Brand",
+       "name": "Jeep"
+      },
+      "model": "Grand Cherokee",
+      "vehicleModelDate": "2026",
+      "vehicleConfiguration": "Laredo Altitude 4x4",
+      "vehicleIdentificationNumber": "1C4RJHAR1TC306708",
+      "sku": "J26163",
+      "color": "Baltic Gray Metallic Clear Coat",
+      "vehicleInteriorColor": "Global Black",
+      "itemCondition": "https://schema.org/NewCondition",
+      "mileageFromOdometer": {
+       "@type": "QuantitativeValue",
+       "value": 106,
+       "unitCode": "SMI"
+      },
+      "driveWheelConfiguration": "https://schema.org/FourWheelDriveConfiguration",
+      "vehicleTransmission": "8-speed automatic"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "item": {
+      "@type": "Car",
+      "@id": "https://www.gorcauto.com/inventory/display/used/2024/RAM/1500/1C6SRFFT5RN128731/#vehicle",
+      "name": "Used 2024 RAM 1500 Big Horn Crew Cab 4x4",
+      "url": "https://www.gorcauto.com/inventory/display/used/2024/RAM/1500/1C6SRFFT5RN128731/",
+      "image": "https://images.otf3.pixelmotiondemo.com/800x600/B2Aun-20260720065809.jpg",
+      "brand": {
+       "@type": "Brand",
+       "name": "RAM"
+      },
+      "model": "1500",
+      "vehicleModelDate": "2024",
+      "vehicleConfiguration": "Big Horn Crew Cab 4x4",
+      "vehicleIdentificationNumber": "1C6SRFFT5RN128731",
+      "sku": "P297",
+      "color": "Silver",
+      "vehicleInteriorColor": "Black",
+      "itemCondition": "https://schema.org/UsedCondition",
+      "mileageFromOdometer": {
+       "@type": "QuantitativeValue",
+       "value": 90083,
+       "unitCode": "SMI"
+      },
+      "driveWheelConfiguration": "https://schema.org/FourWheelDriveConfiguration",
+      "vehicleTransmission": "8-speed automatic"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "item": {
+      "@type": "Car",
+      "@id": "https://www.gorcauto.com/inventory/display/used/2023/Chevrolet/Equinox/3GNAXWEG9PS164124/#vehicle",
+      "name": "Used 2023 Chevrolet Equinox RS 4x4",
+      "url": "https://www.gorcauto.com/inventory/display/used/2023/Chevrolet/Equinox/3GNAXWEG9PS164124/",
+      "image": "https://images.otf3.pixelmotiondemo.com/800x600/fzfzu-20260720070343.jpg",
+      "brand": {
+       "@type": "Brand",
+       "name": "Chevrolet"
+      },
+      "model": "Equinox",
+      "vehicleModelDate": "2023",
+      "vehicleConfiguration": "RS 4x4",
+      "vehicleIdentificationNumber": "3GNAXWEG9PS164124",
+      "sku": "P311",
+      "color": "Gray",
+      "vehicleInteriorColor": "Black",
+      "itemCondition": "https://schema.org/UsedCondition",
+      "mileageFromOdometer": {
+       "@type": "QuantitativeValue",
+       "value": 82606,
+       "unitCode": "SMI"
+      },
+      "driveWheelConfiguration": "https://schema.org/FourWheelDriveConfiguration",
+      "vehicleTransmission": "6-speed automatic"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "item": {
+      "@type": "Car",
+      "@id": "https://www.gorcauto.com/inventory/display/used/2025/Mazda/CX-50/7MMVABEM7SN371978/#vehicle",
+      "name": "Used 2025 Mazda CX-50 2.5 S Premium Plus AWD",
+      "url": "https://www.gorcauto.com/inventory/display/used/2025/Mazda/CX-50/7MMVABEM7SN371978/",
+      "image": "https://images.otf3.pixelmotiondemo.com/800x600/7q9PH-20260916063636.jpg",
+      "brand": {
+       "@type": "Brand",
+       "name": "Mazda"
+      },
+      "model": "CX-50",
+      "vehicleModelDate": "2025",
+      "vehicleConfiguration": "2.5 S Premium Plus AWD",
+      "vehicleIdentificationNumber": "7MMVABEM7SN371978",
+      "sku": "P387",
+      "color": "Cypress (green)",
+      "vehicleInteriorColor": "Black w/Brown Stitching",
+      "itemCondition": "https://schema.org/UsedCondition",
+      "mileageFromOdometer": {
+       "@type": "QuantitativeValue",
+       "value": 31368,
+       "unitCode": "SMI"
+      },
+      "driveWheelConfiguration": "https://schema.org/AllWheelDriveConfiguration",
+      "vehicleTransmission": "6-speed automatic"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "item": {
+      "@type": "Car",
+      "@id": "https://www.gorcauto.com/inventory/display/used/2019/Jeep/Grand-Cherokee/1C4RJFBG8KC601529/#vehicle",
+      "name": "Used 2019 Jeep Grand Cherokee Limited X",
+      "url": "https://www.gorcauto.com/inventory/display/used/2019/Jeep/Grand-Cherokee/1C4RJFBG8KC601529/",
+      "image": "https://images.otf3.pixelmotiondemo.com/800x600/NRHAI-20261203071747.jpg",
+      "brand": {
+       "@type": "Brand",
+       "name": "Jeep"
+      },
+      "model": "Grand Cherokee",
+      "vehicleModelDate": "2019",
+      "vehicleConfiguration": "Limited X",
+      "vehicleIdentificationNumber": "1C4RJFBG8KC601529",
+      "sku": "P410",
+      "color": "Velvet Red Pearl Coat",
+      "vehicleInteriorColor": "Black",
+      "itemCondition": "https://schema.org/UsedCondition",
+      "mileageFromOdometer": {
+       "@type": "QuantitativeValue",
+       "value": 63316,
+       "unitCode": "SMI"
+      },
+      "vehicleTransmission": "8-speed automatic"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "item": {
+      "@type": "Car",
+      "@id": "https://www.gorcauto.com/inventory/display/used/2024/Chevrolet/Silverado-1500/1GCPDDEK1RZ264213/#vehicle",
+      "name": "Used 2024 Chevrolet Silverado 1500",
+      "url": "https://www.gorcauto.com/inventory/display/used/2024/Chevrolet/Silverado-1500/1GCPDDEK1RZ264213/",
+      "image": "https://images.otf3.pixelmotiondemo.com/800x600/n5bvh-20261111054919.jpg",
+      "brand": {
+       "@type": "Brand",
+       "name": "Chevrolet"
+      },
+      "model": "Silverado 1500",
+      "vehicleModelDate": "2024",
+      "vehicleIdentificationNumber": "1GCPDDEK1RZ264213",
+      "sku": "P398",
+      "color": "White (Summit White)",
+      "vehicleInteriorColor": "Tan",
+      "itemCondition": "https://schema.org/UsedCondition",
+      "mileageFromOdometer": {
+       "@type": "QuantitativeValue",
+       "value": 68174,
+       "unitCode": "SMI"
+      },
+      "vehicleTransmission": "automatic"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "item": {
+      "@type": "Car",
+      "@id": "https://www.gorcauto.com/inventory/display/used/2025/Chevrolet/Blazer/3GNKBCR40SS250075/#vehicle",
+      "name": "Used 2025 Chevrolet Blazer LT (2LT) FWD",
+      "url": "https://www.gorcauto.com/inventory/display/used/2025/Chevrolet/Blazer/3GNKBCR40SS250075/",
+      "image": "https://images.otf3.pixelmotiondemo.com/800x600/Y4rJF-20260916063437.jpg",
+      "brand": {
+       "@type": "Brand",
+       "name": "Chevrolet"
+      },
+      "model": "Blazer",
+      "vehicleModelDate": "2025",
+      "vehicleConfiguration": "LT (2LT) FWD",
+      "vehicleIdentificationNumber": "3GNKBCR40SS250075",
+      "sku": "P390",
+      "color": "White",
+      "vehicleInteriorColor": "Jet Black/Medium Gray",
+      "itemCondition": "https://schema.org/UsedCondition",
+      "mileageFromOdometer": {
+       "@type": "QuantitativeValue",
+       "value": 23315,
+       "unitCode": "SMI"
+      },
+      "driveWheelConfiguration": "https://schema.org/FrontWheelDriveConfiguration",
+      "vehicleTransmission": "9-speed automatic"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "item": {
+      "@type": "Car",
+      "@id": "https://www.gorcauto.com/inventory/display/used/2019/Ford/Escape/1FMCU0F79KUB85114/#vehicle",
+      "name": "Used 2019 Ford Escape",
+      "url": "https://www.gorcauto.com/inventory/display/used/2019/Ford/Escape/1FMCU0F79KUB85114/",
+      "image": "https://images.otf3.pixelmotiondemo.com/800x600/2SW81-20261203071841.jpg",
+      "brand": {
+       "@type": "Brand",
+       "name": "Ford"
+      },
+      "model": "Escape",
+      "vehicleModelDate": "2019",
+      "vehicleIdentificationNumber": "1FMCU0F79KUB85114",
+      "sku": "P384A",
+      "color": "Lightning Blue",
+      "vehicleInteriorColor": "Charcoal Black/Chromite Gray Cloth",
+      "itemCondition": "https://schema.org/UsedCondition",
+      "mileageFromOdometer": {
+       "@type": "QuantitativeValue",
+       "value": 89673,
+       "unitCode": "SMI"
+      },
+      "vehicleTransmission": "6-speed automatic"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "item": {
+      "@type": "Car",
+      "@id": "https://www.gorcauto.com/inventory/display/used/2022/Volkswagen/Tiguan/3VV3B7AX1NM097744/#vehicle",
+      "name": "Used 2022 Volkswagen Tiguan",
+      "url": "https://www.gorcauto.com/inventory/display/used/2022/Volkswagen/Tiguan/3VV3B7AX1NM097744/",
+      "image": "https://images.otf3.pixelmotiondemo.com/800x600/s2iY0-20261111054841.jpg",
+      "brand": {
+       "@type": "Brand",
+       "name": "Volkswagen"
+      },
+      "model": "Tiguan",
+      "vehicleModelDate": "2022",
+      "vehicleIdentificationNumber": "3VV3B7AX1NM097744",
+      "sku": "P407",
+      "color": "Deep Black Pearl",
+      "vehicleInteriorColor": "Titan Black",
+      "itemCondition": "https://schema.org/UsedCondition",
+      "mileageFromOdometer": {
+       "@type": "QuantitativeValue",
+       "value": 69461,
+       "unitCode": "SMI"
+      },
+      "vehicleTransmission": "8-speed automatic"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>

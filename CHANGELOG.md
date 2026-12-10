@@ -2,6 +2,10 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-10: RC Featured Vehicles review page (Alpha, for Sean)
+
+Branch `rc-featured-vehicles`. New folder `reviews/2026-12-10-rc-featured-vehicles-f241ef/` (page, paste panel, notes, and `files/` with the JSON-LD for Val and the data and build script for refreshes). Nicky built it 12/9; Alpha re-checked all 16 units live on 12/10 and fixed the used price display, the FAQ format, the FAQ schema placement and the photo claim.
+
 ## 2026-12-09: Preview-first layout on every review page (Alpha, for Sean)
 
 Branch `alpha/2026-12-09-preview-first-layout`. Nothing deleted; no review folder changed.

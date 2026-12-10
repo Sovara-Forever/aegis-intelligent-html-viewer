@@ -1,0 +1,62 @@
+{
+  "slug": "2026-12-10-rc-featured-vehicles-f241ef",
+  "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+  "title": "RC Featured Vehicles: permanent page, 16 manager picks (new + used)",
+  "store": "rc",
+  "store_label": "RC Auto Group",
+  "cms": "Pixel Motion",
+  "cms_rules": "pixel-motion",
+  "post_id": "new page (not pasted)",
+  "sha256": "f241ef22c35826c739fda3ad98efc578fd7bd85503c283b6f7899ca273f0f4e5",
+  "created": "2026-12-10",
+  "status": "draft",
+  "paste": {
+    "status_note": "Checked live by Alpha 12/10/2026 6-7 AM ET: all 16 units InStock, not sale pending, not in transit, prices unchanged; slug free (redirects home); staff, contact, pre-approval and trade pages exist. Re-check prices the morning of paste if it is not 12/10. JSON-LD (Block B) is NOT pasted: RC strips it, so it goes to Val: https://sovara-forever.github.io/aegis-intelligent-html-viewer/reviews/2026-12-10-rc-featured-vehicles-f241ef/files/block-B.jsonld",
+    "post_title": "Featured New & Used Vehicles in Newell, WV",
+    "slug": "featured-vehicles-in-newell-wv",
+    "expected_url": "https://www.gorcauto.com/featured-vehicles-in-newell-wv/",
+    "publish_date": "2026-12-10 (a Page, so the date is not in the URL)",
+    "meta_title": "Featured New & Used Vehicles in Newell, WV | RC Auto Group",
+    "meta_description": "New and used vehicles picked by our managers at RC Chrysler Dodge Jeep Ram in Newell, WV. Every card shows the stock number, VIN and RC Price.",
+    "og_title": "Featured New & Used Vehicles in Newell, WV",
+    "og_description": "New and used vehicles picked by our managers at RC Chrysler Dodge Jeep Ram in Newell, WV, each with its stock number, VIN and price.",
+    "faq": [
+      {
+        "q": "Is this the whole RC inventory?",
+        "a": "No. These are 16 vehicles our managers picked from our lot in Newell. Our full new and used inventory pages show every vehicle we have today."
+      },
+      {
+        "q": "What does the price on each card include?",
+        "a": "The RC Price includes the $575 doc fee. Tax, title and license are extra. New-vehicle RC Prices include the manufacturer incentives listed on each vehicle's detail page; some apply to retail purchases only and can change or end. On used vehicles, the big number is the price any buyer pays; the lower RC Price applies with in-house financing, a trade-in, loyalty or affiliate status."
+      },
+      {
+        "q": "Can I trade in my current vehicle?",
+        "a": "Yes. Start on our Value Your Trade page, or bring your vehicle to 845 Washington St in Newell and we will appraise it."
+      },
+      {
+        "q": "Can I apply for financing before I visit?",
+        "a": "Yes. Our Get Pre-Approved page lets you apply for financing online before you come in."
+      },
+      {
+        "q": "How often does this list change?",
+        "a": "Our sales managers update this list as vehicles sell. The prices on this page were checked on December 10, 2026. Each vehicle's detail page always shows today's price."
+      },
+      {
+        "q": "How do I check a VIN for open recalls?",
+        "a": "Enter the 17-character VIN at nhtsa.gov/recalls. Every VIN on this page is printed on its card and in the disclaimer below."
+      }
+    ],
+    "steps": [
+      "Pixel Motion admin: Pages > Add New (a Page, not a Post). Paste the Post title into the title field. The theme does not print it; the body carries the H1.",
+      "Set the URL slug to featured-vehicles-in-newell-wv.",
+      "Add ONE Custom HTML block, Text tab only (never Visual), and paste the Body. It is one line on purpose: line breaks turn into gaps.",
+      "Images: nothing to upload. Each card shows that vehicle's own photo from Pixel Motion's inventory image server, the same photo as its detail page. If a photo is missing after a unit sells, that unit comes off the page at the next refresh.",
+      "Fill Meta Title, Meta Description, Facebook title and Facebook description from the fields below. For the Facebook image, use the Durango (first card) photo from its detail page if the page has an image field.",
+      "If the Page editor has the 'FAQ Schema' box, paste the 6 FAQ pairs below. If it does not, skip it: the FAQs stay visible on the page, and tell Alpha.",
+      "Publish, then PM Clear Cache.",
+      "Menu (Sean): Appearance > Menus > add this page as a top-level item labeled Featured, placed right after Used. Save the menu and clear the cache again.",
+      "Send Val the JSON-LD file (link in the note above) to load on this URL only.",
+      "Tell Alpha the page is up: Alpha checks the live URL (1 H1, breadcrumb, 16 cards, prices against each detail page, phone link, mobile at 390px), logs it and retires this preview."
+    ]
+  }
+}
