@@ -7,16 +7,16 @@
   "cms": "WordPress (Divi + Rank Math)",
   "cms_rules": "wordpress-divi",
   "post_id": "new (not pasted)",
-  "sha256": "00dd5e0f158396dd2cc64a41a425dff809540d77771c8f248fa9557ec0b8ab49",
+  "sha256": "17ccdb9211a1c898290beacb0133cf5797e962d2b9b01846318c3072955ca60d",
   "created": "2026-11-30",
-  "status": "draft",
+  "status": "approved",
   "paste": {
-    "status_note": "Owner-verify claims are highlighted in yellow (<mark>). The paste gate stays FAIL until each is confirmed (remove the <mark> tags) or the claim is cut. Open claims: 3 to 6 weeks (x2), 4-year workmanship warranty. Images already point to the KBW Media Library (checked 11/30).",
+    "status_note": "Sean cleared all yellow claims 12/10: the six site-backed claims match kitchensbywoodys.com (/our-process/, /bathroom/, /cabinets/). The 3-6 week bathroom timeline stays in the text but is not on the KBW site: log it as owner-unconfirmed. Visible FAQ added (3 Q&As, H3 + P, no FAQ schema). Dates and wording match the 12/12, 12/16, 12/19, 12/29 plan. BACK-FILL after Part 4 (live 12/16): edit this post and re-link the bridge title in the blue box with: <a href=\"/2027-kitchen-outdoor-design-trends-west-virginia/\">2027 Kitchen Craftsmanship &amp; Four-Season Outdoor Living Trends Across WV</a> Images point to the KBW Media Library (all 200 on 12/10).",
     "post_title": "Reclaim Your Routine After Holiday Houseguests: A Winter Guide to Tub-to-Shower Conversions & Custom Vanities",
     "slug": "winter-bathroom-remodel-tub-to-shower-guide",
-    "publish_date": "2026-12-12 (publish with Parts 1 and 2, after owner claims are confirmed)",
+    "publish_date": "2026-12-12 (Parts 1-3 go live together)",
     "expected_url": "https://kitchensbywoodys.com/winter-bathroom-remodel-tub-to-shower-guide/",
-    "category": "Bathroom Remodeling (not on the site yet: use 'kitchen remodeling' or General until an Admin adds it)",
+    "category": "kitchen remodeling",
     "meta_title": "Winter Bathroom Remodeling: Tub-to-Shower & Vanity Guide",
     "meta_description": "Hosted holiday guests with an outdated bath? Discover how a 3-to-6-week bathroom remodel, tub-to-shower conversion, and 4-year warranty refresh your home.",
     "image_alt": "Contemporary walk-in shower and custom bathroom remodel in West Virginia by Kitchens By Woody's",
@@ -25,11 +25,11 @@
       "Before pasting: the paste file must pass tools/paste_gate.py --cms wordpress-divi (no doctype/head/body/H1, no REPLACE_WITH_IMAGE token, no open <mark data-claim> owner checks).",
       "Posts > Add New. Paste the Post title into Add title (WordPress prints it as the H1).",
       "Add a Custom HTML block (+ > Custom HTML) and paste the Body.",
-      "Post sidebar: set the URL slug, Category (use 'kitchen remodeling' or General until an Admin adds the series categories), Featured image = Image 1, Author if available.",
+      "Post sidebar: set the URL slug, Category = kitchen remodeling (no new categories), Featured image = Image 1, Author if available.",
       "Rank Math icon > Edit Snippet: paste the meta title and meta description.",
       "Preview desktop and mobile: 1 H1, both images load, the Part X of 6 badge shows, /contact/ link works.",
       "Forward link: this post links to Part 4 (/2027-kitchen-outdoor-design-trends-west-virginia/), which goes live 12/16. Until then, unlink that one anchor in the draft (keep the words) and log a back-fill.",
-      "Click Save draft only (never Publish or Schedule). Sean or Shay publishes after the KBW owner confirms every yellow claim. Mark DRAFT SAVED in the tracker with the draft's edit link."
+      "Publish per Sean's go in the tracker row (Parts 1-3 together; Parts 4-6 on their dates at 8:30 AM ET). Take desktop + mobile screenshots of the live post, then on the Actions row set Status, Pasted/Verified dates, Proof link = live URL, Done summary, and Last verified by. Never type in Actions C, M or N."
     ]
   }
 }

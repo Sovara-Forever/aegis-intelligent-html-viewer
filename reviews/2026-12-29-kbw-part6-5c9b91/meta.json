@@ -7,16 +7,16 @@
   "cms": "WordPress (Divi + Rank Math)",
   "cms_rules": "wordpress-divi",
   "post_id": "new (not pasted)",
-  "sha256": "5c9b91aa5d7a1426bbd585c705866a4451564c5f0db1eca95b963fc73fe068da",
+  "sha256": "5fe93668ab376bbb0db30ff36aa36f0279fd01377eff1d26ae27b2311164ae02",
   "created": "2026-11-30",
-  "status": "draft",
+  "status": "approved",
   "paste": {
-    "status_note": "Owner-verify claims are highlighted in yellow (<mark>). The paste gate stays FAIL until each is confirmed (remove the <mark> tags) or the claim is cut. Open claims: 3-to-6-week, 4-year workmanship warranty. Images already point to the KBW Media Library (checked 11/30).",
+    "status_note": "Sean cleared all yellow claims 12/10: the six site-backed claims match kitchensbywoodys.com (/our-process/, /bathroom/, /cabinets/). The 3-6 week bathroom timeline stays in the text but is not on the KBW site: log it as owner-unconfirmed. Visible FAQ added (3 Q&As, H3 + P, no FAQ schema). Dates and wording match the 12/12, 12/16, 12/19, 12/29 plan. Images point to the KBW Media Library (all 200 on 12/10).",
     "post_title": "Off Work Between Christmas and New Year’s? Your 15-Minute Prep Checklist Before Visiting Our Barboursville Showroom",
     "slug": "barboursville-kitchen-bath-showroom-prep-checklist",
     "publish_date": "2026-12-29 8:30 AM ET",
     "expected_url": "https://kitchensbywoodys.com/barboursville-kitchen-bath-showroom-prep-checklist/",
-    "category": "Kitchen Remodeling (not on the site yet: use 'kitchen remodeling' or General until an Admin adds it)",
+    "category": "kitchen remodeling",
     "meta_title": "Visiting Our Barboursville Kitchen & Bath Showroom (Guide)",
     "meta_description": "Off work between Christmas and New Year's? Use this 15-minute prep checklist before visiting the Kitchens By Woody's showroom in Barboursville, WV for 2027.",
     "image_alt": "Modern farmhouse kitchen design planned at the Kitchens By Woody's Barboursville showroom",
@@ -25,10 +25,10 @@
       "Before pasting: the paste file must pass tools/paste_gate.py --cms wordpress-divi (no doctype/head/body/H1, no REPLACE_WITH_IMAGE token, no open <mark data-claim> owner checks).",
       "Posts > Add New. Paste the Post title into Add title (WordPress prints it as the H1).",
       "Add a Custom HTML block (+ > Custom HTML) and paste the Body.",
-      "Post sidebar: set the URL slug, Category (use 'kitchen remodeling' or General until an Admin adds the series categories), Featured image = Image 1, Author if available.",
+      "Post sidebar: set the URL slug, Category = kitchen remodeling (no new categories), Featured image = Image 1, Author if available.",
       "Rank Math icon > Edit Snippet: paste the meta title and meta description.",
       "Preview desktop and mobile: 1 H1, both images load, the Part X of 6 badge shows, /contact/ link works.",
-      "Click Save draft only (never Publish or Schedule). Sean or Shay publishes after the KBW owner confirms every yellow claim. Mark DRAFT SAVED in the tracker with the draft's edit link."
+      "Publish per Sean's go in the tracker row (Parts 1-3 together; Parts 4-6 on their dates at 8:30 AM ET). Take desktop + mobile screenshots of the live post, then on the Actions row set Status, Pasted/Verified dates, Proof link = live URL, Done summary, and Last verified by. Never type in Actions C, M or N."
     ]
   }
 }

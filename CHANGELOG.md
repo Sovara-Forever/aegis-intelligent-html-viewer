@@ -2,6 +2,16 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-10: KBW year-end series final pass (Alpha, Sean approved 12/10)
+
+Branch `kbw-final-pass`. Six KBW review folders (page.html + meta.json), plus reviews/index.json.
+
+- Removed all 18 owner-verify marks (words kept). Six claim types match kitchensbywoodys.com; the 3-6 week bathroom timeline (Parts 3 and 6) is kept and logged as owner-unconfirmed.
+- Fixed stale wording: Part 1 "December arriving tomorrow", Part 2 "Coming Dec 4" (now "Also Published Today"), Part 3 Dec 11 to Dec 16, Part 4 Dec 18 to Dec 19, Part 5 "Last week" to "Earlier this week".
+- Unlinked the forward bridge links in Parts 3, 4 and 5 (words kept); each meta.json status note holds the exact link to back-fill once the next part is live.
+- Added a visible 3-question FAQ (H2 + H3/P, no schema) to each part, using only facts on the KBW site.
+- Category is "kitchen remodeling" for all six; new SHA-256 for each body; all six pass tools/paste_gate.py --cms wordpress-divi. Folder names keep their old hash prefix so shared links still work.
+
 ## 2026-12-10: RC Featured Vehicles review page (Alpha, for Sean)
 
 Branch `rc-featured-vehicles`. New folder `reviews/2026-12-10-rc-featured-vehicles-f241ef/` (page, paste panel, notes, and `files/` with the JSON-LD for Val and the data and build script for refreshes). Nicky built it 12/9; Alpha re-checked all 16 units live on 12/10 and fixed the used price display, the FAQ format, the FAQ schema placement and the photo claim.
