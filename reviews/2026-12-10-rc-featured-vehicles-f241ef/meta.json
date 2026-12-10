@@ -51,12 +51,14 @@
       "Set the URL slug to featured-vehicles-in-newell-wv.",
       "Add ONE Custom HTML block, Text tab only (never Visual), and paste the Body. It is one line on purpose: line breaks turn into gaps.",
       "Images: nothing to upload. Each card shows that vehicle's own photo from Pixel Motion's inventory image server, the same photo as its detail page. If a photo is missing after a unit sells, that unit comes off the page at the next refresh.",
-      "Fill Meta Title, Meta Description, Facebook title and Facebook description from the fields below. For the Facebook image, use the Durango (first card) photo from its detail page if the page has an image field.",
+      "Fill Meta Title, Meta Description and Meta Keywords, then Facebook title, Facebook description and Facebook keywords, from the fields below (keywords are comma-separated). For the Facebook image, use the Durango (first card) photo from its detail page if the page has an image field.",
       "If the Page editor has the 'FAQ Schema' box, paste the 6 FAQ pairs below. If it does not, skip it: the FAQs stay visible on the page, and tell Alpha.",
       "Publish, then PM Clear Cache.",
-      "Menu (Sean): Appearance > Menus > add this page as a top-level item labeled Featured, placed right after Used. Save the menu and clear the cache again.",
+      "Menu (Sean): Appearance > Menus > this page is a top-level item, Menu Order 4 (right after Used), No Parent. Set the Navigation Label to just: Featured (type it; do not keep the page title, which shows as 'Featured New &amp; Used...'). Save Menu, then PM Clear Cache.",
       "Send Val the JSON-LD file (link in the note above) to load on this URL only.",
       "Tell Alpha the page is up: Alpha checks the live URL (1 H1, breadcrumb, 16 cards, prices against each detail page, phone link, mobile at 390px), logs it and retires this preview."
-    ]
+    ],
+    "meta_keywords": "featured vehicles Newell WV, RC Chrysler Dodge Jeep Ram, RC Auto Group, new Jeep Newell WV, new RAM trucks Newell WV, Dodge Durango Newell WV, used trucks Newell WV, used SUVs Newell WV, used cars near Weirton WV, car dealer near East Liverpool OH, Jeep dealer near Steubenville OH, Hancock County WV car dealer",
+    "og_keywords": "RC Auto Group, RC Chrysler Dodge Jeep Ram, Newell WV, featured vehicles, new Jeep, new RAM, Dodge Durango, used trucks, used SUVs, Weirton, East Liverpool, Steubenville, Chester WV"
   }
 }

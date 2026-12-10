@@ -38,6 +38,7 @@
   add('Meta keywords',p.meta_keywords,null);
   add('Facebook / OG title',p.og_title,60);
   add('Facebook / OG description',p.og_description,160);
+  add('Facebook keywords (comma-separated)',p.og_keywords,null);
   add('Excerpt',p.excerpt,300);
   add('Featured image alt',p.image_alt,125);
   add('Body (paste exactly)',body.trim(),null, meta.cms==='Pixel Motion'?'One line, no line breaks. Custom HTML block, Text tab.':null);
