@@ -7,16 +7,16 @@
   "cms": "WordPress (Divi + Rank Math)",
   "cms_rules": "wordpress-divi",
   "post_id": "new (not pasted)",
-  "sha256": "87efb0b78a63ce55035cf72a5e368ea9445ee128e9ed0ca74c8281acce0a9609",
+  "sha256": "970a369896b913302f60dbabca8c5042c2f730d848e115eb15e63177f2cf7212",
   "created": "2026-11-30",
-  "status": "draft",
+  "status": "approved",
   "paste": {
-    "status_note": "Owner-verify claims are highlighted in yellow (<mark>). The paste gate stays FAIL until each is confirmed (remove the <mark> tags) or the claim is cut. Open claims: 8 dedicated teams, 28-Person team, 98% customer satisfaction, 4-year warranty, Lifetime Product Warranties. Images already point to the KBW Media Library (checked 11/30).",
+    "status_note": "Sean cleared all yellow claims 12/10: the six site-backed claims match kitchensbywoodys.com (/our-process/, /bathroom/, /cabinets/). Visible FAQ added (3 Q&As, H3 + P, no FAQ schema). Dates and wording match the 12/12, 12/16, 12/19, 12/29 plan. BACK-FILL after Part 6 (live 12/29): edit this post and re-link the bridge title in the blue box with: <a href=\"/barboursville-kitchen-bath-showroom-prep-checklist/\">Barboursville Showroom Visit &amp; Measurement Prep Checklist</a> Images point to the KBW Media Library (all 200 on 12/10).",
     "post_title": "In-House Crews vs. Subcontractors: Why Our 4-Year Workmanship Warranty Protects Your 2027 Remodel",
     "slug": "in-house-installers-4-year-remodeling-warranty",
     "publish_date": "2026-12-19 8:30 AM ET",
     "expected_url": "https://kitchensbywoodys.com/in-house-installers-4-year-remodeling-warranty/",
-    "category": "Kitchen Remodeling (not on the site yet: use 'kitchen remodeling' or General until an Admin adds it)",
+    "category": "kitchen remodeling",
     "meta_title": "In-House Remodelers vs. Subcontractors & a 4-Year Warranty",
     "meta_description": "Comparing WV, OH, or KY remodeling quotes for 2027? See why our 8 in-house installer teams, warehouse staging, and 4-year warranty eliminate remodeling stress.",
     "image_alt": "Transitional Divinity kitchen remodel installed by Kitchens By Woody's in-house crew",
@@ -25,11 +25,11 @@
       "Before pasting: the paste file must pass tools/paste_gate.py --cms wordpress-divi (no doctype/head/body/H1, no REPLACE_WITH_IMAGE token, no open <mark data-claim> owner checks).",
       "Posts > Add New. Paste the Post title into Add title (WordPress prints it as the H1).",
       "Add a Custom HTML block (+ > Custom HTML) and paste the Body.",
-      "Post sidebar: set the URL slug, Category (use 'kitchen remodeling' or General until an Admin adds the series categories), Featured image = Image 1, Author if available.",
+      "Post sidebar: set the URL slug, Category = kitchen remodeling (no new categories), Featured image = Image 1, Author if available.",
       "Rank Math icon > Edit Snippet: paste the meta title and meta description.",
       "Preview desktop and mobile: 1 H1, both images load, the Part X of 6 badge shows, /contact/ link works.",
       "Forward link: this post links to Part 6 (/barboursville-kitchen-bath-showroom-prep-checklist/), which goes live 12/29. Until then, unlink that one anchor in the draft (keep the words) and log a back-fill.",
-      "Click Save draft only (never Publish or Schedule). Sean or Shay publishes after the KBW owner confirms every yellow claim. Mark DRAFT SAVED in the tracker with the draft's edit link."
+      "Publish per Sean's go in the tracker row (Parts 1-3 together; Parts 4-6 on their dates at 8:30 AM ET). Take desktop + mobile screenshots of the live post, then on the Actions row set Status, Pasted/Verified dates, Proof link = live URL, Done summary, and Last verified by. Never type in Actions C, M or N."
     ]
   }
 }

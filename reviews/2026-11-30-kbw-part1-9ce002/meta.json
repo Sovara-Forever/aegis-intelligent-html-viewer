@@ -7,16 +7,16 @@
   "cms": "WordPress (Divi + Rank Math)",
   "cms_rules": "wordpress-divi",
   "post_id": "new (not pasted)",
-  "sha256": "9ce002f94a9d314707bde1e3bf0164ab9fc166e39a7f93e48122767142ed9183",
+  "sha256": "d30d3a908906f10d3cbfb175efcbcd8ecfe1edfc19c70ba7efcb74a27eb3dc90",
   "created": "2026-11-30",
-  "status": "draft",
+  "status": "approved",
   "paste": {
-    "status_note": "Owner-verify claims are highlighted in yellow (<mark>). The paste gate stays FAIL until each is confirmed (remove the <mark> tags) or the claim is cut. Open claims: 8 in-house crews, 4-year workmanship warranty, Lifetime Product Warranties, up to 60% more storage. Images already point to the KBW Media Library (checked 11/30).",
+    "status_note": "Sean cleared all yellow claims 12/10: the six site-backed claims match kitchensbywoodys.com (/our-process/, /bathroom/, /cabinets/). Visible FAQ added (3 Q&As, H3 + P, no FAQ schema). Dates and wording match the 12/12, 12/16, 12/19, 12/29 plan. Images point to the KBW Media Library (all 200 on 12/10).",
     "post_title": "Did Holiday Hosting Expose Your Kitchen’s Flaws? Why Year-End Is the Smartest Time to Plan Your 2027 Remodel",
     "slug": "year-end-kitchen-remodeling-guide-tri-state",
-    "publish_date": "2026-12-12 (publish with Parts 2 and 3, after owner claims are confirmed)",
+    "publish_date": "2026-12-12 (Parts 1-3 go live together)",
     "expected_url": "https://kitchensbywoodys.com/year-end-kitchen-remodeling-guide-tri-state/",
-    "category": "Kitchen Remodeling (not on the site yet: use 'kitchen remodeling' or General until an Admin adds it)",
+    "category": "kitchen remodeling",
     "meta_title": "Why Year-End Is the Smartest Time to Plan a Kitchen Remodel",
     "meta_description": "Did Thanksgiving hosting expose your kitchen's flaws? Learn why planning your Huntington, WV, OH, or KY remodel in December locks in winter build schedules.",
     "image_alt": "Completed open-concept kitchen remodel in Barboursville WV by Kitchens By Woody's",
@@ -25,10 +25,10 @@
       "Before pasting: the paste file must pass tools/paste_gate.py --cms wordpress-divi (no doctype/head/body/H1, no REPLACE_WITH_IMAGE token, no open <mark data-claim> owner checks).",
       "Posts > Add New. Paste the Post title into Add title (WordPress prints it as the H1).",
       "Add a Custom HTML block (+ > Custom HTML) and paste the Body.",
-      "Post sidebar: set the URL slug, Category (use 'kitchen remodeling' or General until an Admin adds the series categories), Featured image = Image 1, Author if available.",
+      "Post sidebar: set the URL slug, Category = kitchen remodeling (no new categories), Featured image = Image 1, Author if available.",
       "Rank Math icon > Edit Snippet: paste the meta title and meta description.",
       "Preview desktop and mobile: 1 H1, both images load, the Part X of 6 badge shows, /contact/ link works.",
-      "Click Save draft only (never Publish or Schedule). Sean or Shay publishes after the KBW owner confirms every yellow claim. Mark DRAFT SAVED in the tracker with the draft's edit link."
+      "Publish per Sean's go in the tracker row (Parts 1-3 together; Parts 4-6 on their dates at 8:30 AM ET). Take desktop + mobile screenshots of the live post, then on the Actions row set Status, Pasted/Verified dates, Proof link = live URL, Done summary, and Last verified by. Never type in Actions C, M or N."
     ]
   }
 }
