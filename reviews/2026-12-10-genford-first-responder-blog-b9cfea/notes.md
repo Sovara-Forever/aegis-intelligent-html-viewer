@@ -40,3 +40,6 @@
 ## Dec 11 sign-off
 - Sean confirmed Jim approved every highlighted claim. All yellow marks removed; status approved; paste gate PASS on the body.
 - 2026 Section 179 figures checked against IRS Rev. Proc. 2025-32, section 4.24 ($2,560,000 limit, $4,090,000 phase-out, $32,000 SUV cap).
+
+## Dec 11: re-dated
+- Publish moved to Sat Dec 12, 2026 (URL /2026/december/12/, byline and JSON-LD dates updated).
