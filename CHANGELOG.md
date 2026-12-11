@@ -2,6 +2,14 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-11: J3 Dec 11 and Dec 16 guide wording (Alpha, Nicky's fixes via Sean)
+
+Branch `claude/project-thread-fy1ftv`. Two J3 review folders (page.html, meta.json, notes.md).
+
+- Dec 11 freeze-thaw: "our leadership team brings over 15 years of experience." and "we will call you back within 24 hours to schedule a free, no-obligation estimate." Both marks removed (confirmed J3 facts); gate --cms base44 PASS.
+- Dec 16 shingle vs metal: labor warranty is 10 years in both places in the page text; warranty marks removed. FAQ and stored files carry no warranty text (JSON-LD is injected by the Base44 hook). Owens Corning, 500+ projects and the "24-hour response guarantee" wording keep their yellow marks.
+- Dec 21 and Dec 28 untouched. New SHA-256 for both bodies; folder names keep their old hash prefix so shared links still work.
+
 ## 2026-12-10: KBW year-end series final pass (Alpha, Sean approved 12/10)
 
 Branch `kbw-final-pass`. Six KBW review folders (page.html + meta.json), plus reviews/index.json.
