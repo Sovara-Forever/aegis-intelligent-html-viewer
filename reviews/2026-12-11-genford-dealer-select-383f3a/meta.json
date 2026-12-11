@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-11-genford-dealer-select-383f3a",
+  "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+  "title": "Gen Ford Dealer Select Pre-Owned: Dec 11 price and vehicle refresh",
+  "store": "genford",
+  "store_label": "Generations Ford",
+  "cms": "Dealer.com",
+  "cms_rules": "dealer-com",
+  "post_id": "live page update",
+  "sha256": "383f3a3f23e05e3fc53e0f46bd1ad0909681c962b5836fadf2324acd51930fec",
+  "created": "2026-12-11",
+  "status": "approved",
+  "paste": {
+    "status_note": "Refresh of the LIVE page. Same layout, copy and schema as the Nov 27 version; only prices, miles, dates and the two sold vehicles changed. Prices are Sale Price incl. $575 doc fee, checked on each vehicle page Dec 11, 2026. Paste gate PASS. Phone (304) 562-3315.",
+    "post_title": "Dealer Select Pre-Owned",
+    "slug": "dealer-select-pre-owned-hurricane-west-virginia",
+    "publish_date": "2026-12-11",
+    "expected_url": "https://www.generationsford.com/dealer-select-pre-owned-hurricane-west-virginia.htm",
+    "category": "Pre-Owned",
+    "live_url": "https://www.generationsford.com/dealer-select-pre-owned-hurricane-west-virginia.htm",
+    "steps": [
+      "Composer > Pages > open Dealer Select Pre-Owned Hurricane West Virginia.",
+      "Open the existing Raw HTML / content module, switch to source view, select all and delete the old code.",
+      "Paste the whole Body from this panel (one block, HTML and JSON-LD together), Save, preview desktop and mobile.",
+      "Publish. Then ping Alpha to re-check the live page with Firecrawl and Rich Results Test."
+    ]
+  }
+}

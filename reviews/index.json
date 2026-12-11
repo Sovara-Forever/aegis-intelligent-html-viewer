@@ -277,6 +277,46 @@
       "status": "draft",
       "side_by_side": false,
       "url": "https://sovara-forever.github.io/aegis-intelligent-html-viewer/reviews/2026-12-10-rc-featured-vehicles-f241ef/"
+    },
+    {
+      "slug": "2026-12-11-genford-dealer-select-383f3a",
+      "client": "Generations Ford",
+      "store": "genford",
+      "page_id": "live page update",
+      "date": "2026-12-11",
+      "status": "approved",
+      "side_by_side": false,
+      "url": "https://sovara-forever.github.io/aegis-intelligent-html-viewer/reviews/2026-12-11-genford-dealer-select-383f3a/"
+    },
+    {
+      "slug": "2026-12-11-genford-section-179-offer-dbc618",
+      "client": "Generations Ford",
+      "store": "genford",
+      "page_id": "new (live)",
+      "date": "2026-12-11",
+      "status": "approved",
+      "side_by_side": false,
+      "url": "https://sovara-forever.github.io/aegis-intelligent-html-viewer/reviews/2026-12-11-genford-section-179-offer-dbc618/"
+    },
+    {
+      "slug": "2026-12-14-genford-section-179-blog-6e8fee",
+      "client": "Generations Ford",
+      "store": "genford",
+      "page_id": "new (not pasted)",
+      "date": "2026-12-14",
+      "status": "approved",
+      "side_by_side": false,
+      "url": "https://sovara-forever.github.io/aegis-intelligent-html-viewer/reviews/2026-12-14-genford-section-179-blog-6e8fee/"
+    },
+    {
+      "slug": "2026-12-17-genford-section-179-trucks-00259b",
+      "client": "Generations Ford",
+      "store": "genford",
+      "page_id": "new (not pasted)",
+      "date": "2026-12-17",
+      "status": "approved",
+      "side_by_side": false,
+      "url": "https://sovara-forever.github.io/aegis-intelligent-html-viewer/reviews/2026-12-17-genford-section-179-trucks-00259b/"
     }
   ]
 }
