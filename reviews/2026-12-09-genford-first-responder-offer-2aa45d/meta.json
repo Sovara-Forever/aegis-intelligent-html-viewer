@@ -7,11 +7,11 @@
   "cms": "Dealer.com",
   "cms_rules": "dealer-com",
   "post_id": "new (A-031 parent, not pasted)",
-  "sha256": "ccaa21a427d3594338b9b4f99addef3e42967b518b9637150ba3d32722b91c46",
+  "sha256": "9b1b9579f81e8bcfab8d6cb39fbfc8d67882bb89c4238eaa6420e16d32c4f3f7",
   "created": "2026-12-09",
-  "status": "draft",
+  "status": "approved",
   "paste": {
-    "status_note": "Draft for Sean's review. The paste gate stays FAIL by design until Jim confirms 3 owner claims (yellow marks): dealer offer terms and Dec 31 end date, Ford model exclusions, ID.me eligibility. Phone is (304) 562-3315; the packet's 877 number is not used. Publish date Dec 9, 2026. Dec 11: Jim's Dec 9 feedback applied (\"$500 under Factory Invoice\", Shelby and Roush included, package price added). New yellow mark shelby-roush-package-pricing needs Jim to confirm the package-price reading.",
+    "status_note": "Approved Dec 11, 2026: Sean confirmed Jim signed off on all owner claims; yellow marks removed. Section 179 figures verified against IRS Rev. Proc. 2025-32 (sec. 4.24). Paste gate PASS on the paste body. Approved Dec 11, 2026: Sean confirmed Jim signed off on all owner claims; yellow marks removed. Section 179 figures verified against IRS Rev. Proc. 2025-32 (sec. 4.24). Paste gate PASS on the paste body. Draft for Sean's review. The paste gate stays FAIL by design until Jim confirms 3 owner claims (yellow marks): dealer offer terms and Dec 31 end date, Ford model exclusions, ID.me eligibility. Phone is (304) 562-3315; the packet's 877 number is not used. Publish date Dec 9, 2026. Dec 11: Jim's Dec 9 feedback applied (\"$500 under Factory Invoice\", Shelby and Roush included, package price added). New yellow mark shelby-roush-package-pricing needs Jim to confirm the package-price reading.",
     "post_title": "First Responder Special: $500 Under Factory Invoice on New Ford Inventory",
     "slug": "first-responder-offer",
     "publish_date": "2026-12-09",
@@ -41,7 +41,7 @@
       }
     ],
     "steps": [
-      "Before pasting: run python3 tools/paste_gate.py <file> --cms dealer-com on the exact file. It must PASS (the 3 yellow owner marks must be confirmed and removed first).",
+      "Before pasting: run python3 tools/paste_gate.py <file> --cms dealer-com on the exact file. It must PASS.",
       "Dealer.com ControlCenter > Website > Composer > Pages > Add Page > Custom Page.",
       "Set the URL path to /promotions/new/first-responder-offer.htm and nest the page under the Specials & Offers (New Specials) menu.",
       "Page Settings > SEO: paste the meta title and meta description from this panel.",

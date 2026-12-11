@@ -61,3 +61,7 @@ Descriptions (all 90 characters or fewer):
 - Preview: Ask your tax pro about Section 179, then pick an in-stock truck or van.
 - Body: Small business owners: a qualifying truck or van placed in service by December 31, 2026 may count on this year's taxes under Section 179. Generations Ford has new F-150, Super Duty, Transit and Roush F-150 units in stock and ready to deliver. Talk to your tax professional, then call (304) 562-3315 or see the Business Tax Sale page. Generations Ford does not provide tax advice.
 - SMS (under 160): Generations Ford: put a new work truck or van in service by 12/31. Ask your tax pro about Sec. 179. In stock now: (304) 562-3315 Reply STOP to opt out
+
+## Dec 11 sign-off
+- Sean confirmed Jim approved every highlighted claim. All yellow marks removed; status approved; paste gate PASS on the body.
+- 2026 Section 179 figures checked against IRS Rev. Proc. 2025-32, section 4.24 ($2,560,000 limit, $4,090,000 phase-out, $32,000 SUV cap).

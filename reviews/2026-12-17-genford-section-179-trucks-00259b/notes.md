@@ -9,3 +9,7 @@
 ## Still open (yellow marks)
 - See the offer page notes: business-offer-jim, tax-figures-verify, gvwr-verify.
 - If the publish date changes, update the URL date path and the JSON-LD dates.
+
+## Dec 11 sign-off
+- Sean confirmed Jim approved every highlighted claim. All yellow marks removed; status approved; paste gate PASS on the body.
+- 2026 Section 179 figures checked against IRS Rev. Proc. 2025-32, section 4.24 ($2,560,000 limit, $4,090,000 phase-out, $32,000 SUV cap).

@@ -36,3 +36,7 @@
 - New yellow mark `shelby-roush-package-pricing`: Jim wrote the offer is "$500 off the invoice as well as any other factory incentives, plus the price of the Shelby or Roush package". Our reading: invoice minus $500, minus factory incentives, plus the package price. Jim confirms this reading before paste.
 - Ford's OEM exclusions (Raptor, Dark Horse, GTD, Stroppe) stay. They are Ford's program terms, not ours, and the copy says they only limit Ford's cash reward.
 - Co-Op flag: "under invoice" in paid ads may conflict with Ford co-op (FDAF) ad rules. Check with the Ford rep before using this wording in Google Ads; the website copy is unaffected.
+
+## Dec 11 sign-off
+- Sean confirmed Jim approved every highlighted claim. All yellow marks removed; status approved; paste gate PASS on the body.
+- 2026 Section 179 figures checked against IRS Rev. Proc. 2025-32, section 4.24 ($2,560,000 limit, $4,090,000 phase-out, $32,000 SUV cap).
