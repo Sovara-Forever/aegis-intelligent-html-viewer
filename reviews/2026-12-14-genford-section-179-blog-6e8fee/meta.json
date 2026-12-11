@@ -1,0 +1,57 @@
+{
+  "slug": "2026-12-14-genford-section-179-blog-6e8fee",
+  "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+  "title": "Gen Ford blog 1: Section 179 for WV small business owners",
+  "store": "genford",
+  "store_label": "Generations Ford",
+  "cms": "Dealer.com",
+  "cms_rules": "dealer-com",
+  "post_id": "new (not pasted)",
+  "sha256": "6e8fee49f5b3b2cbd570e0e6bd55205cf992e4aaca32f52abc27da2744ac4867",
+  "created": "2026-12-11",
+  "status": "draft",
+  "paste": {
+    "status_note": "Draft for Sean's review. Gate stays FAIL by design until the yellow owner marks are confirmed: tax-figures-verify, gvwr-verify, business-offer-jim (footer). Phone (304) 562-3315. Publish 2026-12-14.",
+    "post_title": "Section 179 for WV Small Business Owners: How a New Ford Can Count on Your 2026 Taxes",
+    "slug": "section-179-wv-small-business-new-ford",
+    "publish_date": "2026-12-14",
+    "expected_url": "https://www.generationsford.com/blog/2026/december/14/section-179-wv-small-business-new-ford.htm",
+    "category": "New Inventory",
+    "meta_title": "Section 179 for WV Small Businesses | New Ford",
+    "meta_description": "How WV small business owners can use Section 179 on a new Ford truck or van placed in service by Dec 31, 2026. Generations Ford, Hurricane, WV.",
+    "meta_keywords": "section 179 wv, section 179 2026, small business vehicle tax deduction, ford truck tax write off, 6000 lb gvwr vehicles, hurricane wv ford dealer",
+    "og_title": "Section 179 and Your Next Ford: A WV Business Owner's Guide",
+    "og_description": "How a new Ford truck or van placed in service by Dec 31, 2026 can count on your taxes. From Generations Ford in Hurricane, WV.",
+    "excerpt": "A qualifying business vehicle purchased and placed in service by December 31, 2026 may be deductible this year under Section 179. Here is what WV business owners should know before they buy.",
+    "faq": [
+      {
+        "q": "When does a vehicle have to be in service to count for 2026?",
+        "a": "For a calendar-year business, the vehicle must be purchased and placed in service, meaning delivered and ready for business use, by December 31, 2026. Ordering a vehicle in December is not enough if it is delivered in January. Our in-stock inventory can be delivered before the deadline."
+      },
+      {
+        "q": "How much business use does a vehicle need for Section 179?",
+        "a": "The vehicle must be used more than 50% for business in the year it is placed in service. Exactly 50% does not qualify. Keep a mileage log from day one so your tax professional can support the deduction."
+      },
+      {
+        "q": "What are the 2026 Section 179 limits?",
+        "a": "For tax years beginning in 2026, the IRS sets the Section 179 expensing limit at $2,560,000, with a phase-out starting at $4,090,000 of qualifying property, and a $32,000 cap for qualifying SUVs rated 6,001 to 14,000 lb GVWR (Rev. Proc. 2025-32). Qualified property acquired and placed in service after January 19, 2025 may also be eligible for 100% bonus depreciation. Your tax professional confirms what applies to your business."
+      },
+      {
+        "q": "Can I finance or lease and still use Section 179?",
+        "a": "A financed purchase can qualify, because the deduction is based on the vehicle being purchased and placed in service, not on paying cash. A lease is treated differently. Ask your tax professional which structure fits your business, and our finance team builds the numbers both ways."
+      },
+      {
+        "q": "Does Generations Ford give tax advice?",
+        "a": "No. We help you pick a qualifying vehicle, print the GVWR label and build sheet, and deliver it before the deadline. Your tax professional decides how Section 179 or bonus depreciation applies to your business."
+      }
+    ],
+    "steps": [
+      "Publish only after the Section 179 offer page is live (this post links to it).",
+      "Run python3 tools/paste_gate.py on the exact paste file. It must PASS (yellow marks confirmed and removed).",
+      "Dealer.com SmartBlog > New Post: paste the Post title into the Title field (Dealer.com prints it as the H1).",
+      "Paste the Body into BOTH the Desktop and Mobile content fields (source view).",
+      "Set slug, category, meta title, meta description and meta keywords from this panel. Publish date Dec 14, 2026.",
+      "Save, preview desktop and mobile, view source for our JSON-LD, then publish after Sean's OK and mark PASTED."
+    ]
+  }
+}

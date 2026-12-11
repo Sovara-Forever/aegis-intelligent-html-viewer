@@ -1,0 +1,58 @@
+{
+  "slug": "2026-12-11-genford-section-179-offer-dbc618",
+  "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+  "title": "Gen Ford Section 179 year-end business tax sale (specials subpage)",
+  "store": "genford",
+  "store_label": "Generations Ford",
+  "cms": "Dealer.com",
+  "cms_rules": "dealer-com",
+  "post_id": "new (not pasted)",
+  "sha256": "dbc618176e5788333440864199011565781517d53795243273d161a62df9cedf",
+  "created": "2026-12-11",
+  "status": "draft",
+  "paste": {
+    "status_note": "Draft for Sean's review. Gate stays FAIL by design until the yellow owner marks are confirmed: business-offer-jim (Jim names the business offer), tax-figures-verify (2026 IRS figures), ford-pro-incentives-verify (Ford Pro programs), gvwr-verify (model GVWR list). Phone (304) 562-3315. Publish 2026-12-11.",
+    "post_title": "Year-End Business Tax Sale: Section 179 on New Ford Trucks, Vans & SUVs",
+    "slug": "section-179-business-tax-sale",
+    "publish_date": "2026-12-11",
+    "expected_url": "https://www.generationsford.com/promotions/new/section-179-business-tax-sale.htm",
+    "category": "Specials",
+    "meta_title": "Section 179 Business Tax Sale | Generations Ford",
+    "meta_description": "Put a new Ford truck, van or SUV in service by Dec 31, 2026 at Generations Ford in Hurricane, WV. See how Section 179 works for small businesses.",
+    "meta_keywords": "section 179 ford, section 179 vehicles 2026, business truck tax deduction wv, ford work truck hurricane wv, year end tax sale ford, roush f-150 business",
+    "og_title": "Year-End Business Tax Sale at Generations Ford",
+    "og_description": "WV small business owners: put a new Ford to work by Dec 31, 2026 and ask your tax pro about Section 179.",
+    "excerpt": "Small business owners near Hurricane, WV can put a new in-stock Ford to work before December 31, 2026. Here is how Section 179 works and what to ask your tax professional.",
+    "faq": [
+      {
+        "q": "When does a vehicle have to be in service to count for 2026?",
+        "a": "For a calendar-year business, the vehicle must be purchased and placed in service, meaning delivered and ready for business use, by December 31, 2026. Ordering a vehicle in December is not enough if it is delivered in January. Our in-stock inventory can be delivered before the deadline."
+      },
+      {
+        "q": "How much business use does a vehicle need for Section 179?",
+        "a": "The vehicle must be used more than 50% for business in the year it is placed in service. Exactly 50% does not qualify. Keep a mileage log from day one so your tax professional can support the deduction."
+      },
+      {
+        "q": "Which new Fords are rated over 6,000 lb GVWR?",
+        "a": "Most new F-150 and Super Duty pickups, the Expedition, and the Transit cargo van are rated above 6,000 lb GVWR. GVWR varies by configuration, so check the Gross Vehicle Weight Rating on the door-jamb label of the exact VIN. Our team prints it for you before you buy."
+      },
+      {
+        "q": "What are the 2026 Section 179 limits?",
+        "a": "For tax years beginning in 2026, the IRS sets the Section 179 expensing limit at $2,560,000, with a phase-out starting at $4,090,000 of qualifying property, and a $32,000 cap for qualifying SUVs rated 6,001 to 14,000 lb GVWR (Rev. Proc. 2025-32). Qualified property acquired and placed in service after January 19, 2025 may also be eligible for 100% bonus depreciation. Your tax professional confirms what applies to your business."
+      },
+      {
+        "q": "Can I finance or lease and still use Section 179?",
+        "a": "A financed purchase can qualify, because the deduction is based on the vehicle being purchased and placed in service, not on paying cash. A lease is treated differently. Ask your tax professional which structure fits your business, and our finance team builds the numbers both ways."
+      }
+    ],
+    "steps": [
+      "Before pasting: run python3 tools/paste_gate.py <file> --cms dealer-com on the exact file (strip the PASTE-BODY markers first). It must PASS: Jim confirms the business offer, a tax pro or Sean confirms the 2026 figures, and the yellow marks are removed.",
+      "Dealer.com ControlCenter > Website > Composer > Pages > Add Page > Custom Page.",
+      "Set the URL path to /promotions/new/section-179-business-tax-sale.htm and nest it under Specials & Offers (New Specials).",
+      "Page Settings > SEO: paste the meta title, meta description and meta keywords from this panel.",
+      "Add a Content/Text widget in source view and paste the Body up to (not including) the JSON-LD script.",
+      "Drag a Raw HTML (Code) module to the bottom of the layout and paste the JSON-LD script block. Never inject schema through Google Tag Manager.",
+      "Save, preview desktop and mobile, then Publish after Sean's OK. Test the live URL in Rich Results Test and mark PASTED in the tracker."
+    ]
+  }
+}
