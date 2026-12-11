@@ -46,7 +46,7 @@ Headlines (all 30 characters or fewer):
 - Shop New Ford Work Trucks
 
 Descriptions (all 90 characters or fewer):
-- Put a new Ford truck or van in service by Dec 31, 2026. Ask your tax pro about Section 179.
+- Put a new Ford truck or van in service by Dec 31, 2026. Ask your tax pro about Sec. 179.
 - F-150, Super Duty and Transit in stock in Hurricane, WV. We print the GVWR label per VIN.
 - Year-end business pricing on new in-stock Fords. Generations Ford, 201 Orchard Park Rd.
 - Roush and Shelby F-150 builds in stock now. Deliver before year-end. Call (304) 562-3315.
