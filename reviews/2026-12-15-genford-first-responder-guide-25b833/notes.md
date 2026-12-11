@@ -28,3 +28,10 @@
 - The packet's phone (877) 403-3892 was not used; (304) 562-3315 was verified on earlier Gen Ford reviews.
 - Link target: the First Responder Offer page (Dec 9) must be live before this post publishes. Model pages for F-150, Explorer and Bronco are not linked yet (only New Inventory and Super Duty URLs are verified).
 - Packet changes: Bronco Sport described with standard AWD (packet said standard 4x4 for both); Escape not named (confirm it is still in stock before adding); the line about MSRP vs invoice spread was cut as an unsupported claim.
+
+## Dec 11 update: Jim's feedback (via Halsey, Dec 9)
+- Wording changed to "$500 under Factory Invoice" everywhere, including meta, JSON-LD and the blog slug (not yet published, so no redirect needed).
+- Dealer offer has no vehicle exceptions: in-stock Shelby and Roush vehicles are now named as included, in the visible FAQ, the JSON-LD FAQ and the disclaimer.
+- New yellow mark `shelby-roush-package-pricing`: Jim wrote the offer is "$500 off the invoice as well as any other factory incentives, plus the price of the Shelby or Roush package". Our reading: invoice minus $500, minus factory incentives, plus the package price. Jim confirms this reading before paste.
+- Ford's OEM exclusions (Raptor, Dark Horse, GTD, Stroppe) stay. They are Ford's program terms, not ours, and the copy says they only limit Ford's cash reward.
+- Co-Op flag: "under invoice" in paid ads may conflict with Ford co-op (FDAF) ad rules. Check with the Ford rep before using this wording in Google Ads; the website copy is unaffected.
