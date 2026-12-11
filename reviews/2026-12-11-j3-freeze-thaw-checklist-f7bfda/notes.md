@@ -17,10 +17,13 @@
 
 ## Sources
 - Packet (Google Doc, Section 5): https://docs.google.com/document/d/1Ssj1ipldP1HKHRAUz90gV4tk1XRua1b87x9hdZR49jI/edit
-- Brand credentials as listed in the packet: WV #WV064662, BBB A+ (#0282-92032696), Owens Corning Preferred (#246313), 5-year labor warranty, open 24/7
+- Brand credentials as listed in the packet: WV #WV064662, BBB A+ (#0282-92032696), Owens Corning Preferred (#246313), 10-year labor warranty (confirmed Dec 11), open 24/7
+
+## Changes
+- Dec 11 (Nicky, via Sean): leadership line now reads "our leadership team brings over 15 years of experience."; callback line now reads "we will call you back within 24 hours to schedule a free, no-obligation estimate." Both are confirmed J3 facts, so their yellow marks are gone. No marks remain in this post; gate (--cms base44) PASS.
 
 ## Still open
-- **Owner marks (yellow):** Jordan confirms every highlighted claim: 15+ years and 500+ projects (j3-experience), 5-year labor warranty (j3-warranty), Owens Corning Preferred #246313 (owens-corning), Alison M. BBB quote (bbb-review), Synchrony terms 6-132 months and 0% (synchrony-terms), 24-hour callback (j3-callback). Only the marks that appear in this post are in the body.
+- **Owner marks (yellow):** Jordan confirms every highlighted claim: 500+ projects (j3-experience), Owens Corning Preferred #246313 (owens-corning), Alison M. BBB quote (bbb-review), Synchrony terms 6-132 months and 0% (synchrony-terms). Confirmed Dec 11, no mark needed: leadership "over 15 years of experience", 10-year labor warranty, call back within 24 hours. Only the marks that appear in this post are in the body.
 - Also confirm: the packet's free estimates, insurance claims support, and the j3roofingwv@gmail.com contact (not marked).
 - The blog hub (/Blog, /BlogPost, BlogPost entity) is not built on Base44 yet; nothing is pasted until Jordan and Alejandro approve.
 - Phase 1, 2 and 4 of the package (layout alignment, SEO hooks, indexing and directory fixes) are not in these reviews.
