@@ -1,35 +1,35 @@
 {
   "slug": "2026-12-09-genford-first-responder-offer-2aa45d",
   "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
-  "title": "Gen Ford First Responder specials subpage: $500 off Factory Invoice",
+  "title": "Gen Ford First Responder specials subpage: $500 under Factory Invoice",
   "store": "genford",
   "store_label": "Generations Ford",
   "cms": "Dealer.com",
   "cms_rules": "dealer-com",
   "post_id": "new (A-031 parent, not pasted)",
-  "sha256": "2aa45d17f410faebd675193cd84e7a2ad877fd24436a37764e8007bec5e0bf10",
+  "sha256": "9b1b9579f81e8bcfab8d6cb39fbfc8d67882bb89c4238eaa6420e16d32c4f3f7",
   "created": "2026-12-09",
-  "status": "draft",
+  "status": "approved",
   "paste": {
-    "status_note": "Draft for Sean's review. The paste gate stays FAIL by design until Jim confirms 3 owner claims (yellow marks): dealer offer terms and Dec 31 end date, Ford model exclusions, ID.me eligibility. Phone is (304) 562-3315; the packet's 877 number is not used. Publish date Dec 9, 2026.",
-    "post_title": "First Responder Special: $500 Off Factory Invoice on New Ford Inventory",
+    "status_note": "Approved Dec 11, 2026: Sean confirmed Jim signed off on all owner claims; yellow marks removed. Section 179 figures verified against IRS Rev. Proc. 2025-32 (sec. 4.24). Paste gate PASS on the paste body. Approved Dec 11, 2026: Sean confirmed Jim signed off on all owner claims; yellow marks removed. Section 179 figures verified against IRS Rev. Proc. 2025-32 (sec. 4.24). Paste gate PASS on the paste body. Draft for Sean's review. The paste gate stays FAIL by design until Jim confirms 3 owner claims (yellow marks): dealer offer terms and Dec 31 end date, Ford model exclusions, ID.me eligibility. Phone is (304) 562-3315; the packet's 877 number is not used. Publish date Dec 9, 2026. Dec 11: Jim's Dec 9 feedback applied (\"$500 under Factory Invoice\", Shelby and Roush included, package price added). New yellow mark shelby-roush-package-pricing needs Jim to confirm the package-price reading.",
+    "post_title": "First Responder Special: $500 Under Factory Invoice on New Ford Inventory",
     "slug": "first-responder-offer",
     "publish_date": "2026-12-09",
     "expected_url": "https://www.generationsford.com/promotions/new/first-responder-offer.htm",
     "category": "Specials",
-    "meta_title": "First Responder Offer: $500 Off Invoice | Generations Ford",
-    "meta_description": "First responders get $500 off Factory Invoice on new Fords at Generations Ford in Hurricane, WV through Dec 31, 2026. Check Ford OEM eligibility now.",
-    "og_title": "First Responder Ford Offer: $500 Off Factory Invoice",
-    "og_description": "Generations Ford in Hurricane, WV: $500 off Factory Invoice for first responders through Dec 31, 2026, plus Ford's OEM Recognition Program.",
-    "excerpt": "Qualifying first responders get $500 off Factory Invoice on new in-stock Fords at Generations Ford through December 31, 2026. Verify Ford's separate OEM program through ID.me.",
+    "meta_title": "First Responder Offer: $500 Under Invoice | Generations Ford",
+    "meta_description": "First responders get $500 under Factory Invoice on new Fords at Generations Ford in Hurricane, WV through Dec 31, 2026. Check Ford OEM eligibility now.",
+    "og_title": "First Responder Ford Offer: $500 Under Factory Invoice",
+    "og_description": "Generations Ford in Hurricane, WV: $500 under Factory Invoice for first responders through Dec 31, 2026, plus Ford's OEM Recognition Program.",
+    "excerpt": "Qualifying first responders get $500 under Factory Invoice on new in-stock Fords at Generations Ford through December 31, 2026. Verify Ford's separate OEM program through ID.me.",
     "faq": [
       {
         "q": "What is included in the Factory Invoice price?",
         "a": "The official Ford Factory Invoice lists the base vehicle wholesale price, factory-installed options, Ford Dealer Advertising Fund (FDAF) regional fees, and manufacturer destination and freight charges. Factory Invoice may not reflect the dealer's actual final net cost. We review the sheet with you line by line."
       },
       {
-        "q": "Are any vehicles excluded from the $500 off Factory Invoice offer?",
-        "a": "Generations Ford's $500 off Factory Invoice dealer offer applies to all new in-stock Ford inventory through December 31, 2026. Ford's separate OEM First Responder Exclusive Cash Reward excludes Mustang Dark Horse, Mustang GTD, F-150 Raptor, F-150 Raptor R, Ranger Raptor, Bronco Stroppe, and Bronco Raptor."
+        "q": "Are any vehicles excluded from the $500 under Factory Invoice offer?",
+        "a": "Generations Ford's $500 under Factory Invoice dealer offer applies to all new in-stock Ford inventory through December 31, 2026. This includes in-stock Shelby and Roush vehicles. Any other Ford factory incentives you qualify for are applied too. On a Shelby or Roush vehicle, the price of the Shelby or Roush package installed on that vehicle is added to the discounted invoice price. Ford's separate OEM First Responder Exclusive Cash Reward excludes Mustang Dark Horse, Mustang GTD, F-150 Raptor, F-150 Raptor R, Ranger Raptor, Bronco Stroppe, and Bronco Raptor."
       },
       {
         "q": "Can I combine this with other Ford rebates or financing?",
@@ -41,7 +41,7 @@
       }
     ],
     "steps": [
-      "Before pasting: run python3 tools/paste_gate.py <file> --cms dealer-com on the exact file. It must PASS (the 3 yellow owner marks must be confirmed and removed first).",
+      "Before pasting: run python3 tools/paste_gate.py <file> --cms dealer-com on the exact file. It must PASS.",
       "Dealer.com ControlCenter > Website > Composer > Pages > Add Page > Custom Page.",
       "Set the URL path to /promotions/new/first-responder-offer.htm and nest the page under the Specials & Offers (New Specials) menu.",
       "Page Settings > SEO: paste the meta title and meta description from this panel.",

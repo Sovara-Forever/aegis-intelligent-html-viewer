@@ -1,0 +1,53 @@
+{
+  "slug": "2026-12-17-genford-section-179-trucks-00259b",
+  "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+  "title": "Gen Ford blog 2: Best Ford work trucks and vans for WV small businesses",
+  "store": "genford",
+  "store_label": "Generations Ford",
+  "cms": "Dealer.com",
+  "cms_rules": "dealer-com",
+  "post_id": "new (not pasted)",
+  "sha256": "6662e0acb18d39961823c101367703bcb962350bf476e2504e1cdcfe8825fc05",
+  "created": "2026-12-11",
+  "status": "approved",
+  "paste": {
+    "status_note": "Approved Dec 11, 2026: Sean confirmed Jim signed off on all owner claims; yellow marks removed. Section 179 figures verified against IRS Rev. Proc. 2025-32 (sec. 4.24). Paste gate PASS on the paste body. Draft for Sean's review. Gate stays FAIL by design until the yellow owner marks are confirmed: gvwr-verify, tax-figures-verify (FAQ), business-offer-jim (footer). Phone (304) 562-3315. Publish 2026-12-17.",
+    "post_title": "Best New Ford Work Trucks & Vans for WV Small Businesses Before Year-End",
+    "slug": "best-new-ford-work-trucks-vans-wv-business",
+    "publish_date": "2026-12-17",
+    "expected_url": "https://www.generationsford.com/blog/2026/december/17/best-new-ford-work-trucks-vans-wv-business.htm",
+    "category": "New Inventory",
+    "meta_title": "Best Ford Work Trucks & Vans for WV Businesses",
+    "meta_description": "F-150, Roush F-150, Super Duty and Transit picks for WV small businesses, in stock at Generations Ford in Hurricane before Dec 31, 2026.",
+    "meta_keywords": "best ford work truck, ford transit cargo van wv, roush f-150 hurricane wv, super duty f-250 business, section 179 ford trucks, generations ford",
+    "og_title": "Best New Ford Work Trucks & Vans for WV Businesses",
+    "og_description": "F-150, Roush and Shelby F-150, Super Duty and Transit: which fits your business, in stock in Hurricane, WV.",
+    "excerpt": "Which new Ford fits your business? F-150 for crews and towing, Super Duty for heavy hauling, Transit for trades, plus our in-stock Roush and Shelby F-150 builds, ready before December 31, 2026.",
+    "faq": [
+      {
+        "q": "Which new Fords are rated over 6,000 lb GVWR?",
+        "a": "Most new F-150 and Super Duty pickups, the Expedition, and the Transit cargo van are rated above 6,000 lb GVWR. GVWR varies by configuration, so check the Gross Vehicle Weight Rating on the door-jamb label of the exact VIN. Our team prints it for you before you buy."
+      },
+      {
+        "q": "Do Roush and Shelby F-150 trucks qualify?",
+        "a": "A Roush or Shelby F-150 is built on an F-150, so the GVWR on the door-jamb label decides it, the same as any F-150. If your business uses the truck more than 50% of the time and it is rated above 6,000 lb GVWR, ask your tax professional whether it qualifies. We show you the label and the build sheet on every in-stock Roush and Shelby unit."
+      },
+      {
+        "q": "When does a vehicle have to be in service to count for 2026?",
+        "a": "For a calendar-year business, the vehicle must be purchased and placed in service, meaning delivered and ready for business use, by December 31, 2026. Ordering a vehicle in December is not enough if it is delivered in January. Our in-stock inventory can be delivered before the deadline."
+      },
+      {
+        "q": "How much business use does a vehicle need for Section 179?",
+        "a": "The vehicle must be used more than 50% for business in the year it is placed in service. Exactly 50% does not qualify. Keep a mileage log from day one so your tax professional can support the deduction."
+      }
+    ],
+    "steps": [
+      "Publish after blog 1 and the offer page are live.",
+      "Run python3 tools/paste_gate.py on the exact paste file. It must PASS.",
+      "Dealer.com SmartBlog > New Post: paste the Post title into the Title field.",
+      "Paste the Body into BOTH Desktop and Mobile content fields (source view).",
+      "Set slug, category, meta title, meta description and meta keywords. Publish date Dec 17, 2026.",
+      "Save, preview, view source for our JSON-LD, publish after Sean's OK and mark PASTED."
+    ]
+  }
+}

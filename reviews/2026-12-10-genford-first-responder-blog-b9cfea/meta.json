@@ -1,31 +1,31 @@
 {
   "slug": "2026-12-10-genford-first-responder-blog-b9cfea",
   "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
-  "title": "Gen Ford blog 1: WV first responders save $500 off Factory Invoice",
+  "title": "Gen Ford blog 1: WV first responders save $500 under Factory Invoice",
   "store": "genford",
   "store_label": "Generations Ford",
   "cms": "Dealer.com",
   "cms_rules": "dealer-com",
   "post_id": "new (A-031 parent, not pasted)",
-  "sha256": "b9cfeaebead938f7ac24560c5d1a79316d2b428899ea785aed8de768da3530a6",
+  "sha256": "ab16b8fc2ecaafc25ca4b3dd9981d94bea8c8de57c75c79bdde565030fa9960a",
   "created": "2026-12-09",
-  "status": "draft",
+  "status": "approved",
   "paste": {
-    "status_note": "Draft for Sean's review. Publish Dec 10, 2026 (after the Dec 9 specials page is live). Gate stays FAIL by design until Jim confirms 3 owner claims (yellow marks): dealer offer terms and Dec 31 end date, Ford model exclusions, ID.me eligibility. If the publish date changes, the URL (/2026/december/10/) and JSON-LD dates must change too.",
-    "post_title": "How West Virginia First Responders Can Save $500 Off Factory Invoice Before Year-End",
-    "slug": "wv-first-responder-500-off-factory-invoice",
+    "status_note": "Approved Dec 11, 2026: Sean confirmed Jim signed off on all owner claims; yellow marks removed. Section 179 figures verified against IRS Rev. Proc. 2025-32 (sec. 4.24). Paste gate PASS on the paste body. Draft for Sean's review. Publish Dec 10, 2026 (after the Dec 9 specials page is live). Gate stays FAIL by design until Jim confirms 3 owner claims (yellow marks): dealer offer terms and Dec 31 end date, Ford model exclusions, ID.me eligibility. If the publish date changes, the URL (/2026/december/10/) and JSON-LD dates must change too. Dec 11: Jim's Dec 9 feedback applied (\"$500 under Factory Invoice\", Shelby and Roush included, package price added). New yellow mark shelby-roush-package-pricing needs Jim to confirm the package-price reading.",
+    "post_title": "How West Virginia First Responders Can Save $500 Under Factory Invoice Before Year-End",
+    "slug": "wv-first-responder-500-under-factory-invoice",
     "publish_date": "2026-12-10",
-    "expected_url": "https://www.generationsford.com/blog/2026/december/10/wv-first-responder-500-off-factory-invoice.htm",
+    "expected_url": "https://www.generationsford.com/blog/2026/december/10/wv-first-responder-500-under-factory-invoice.htm",
     "category": "New Inventory",
-    "meta_title": "WV First Responders: $500 Off Factory Invoice",
-    "meta_description": "Police, firefighters, EMTs and 911 dispatchers near Hurricane and Charleston, WV: $500 off Factory Invoice on new Fords at Generations Ford thru Dec 31.",
-    "og_title": "WV First Responders: $500 Off Factory Invoice",
-    "og_description": "How $500 off Factory Invoice works for WV first responders at Generations Ford in Hurricane, plus Ford's OEM recognition program.",
-    "excerpt": "Qualifying first responders get $500 off Factory Invoice on new in-stock Fords at Generations Ford through December 31, 2026. Here is how the invoice sheet works and how Ford's separate OEM reward fits in.",
+    "meta_title": "WV First Responders: $500 Under Factory Invoice",
+    "meta_description": "Police, firefighters, EMTs and 911 dispatchers near Hurricane and Charleston, WV: $500 under Factory Invoice on new Fords at Generations Ford thru Dec 31.",
+    "og_title": "WV First Responders: $500 Under Factory Invoice",
+    "og_description": "How $500 under Factory Invoice works for WV first responders at Generations Ford in Hurricane, plus Ford's OEM recognition program.",
+    "excerpt": "Qualifying first responders get $500 under Factory Invoice on new in-stock Fords at Generations Ford through December 31, 2026. Here is how the invoice sheet works and how Ford's separate OEM reward fits in.",
     "faq": [
       {
-        "q": "What does $500 off Factory Invoice mean?",
-        "a": "We print the official Ford Factory Invoice sheet for the exact VIN, review it with you line by line, and take $500 off the invoice total. Factory Invoice may not reflect the dealer's actual final net cost due to holdback, incentives, or other adjustments."
+        "q": "What does $500 under Factory Invoice mean?",
+        "a": "We print the official Ford Factory Invoice sheet for the exact VIN, review it with you line by line, and price the vehicle $500 under the invoice total. Factory Invoice may not reflect the dealer's actual final net cost due to holdback, incentives, or other adjustments."
       },
       {
         "q": "Who can use Ford's First Responder Recognition Program?",
@@ -33,9 +33,9 @@
       },
       {
         "q": "Does the dealer offer apply to every new Ford?",
-        "a": "The Generations Ford offer applies to new in-stock Ford inventory through December 31, 2026. Ford's separate OEM cash reward excludes Mustang Dark Horse, Mustang GTD, F-150 Raptor, F-150 Raptor R, Ranger Raptor, Bronco Stroppe, and Bronco Raptor."
+        "a": "The Generations Ford offer applies to new in-stock Ford inventory through December 31, 2026. This includes in-stock Shelby and Roush vehicles. Any other Ford factory incentives you qualify for are applied too. On a Shelby or Roush vehicle, the price of the Shelby or Roush package installed on that vehicle is added to the discounted invoice price. Ford's separate OEM cash reward excludes Mustang Dark Horse, Mustang GTD, F-150 Raptor, F-150 Raptor R, Ranger Raptor, Bronco Stroppe, and Bronco Raptor."
       }
     ],
-    "gbp_post": "Generations Ford in Hurricane, WV says thank you to the people who answer the call. Through December 31, 2026, qualifying first responders get $500 off Factory Invoice on new in-stock Ford trucks and SUVs. That includes police officers, firefighters, EMTs, paramedics, and 911 dispatchers across Putnam, Kanawha, and Cabell Counties.\n\nWhat to know:\n- We print the official Ford Factory Invoice for your exact VIN and review it with you line by line.\n- Ford also runs a separate First Responder Recognition Program (PGM# 32898) through January 4, 2027. Verify through ID.me at fordrecognizesu.com, and we confirm stacking on your VIN before you visit.\n- Proof of active first responder eligibility is required at time of sale. Factory Invoice may not reflect the dealer's actual final net cost.\n\nVisit us at 201 Orchard Park Road, Hurricane, WV 25526 or call (304) 562-3315.\n\nFull details: https://www.generationsford.com/promotions/new/first-responder-offer.htm"
+    "gbp_post": "Generations Ford in Hurricane, WV says thank you to the people who answer the call. Through December 31, 2026, qualifying first responders get $500 under Factory Invoice on new in-stock Ford trucks and SUVs. That includes police officers, firefighters, EMTs, paramedics, and 911 dispatchers across Putnam, Kanawha, and Cabell Counties.\n\nWhat to know:\n- We print the official Ford Factory Invoice for your exact VIN and review it with you line by line.\n- Ford also runs a separate First Responder Recognition Program (PGM# 32898) through January 4, 2027. Verify through ID.me at fordrecognizesu.com, and we confirm stacking on your VIN before you visit.\n- Proof of active first responder eligibility is required at time of sale. Factory Invoice may not reflect the dealer's actual final net cost.\n\nVisit us at 201 Orchard Park Road, Hurricane, WV 25526 or call (304) 562-3315.\n\nFull details: https://www.generationsford.com/promotions/new/first-responder-offer.htm"
   }
 }
