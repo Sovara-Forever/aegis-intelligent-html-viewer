@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-12",
   "statuses": [
     "draft",
     "tested",
@@ -117,16 +117,6 @@
       "status": "approved",
       "side_by_side": false,
       "url": "https://sovara-forever.github.io/aegis-intelligent-html-viewer/reviews/2026-11-30-kbw-part1-9ce002/"
-    },
-    {
-      "slug": "2026-11-30-kbw-part2-c25a3c",
-      "client": "Kitchens By Woody's",
-      "store": "kbw",
-      "page_id": "new (Part 2)",
-      "date": "2026-11-30",
-      "status": "approved",
-      "side_by_side": false,
-      "url": "https://sovara-forever.github.io/aegis-intelligent-html-viewer/reviews/2026-11-30-kbw-part2-c25a3c/"
     },
     {
       "slug": "2026-12-04-kbw-part3-00dd5e",
