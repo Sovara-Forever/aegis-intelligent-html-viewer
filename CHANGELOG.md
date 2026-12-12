@@ -10,6 +10,10 @@ Branch `claude/project-thread-fy1ftv`. Two J3 review folders (page.html, meta.js
 - Dec 16 shingle vs metal: labor warranty is 10 years in both places in the page text; warranty marks removed. FAQ and stored files carry no warranty text (JSON-LD is injected by the Base44 hook). Owens Corning, 500+ projects and the "24-hour response guarantee" wording keep their yellow marks.
 - Dec 21 and Dec 28 untouched. New SHA-256 for both bodies; folder names keep their old hash prefix so shared links still work.
 
+## 2026-12-12: Retired KBW Part 2 review (Alpha)
+
+Part 2 verified live 12/12 at https://kitchensbywoodys.com/frameless-cabinets-custom-closets-new-year-storage/. Folder and index entry removed per the 12/9 retire rule (git history keeps them). Parts 1 and 3 stay until their bridge back-fills are done.
+
 ## 2026-12-10: KBW year-end series final pass (Alpha, Sean approved 12/10)
 
 Branch `kbw-final-pass`. Six KBW review folders (page.html + meta.json), plus reviews/index.json.
