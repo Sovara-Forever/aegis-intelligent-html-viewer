@@ -54,10 +54,13 @@
     ]
   },
   "paste_steps": [
-    "Before anything is added: the body must pass tools/paste_gate.py --cms base44 (no doctype/head/body/H1, no script or style tag, no open <mark data-claim> owner checks).",
+    "Before anything is added: the body must pass tools/paste_gate.py --cms base44 (no doctype/head/body/H1, no script or style tag, no open <mark data-claim> owner checks). The gate also fails a first headline (hero line or first H2) that repeats the page title (O-13).",
     "Vegas Solutions (Alejandro) creates the BlogPost entity (Public Read / Admin Write).",
     "Add the record: title, slug, publish date (ET), category, byline, meta title, meta description, body HTML.",
     "Preview at /Blog?preview=true on mobile and desktop.",
     "Publish on the date after Jordan's and Sean's OK. Mark PASTED in the tracker."
-  ]
+  ],
+  "content_rules": {
+    "first_headline_must_not_repeat_title": true
+  }
 }

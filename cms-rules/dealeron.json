@@ -52,7 +52,7 @@
     ]
   },
   "paste_steps": [
-    "Before pasting: the paste file must pass tools/paste_gate.py (starts with <div>, no doctype/html/head/body/title/meta/style/H1). Only files named *_PASTE-INTO-<CMS>.html are pasted; DO-NOT-PASTE_* files are previews.",
+    "Before pasting: the paste file must pass tools/paste_gate.py (starts with <div>, no doctype/html/head/body/title/meta/style/H1). Only files named *_PASTE-INTO-<CMS>.html are pasted; DO-NOT-PASTE_* files are previews. The gate also fails a first headline (hero line or first H2) that repeats the page title (O-13).",
     "New blog post: paste the Post title into the Title field (DealerOn prints it as the H1; the body starts at H2).",
     "Set the slug and category; upload the featured image in its field and fill the alt text.",
     "Paste the Body in the HTML/source view, not the visual editor.",
@@ -60,5 +60,8 @@
     "Save as Draft first. Preview: check H2s on scroll, divs and inline styles kept, links work.",
     "View source on the Draft and search 'ld+json' to see whether our schema survived.",
     "Publish after Sean's OK. Mark PASTED in the tracker."
-  ]
+  ],
+  "content_rules": {
+    "first_headline_must_not_repeat_title": true
+  }
 }

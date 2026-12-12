@@ -61,12 +61,15 @@
     ]
   },
   "paste_steps": [
-    "Before pasting: the paste file must pass tools/paste_gate.py --cms wordpress-divi (no doctype/head/body/H1, no REPLACE_WITH_IMAGE token, no open <mark data-claim> owner checks).",
+    "Before pasting: the paste file must pass tools/paste_gate.py --cms wordpress-divi (no doctype/head/body/H1, no REPLACE_WITH_IMAGE token, no open <mark data-claim> owner checks). The gate also fails a first headline (hero line or first H2) that repeats the page title (O-13).",
     "Posts > Add New. Paste the Post title into Add title (WordPress prints it as the H1).",
     "Add a Custom HTML block (+ > Custom HTML) and paste the Body.",
     "Post sidebar: set the URL slug, Category (use 'kitchen remodeling' or General until an Admin adds the series categories), Featured image = Image 1, Author if available.",
     "Rank Math icon > Edit Snippet: paste the meta title and meta description.",
     "Preview desktop and mobile: 1 H1, both images load, the Part X of 6 badge shows, /contact/ link works.",
     "Publish (Parts 1-2) or Schedule at 8:30 AM for the listed date after Sean's OK. Mark PASTED in the tracker."
-  ]
+  ],
+  "content_rules": {
+    "first_headline_must_not_repeat_title": true
+  }
 }

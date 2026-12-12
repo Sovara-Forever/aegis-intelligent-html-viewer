@@ -39,6 +39,7 @@ Verification records live in the Carsignment Agency Ops Tracker (Data Pulls P-00
 | O-10 | (none) | **No hedging words** in copy: real, honest, actually, usually, we found, we checked, no games, just. Use "Full", not "Real". | Sean's rule, 11/27 |
 | O-11 | (none) | **JSON-LD: never assume, always verify.** A scheduled check reviews Google's structured-data docs on the first workday of each month. | Approved 11/28 |
 | O-12 | (none) | **Paste gate on the delivered file.** Run tools/paste_gate.py on the exact file handed over, not its source. Paste files: *_PASTE-INTO-<CMS>.html. Previews: DO-NOT-PASTE_* or screenshots. | Approved 11/29 |
+| O-13 | (none) | **The hero is not a title (PS-17).** The CMS prints the page title as the H1, so the body's first big headline (the hero line or first H2) must not repeat it, in full or up to its colon. Use the hero for the hook or the offer in new words. tools/paste_gate.py fails a repeat (title from `--title` or meta.json `paste.post_title`). | Sean 12/12: Gen Ford First Responder and Section 179 pages showed the title twice |
 
 Machine-readable versions of O-1, O-4, O-7, O-8 and O-9 are in `cms-rules/*.json`.
 
