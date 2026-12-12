@@ -2,6 +2,14 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-12: Hero must not repeat the page title (O-13, PS-17)
+
+- `tools/paste_gate.py`: new check on every CMS. The first big headline in the body (an `<h2>`, or a p/div/h2 styled 20px or larger) fails when it repeats the page title, in full (80%+ of its words) or up to its colon. Title comes from `--title "..."` or `meta.json` `paste.post_title` beside the file; without one the check is skipped and says so.
+- `cms-rules/*.json`: `content_rules.first_headline_must_not_repeat_title: true`; the paste-gate step names the new check.
+- `docs/AGENT_RULES.md`: O-13.
+- Why: Sean saw the title twice on the live Gen Ford First Responder and Section 179 pages (12/12 Treg pulls): Dealer.com's H1, then our 24px hero line saying the same thing. No H2 copied the H1; the hero did.
+- Existing reviews that now fail (copy not changed in this PR): genford used-vs-new, first-responder offer/blog/guide, section-179 offer/blog/trucks, moses used-trade-tax and year-end-deals, kbw part 3.
+
 ## 2026-12-11: J3 Dec 11 and Dec 16 guide wording (Alpha, Nicky's fixes via Sean)
 
 Branch `claude/project-thread-fy1ftv`. Two J3 review folders (page.html, meta.json, notes.md).

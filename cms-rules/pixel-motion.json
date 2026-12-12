@@ -92,7 +92,7 @@
     ]
   },
   "paste_steps": [
-    "Before pasting: the paste file must pass tools/paste_gate.py (starts with <div>, no doctype/html/head/body/title/meta/style/H1). Only files named *_PASTE-INTO-<CMS>.html are pasted; DO-NOT-PASTE_* files are previews.",
+    "Before pasting: the paste file must pass tools/paste_gate.py (starts with <div>, no doctype/html/head/body/title/meta/style/H1). Only files named *_PASTE-INTO-<CMS>.html are pasted; DO-NOT-PASTE_* files are previews. The gate also fails a first headline (hero line or first H2) that repeats the page title (O-13).",
     "New post: paste the Post title into the title field (the theme does not print it; our body carries the H1).",
     "Set the Publish date before saving: it sets the /YYYY/MM/DD/ part of the URL. Match the JSON-LD dates.",
     "Set the slug.",
@@ -101,5 +101,8 @@
     "Paste each FAQ question and answer into the 'FAQ Schema' box.",
     "Save, then PM Clear Cache.",
     "Open the live URL: one H1, breadcrumb, FAQs as headings, no line-break gaps. Mark PASTED in the tracker."
-  ]
+  ],
+  "content_rules": {
+    "first_headline_must_not_repeat_title": true
+  }
 }

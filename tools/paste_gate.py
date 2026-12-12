@@ -6,9 +6,19 @@
 # wordpress-divi: <style> block allowed (Editor login has no site CSS); H1 forbidden.
 # base44: like wordpress-divi but <style> is also forbidden (inline styles only); H1 and <script> forbidden.
 # All CMSs: no REPLACE_WITH_IMAGE token and no open <mark data-claim=...> owner checks.
-import sys,re
-args=sys.argv[1:]; cms='dealer-com'
+# All CMSs (PS-17, Sean 12/12): the first big headline in the body (an <h2>, or any p/div/h2 styled 20px+) must not repeat
+#   the page title the CMS prints as the H1, in full or up to its colon. Title: --title "..." or meta.json beside the file
+#   (paste.post_title). No title found = check skipped and noted.
+import sys,re,os,json
+args=sys.argv[1:]; cms='dealer-com'; title=''
 if '--cms' in args: k=args.index('--cms'); cms=args[k+1]; del args[k:k+2]
+if '--title' in args: k=args.index('--title'); title=args[k+1]; del args[k:k+2]
+if not title:
+    mp=os.path.join(os.path.dirname(os.path.abspath(args[0])),'meta.json')
+    if os.path.exists(mp):
+        try:
+            m=json.load(open(mp)); title=(m.get('paste') or {}).get('post_title') or ''
+        except Exception: title=''
 s=open(args[0]).read(); low=s.lower(); errs=[]
 for tag in ['<!doctype','<html','<head','<body','<title','<meta ']:
     if tag in low: errs.append('forbidden '+tag)
@@ -24,5 +34,24 @@ if cms=='dealer-com':
     if '\n' in s.strip(): errs.append('must be one line')
     if low.count('application/ld+json')!=1: errs.append('need exactly 1 JSON-LD script')
 txt=re.sub(r'<script[\s\S]*?</script>','',s)
+def _words(t): return [w for w in re.sub(r'[^a-z0-9$ ]+',' ',re.sub(r'<[^>]+>',' ',t).lower()).split() if len(w)>=3]
+def _similar(a,b):
+    A,B=_words(a),_words(b)
+    if not A or not B: return 0
+    sm,bg=(A,B) if len(A)<=len(B) else (B,A)
+    return sum(1 for w in sm if w in bg)/len(sm)
+note=''
+if title:
+    body=txt
+    if cms=='pixel-motion': body=re.sub(r'^[\s\S]*?</h1>','',body,count=1,flags=re.I)
+    for m in re.finditer(r'<(h2|p|div)\b([^>]*)>',body,re.I):
+        fs=re.search(r'font-size\s*:\s*(\d+)px',m.group(2) or '',re.I)
+        if m.group(1).lower()!='h2' and not (fs and int(fs.group(1))>=20): continue
+        end=body.find('</'+m.group(1),m.end()); head=re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',body[m.end():end if end>0 else m.end()+400])).replace('&amp;','&').replace('&nbsp;',' ').strip()
+        if len(head)<12: continue
+        same_lead=':' in head and head.split(':')[0].strip().lower()==title.split(':')[0].strip().lower()
+        if _similar(head,title)>=0.8 or same_lead: errs.append('first headline repeats the page title/H1: "'+head[:70]+'"')
+        break
+else: note=' (title check skipped: no --title and no meta.json paste.post_title)'
 if re.search(r'\b(real(?!-time| estate)|honest|actually|usually|just|we found|we checked|no games)\b',re.sub(r'<[^>]+>',' ',txt),re.I): errs.append('hedge word')
-print(('PASS' if not errs else 'FAIL: '+'; '.join(errs))+' ['+cms+']'); sys.exit(1 if errs else 0)
+print(('PASS' if not errs else 'FAIL: '+'; '.join(errs))+' ['+cms+']'+note); sys.exit(1 if errs else 0)
