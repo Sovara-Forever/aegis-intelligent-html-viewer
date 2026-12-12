@@ -2,6 +2,13 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-12: RC pre-owned P311 price (test PR)
+
+- `reviews/2026-10-12-rc-37658-preowned-752bbb/page.html`: stock P311 (VIN 3GNAXWEG9PS164124, 2023 Chevrolet Equinox RS) RC Price $19,708 to $19,642. That card is the only place this unit's price appears. No JSON-LD offer for this VIN in the body.
+- `reviews/2026-10-12-rc-37658-preowned-752bbb/meta.json`: sha256 updated so the review page matches. This folder has no PASTE-BODY markers, so the review page hashes the whole `page.html`.
+- `reviews/2026-10-12-rc-37658-preowned-752bbb/notes.md`: dated line for 2026-12-12.
+- Why: Sean approved 2026-12-12 as a test of the commit, PR, and GitHub Pages review-link loop. Price from the 12/11 VIN watch digest (VDP RC Price $19,642; Retail $26,850; Doc Fee +$575; Dealer Discount -$7,783; down $66 from $19,708 on 12/10). CMS paste is not approved. Action ID not yet assigned.
+
 ## 2026-12-12: Hero must not repeat the page title (O-13, PS-17)
 
 - `tools/paste_gate.py`: new check on every CMS. The first big headline in the body (an `<h2>`, or a p/div/h2 styled 20px or larger) fails when it repeats the page title, in full (80%+ of its words) or up to its colon. Title comes from `--title "..."` or `meta.json` `paste.post_title` beside the file; without one the check is skipped and says so.
