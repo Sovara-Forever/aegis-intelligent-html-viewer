@@ -2,6 +2,13 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-12: Nicky's PR guide + review checker
+
+- `docs/NICKY_PR_GUIDE.md`: how Nicky (and Alpha) branch, build or fix a review folder, run the checks, write the PR, and hand off for Sean's merge. Roles, may/needs-Sean/never, names, templates, content rules.
+- `tools/review_check.py`: one command per review folder. Checks the four files, meta.json, the folder name, the PASTE-BODY markers, that meta.sha256 matches the body (`--fix-sha` writes it), the reviews/index.json entry, and runs the paste gate with the post title (O-13).
+- `docs/AGENT_RULES.md` connector table points to both.
+- Existing reviews the checker flags (not changed here): sha256 mismatch on J3 freeze-thaw and shingle-vs-metal (body edited 12/11 without a new hash); 3 October reviews predate the markers; hero repeats on 10 reviews (O-13); open owner claims on J3 Dec 16/21/28.
+
 ## 2026-12-12: Hero must not repeat the page title (O-13, PS-17)
 
 - `tools/paste_gate.py`: new check on every CMS. The first big headline in the body (an `<h2>`, or a p/div/h2 styled 20px or larger) fails when it repeats the page title, in full (80%+ of its words) or up to its colon. Title comes from `--title "..."` or `meta.json` `paste.post_title` beside the file; without one the check is skipped and says so.

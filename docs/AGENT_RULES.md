@@ -12,7 +12,7 @@ Full version: Connector Rules: Agency Ops (Claude Doc, https://claude.ai/artifac
 | Tracker (Google Sheets) | Read all tabs; add Intake, Actions, Nicky Queue, Run Log rows; fill status, proof, dates | Delete rows, add/remove tabs, change formulas or Lists, edit Apps Script | Type in Actions C, M, N (formula columns); paste a login |
 | Gmail / Zoho seo@ | Search, read, draft | Send, forward, tag, archive, trash | Zoho admin tools (users, aliases, forwarding, domains); logging personal mail |
 | Google Drive | Read packets | Share outside the team | Move or trash files the connector didn't make |
-| This repo | Branch, add a review folder, run tools/paste_gate.py, open a PR | Merge to main (publishes), remove a review | Put private or unapproved copy in: the repo is public and history keeps it |
+| This repo | Branch, add a review folder, run tools/review_check.py (it runs the paste gate), open a PR (how: docs/NICKY_PR_GUIDE.md) | Merge to main (publishes), remove a review | Put private or unapproved copy in: the repo is public and history keeps it |
 | Chrome / live checks | Open public pages | Log in, publish, submit forms | Type a password or code |
 | Treg / Firecrawl | Spend inside the routine budget ($1/week, $5/month) | Any job over $1 | |
 
