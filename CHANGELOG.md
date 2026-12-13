@@ -2,6 +2,12 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-13: Gen Ford First Responder blog 1 re-dated to Dec 13 (paste today)
+
+- `reviews/2026-12-10-genford-first-responder-blog-b9cfea/`: publish date, URL (/december/13/), byline and JSON-LD dates moved from Dec 14 to Dec 13 because Sean wants to paste it today. No other copy changed.
+- `reviews/2026-12-15-genford-first-responder-guide-25b833/page.html`: back link to blog 1 now points at the /december/13/ URL.
+- Checks: `tools/review_check.py` PASS on both folders.
+
 ## 2026-12-13: Holman year-end Sierra blowout specials page (new review, draft)
 
 - `reviews/2026-12-13-holman-year-end-sierra-blowout-407f1a/`: new Dealer.com custom specials page for Holman Motors Inc. (Batavia, OH), publish target Dec 14, 2026. Hero line differs from the post title (O-13). Sierra 1500 and Sierra HD purchase offers, the $399 Sierra 1500 and $599 2027 Acadia lease specials with full disclaimers, 5 FAQs, one JSON-LD script. Paste panel includes a GBP post; notes.md has Google Ads RSA sets.
