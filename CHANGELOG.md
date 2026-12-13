@@ -2,6 +2,12 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-13: Gen Ford Ford Final Days offer page (new review, draft)
+
+- `reviews/2026-12-13-genford-final-days-offer-2e64b1/`: new Dealer.com custom specials page, publish target Dec 14, 2026. Four Ford Final Days F-150 cash programs ("up to", select VINs, never summed), links to the First Responder and Section 179 pages, 5 FAQs, one JSON-LD script (AutoDealer, WebPage, FAQPage, BreadcrumbList). Hero line differs from the post title (O-13). Paste panel includes a GBP post; notes.md has Google Ads RSA sets and Fullpath copy.
+- `reviews/index.json`: new entry (draft).
+- Why: Ford regional "C&I Enhancement - YESE Final Days!" email of 12/9, forwarded by Jim 12/10 (Intake R-044). Amounts verified on Gen Ford's live 2026 F-150 listings 12/13. No APR stated: 0% APR/60 not verified for this region. Co-op check with the Ford rep still open.
+
 ## 2026-12-13: Gen Ford First Responder blog 1 re-dated to Dec 13 (paste today)
 
 - `reviews/2026-12-10-genford-first-responder-blog-b9cfea/`: publish date, URL (/december/13/), byline and JSON-LD dates moved from Dec 14 to Dec 13 because Sean wants to paste it today. No other copy changed.
