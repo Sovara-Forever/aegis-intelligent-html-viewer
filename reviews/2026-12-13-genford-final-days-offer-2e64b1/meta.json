@@ -1,0 +1,59 @@
+{
+  "slug": "2026-12-13-genford-final-days-offer-2e64b1",
+  "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+  "title": "Gen Ford Final Days offer (specials subpage)",
+  "store": "genford",
+  "store_label": "Generations Ford",
+  "cms": "Dealer.com",
+  "cms_rules": "dealer-com",
+  "post_id": "new (not pasted)",
+  "sha256": "e0179020394bb804ad52e4dab2cf7e500df519dfcd2f83ed852b47466f9ce661",
+  "created": "2026-12-13",
+  "status": "draft",
+  "paste": {
+    "status_note": "Draft Dec 13, 2026, built from Ford's regional 'C&I Enhancement - YESE Final Days!' email (12/9). Program amounts verified on Generations Ford's own live 2026 F-150 listings 12/13. No APR stated: 0% APR/60 is not verified for this region. Do not use the email's graphics. Check co-op with the Ford rep before paid ads. Publish 2026-12-14 after Sean's OK.",
+    "post_title": "Ford Final Days at Generations Ford: Year-End Bonus Cash on New 2026 F-150s",
+    "slug": "ford-final-days",
+    "publish_date": "2026-12-14",
+    "expected_url": "https://www.generationsford.com/promotions/new/ford-final-days.htm",
+    "category": "Specials",
+    "meta_title": "Ford Final Days: 2026 F-150 Cash | Generations Ford",
+    "meta_description": "Ford Final Days runs through Jan 4, 2027. See the bonus cash on 2026 F-150s at Generations Ford in Hurricane, WV. Amounts vary by VIN.",
+    "meta_keywords": "ford final days, ford year end bonus cash, 2026 f-150 incentives, f-150 deals hurricane wv, ford dealer hurricane wv, ford bonus cash december 2026",
+    "og_title": "Ford Final Days: Bonus Cash on 2026 F-150s",
+    "og_description": "Ford's Final Days runs through Jan 4, 2027. Ask Generations Ford which cash programs your F-150 VIN carries.",
+    "excerpt": "<p>Ford's Final Days runs through January 4, 2027. See the bonus cash programs on 2026 F-150s at Generations Ford in Hurricane, WV, and how to lock in your VIN.</p>",
+    "faq": [
+      {
+        "q": "When does Ford Final Days end?",
+        "a": "Ford's Final Days runs through the December sales close on January 4, 2027. To count, the sale needs new retail delivery from dealer stock by that date."
+      },
+      {
+        "q": "Which Final Days cash programs show on 2026 F-150s?",
+        "a": "On Generations Ford's own 2026 F-150 listings on December 13, Ford incentives included Final Days Mega Bonus Cash up to $1,000, Final Days Open Bonus Cash up to $500, Retail Bonus Cash up to $1,500, and Retail Customer Cash up to $3,000. Amounts vary by VIN and trim, and not every unit carries every program."
+      },
+      {
+        "q": "Can I add up every Final Days program on one F-150?",
+        "a": "Not as a promise. Each program is tied to the VIN, and some programs cannot be combined. We check the exact truck you pick and tell you which programs apply before you decide."
+      },
+      {
+        "q": "Do other 2026 Fords get Final Days cash too?",
+        "a": "Yes. Other 2026 Ford lines also carry Final Days Bonus Cash. Call (304) 562-3315 and tell us which model you want, and we look up that VIN."
+      },
+      {
+        "q": "Is financing available?",
+        "a": "Ford Credit financing is available to qualified buyers; ask about current rates. Call (304) 562-3315 and our finance team walks you through the options."
+      }
+    ],
+    "gbp_post": "Ford Final Days is on at Generations Ford in Hurricane, WV, through January 4, 2027. On our own live 2026 F-150 listings on 12/13, Ford incentives included Final Days Mega Bonus Cash up to $1,000, Final Days Open Bonus Cash up to $500, Retail Bonus Cash up to $1,500, and Retail Customer Cash up to $3,000 on select VINs. Amounts vary by VIN and trim.\n\nAsk us whether Ford's First Responder or first-time buyer programs apply to your VIN. Ford Credit financing is available to qualified buyers; ask about current rates.\n\nCall (304) 562-3315 or see the F-150s: https://www.generationsford.com/new-inventory/index.htm?model=F-150&year=2026\n\nFord Final Days incentives are set by Ford Motor Company, vary by vehicle and VIN, and require new retail delivery from dealer stock by January 4, 2027. Not all buyers qualify. Some programs cannot be combined. See Generations Ford for complete details.",
+    "steps": [
+      "Before pasting: run python3 tools/paste_gate.py <file> --cms dealer-com on the exact file (strip the PASTE-BODY markers first). It must PASS, and Sean confirms Jim approved the page.",
+      "Dealer.com ControlCenter > Website > Composer > Pages > Add Page > Custom Page.",
+      "Set the URL path to /promotions/new/ford-final-days.htm and nest it under Specials & Offers (New Specials).",
+      "Page Settings > SEO: paste the meta title, meta description and meta keywords from this panel.",
+      "Add a Content/Text widget in source view and paste the Body up to (not including) the JSON-LD script.",
+      "Drag a Raw HTML (Code) module to the bottom of the layout and paste the JSON-LD script block. Never inject schema through Google Tag Manager.",
+      "Save, preview desktop and mobile, then Publish after Sean's OK. Test the live URL in Rich Results Test and mark PASTED in the tracker."
+    ]
+  }
+}
