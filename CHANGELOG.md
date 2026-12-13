@@ -8,6 +8,13 @@ Changes to this repo, newest first. One entry per change set so Val and Sean can
 - `reviews/index.json`: 1 entry removed.
 - Why: Live URL verified on the Tracker (A-043 VERIFIED LIVE 12/6, title and H1 match). A-080 and A-081 wait until the Gen Ford desk decides on a hero re-paste (PR 26). Git history keeps the folders.
 
+## 2026-12-13: Hero lines rewritten so no Gen Ford or Moses page repeats its title (O-13)
+
+- 7 folders had a hero line that repeated the page title the CMS prints as the H1. Each hero now carries the hook or the offer in new words: `2026-12-01-genford-used-vs-new-1bdf2e`, `2026-12-09-genford-first-responder-offer-2aa45d`, `2026-12-11-genford-section-179-offer-dbc618`, `2026-12-14-genford-section-179-blog-6e8fee`, `2026-12-17-genford-section-179-trucks-00259b`, `2026-12-01-moses-used-trade-tax-a8fa99`, `2026-12-01-moses-year-end-deals-dc0bb4`.
+- Only the hero line changed: no price, offer term, date or link changed. The First Responder hero reuses Jim's approved "$500 under Factory Invoice" wording. sha256 updated in each meta.json; old and new hero line recorded in each notes.md.
+- Checks: `tools/review_check.py` PASS on all 12 Gen Ford and Moses folders (paste gate PASS, dealer-com / dealeron).
+- Still open: pages already live in a CMS keep the old hero until they are re-pasted. CMS paste is not approved by this change.
+
 ## 2026-12-12: RC pre-owned P311 price (test PR)
 
 - `reviews/2026-10-12-rc-37658-preowned-752bbb/page.html`: stock P311 (VIN 3GNAXWEG9PS164124, 2023 Chevrolet Equinox RS) RC Price $19,708 to $19,642. That card is the only place this unit's price appears. No JSON-LD offer for this VIN in the body.
