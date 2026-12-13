@@ -2,12 +2,12 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
-## 2026-12-13: RC Featured page rebuilt as the model research hub (A-079)
+## 2026-12-13: RC model research hub, new page (Sean 12/13)
 
-- `2026-12-10-rc-featured-vehicles-f241ef`: same live URL, now the hub for RC's 14 model and trim guides. At a Glance block on top, a need-to-guide table, one card per guide grouped by brand, each with its in-stock new pick, 6 new FAQs, breadcrumb Home › New › Featured Models.
-- New only: the 8 used picks moved off (Dealer Select owns used). D26006 Durango removed (gone from its VDP 12/13). R26049 title now says Night Edition. 7 picks re-checked live 12/13, prices unchanged.
-- JSON-LD for Val (`files/block-B.jsonld`): CollectionPage with mainEntity = ItemList of the 14 guides, hasPart = ItemList of the 7 Cars with Offers, 3-level BreadcrumbList, author and reviewer. No FAQPage (PM FAQ Schema box).
-- `files/build.py` rewritten for the hub; `files/models.json` added (guide list and which stock sits under which guide). notes.md holds the 14-guide scorecard and the next-wave fixes.
+- `2026-12-14-rc-model-hub-11c4cb` (new): hub for RC's 14 model and trim guides at a new URL, /new-jeep-ram-dodge-chrysler-models-in-newell-wv/. Hero H1, breadcrumb Home › New › Shop by Model, At a Glance, a need-to-guide table, one card per guide grouped by brand, 6 FAQs. No unit cards: manager picks stay on Featured Vehicles.
+- Featured Vehicles (`2026-12-10-rc-featured-vehicles-f241ef`) is not changed: it stays the VIN Driven picks page.
+- JSON-LD for Val (`files/block-B.jsonld`): CollectionPage, mainEntity = ItemList of the 14 guides, BreadcrumbList, author and reviewer. No FAQPage.
+- notes.md: the 14-guide scorecard, the Pixel Motion page builder map read from the Wrangler guide's editor, and the next-wave fixes. Paste steps duplicate Dealer Select (Sean's layout choice).
 - Checks: `tools/review_check.py` PASS (paste gate PASS, pixel-motion). CMS paste is not approved by this change.
 
 ## 2026-12-13: Hero lines rewritten so no Gen Ford or Moses page repeats its title (O-13)

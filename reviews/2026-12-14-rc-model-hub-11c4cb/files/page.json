@@ -1,0 +1,95 @@
+{
+ "_note": "Page-level settings. Swapping vehicles = edit vehicles.json only. Change this file only when the page itself changes (slug, phone, dates).",
+ "site": "https://www.gorcauto.com",
+ "slug": "/new-jeep-ram-dodge-chrysler-models-in-newell-wv/",
+ "nav_label": "Shop by Model",
+ "breadcrumb_label": "Shop by Model",
+ "h1": "New Jeep, Ram, Dodge & Chrysler Models in Newell, WV",
+ "meta_title": "New Jeep, Ram, Dodge & Chrysler Models | Newell, WV",
+ "meta_description": "Compare new Jeep, Ram, Dodge and Chrysler models at RC Chrysler Dodge Jeep Ram in Newell, WV. 14 model and trim guides in one place.",
+ "date_published": "2026-12-14",
+ "date_modified": "2026-12-14",
+ "phone_display": "(304) 387-3100",
+ "phone_tel": "+13043873100",
+ "phone_source": "Google Business Profile (DataForSEO via Treg, 12/09/2026 8:31 PM ET, place_id ChIJH8rPjQgXNIgR6vZa7QfHEPc)",
+ "address": "845 Washington St, Newell, WV 26050",
+ "hours_line": "Sales hours: Monday to Friday 9:00 AM to 8:00 PM, Saturday 9:00 AM to 5:00 PM, closed Sunday.",
+ "doc_fee_usd": 575,
+ "authors": {
+  "writer": {
+   "name": "Sean Broadbent",
+   "role": "Sales Manager",
+   "image": "/wp-content/uploads/2026/02/3.png"
+  },
+  "reviewer": {
+   "name": "Roger Wood",
+   "role": "General Sales Manager",
+   "image": "/wp-content/uploads/2026/02/2.png"
+  }
+ },
+ "breadcrumb": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "New",
+   "/new/"
+  ],
+  [
+   "Shop by Model",
+   null
+  ]
+ ],
+ "dealer_select_url": "/dealer-select-pre-owned-vehicles-in-newell-wv/",
+ "brand_inventory": {
+  "Jeep": "/inventory/new/Jeep/",
+  "Ram": "/inventory/new/Ram/",
+  "Dodge": "/inventory/new/Dodge/",
+  "Chrysler": "/inventory/new/Chrysler/"
+ },
+ "need_finder": [
+  [
+   "Open-air driving and trail 4x4",
+   "wrangler"
+  ],
+  [
+   "A midsize SUV for family and commute",
+   "grand-cherokee"
+  ],
+  [
+   "A compact SUV with available 4x4",
+   "compass"
+  ],
+  [
+   "Compact SUV built for trails",
+   "compass-th"
+  ],
+  [
+   "A half-ton pickup for work and family",
+   "big-horn"
+  ],
+  [
+   "An off-road half-ton pickup",
+   "rebel"
+  ],
+  [
+   "A no-frills work truck",
+   "express"
+  ],
+  [
+   "Heavy-duty towing, gas or diesel",
+   "ram-2500"
+  ],
+  [
+   "Seating for up to 8 people",
+   "chrysler-lineup"
+  ],
+  [
+   "A muscle car or a 3-row performance SUV",
+   "dodge-lineup"
+  ]
+ ],
+ "featured_url": "/featured-vehicles-in-newell-wv/",
+ "content_as_of": "December 13, 2026"
+}

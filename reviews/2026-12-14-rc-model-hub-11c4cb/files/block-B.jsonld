@@ -1,0 +1,265 @@
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "@id": "https://www.gorcauto.com/new-jeep-ram-dodge-chrysler-models-in-newell-wv/#webpage",
+   "url": "https://www.gorcauto.com/new-jeep-ram-dodge-chrysler-models-in-newell-wv/",
+   "name": "New Jeep, Ram, Dodge & Chrysler Models in Newell, WV",
+   "description": "RC Chrysler Dodge Jeep Ram in Newell, WV sells new Chrysler, Dodge, Jeep and Ram vehicles. This page puts our 14 model and trim guides in one place, grouped by brand, so you can compare models, then shop the ones on our lot.",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@id": "https://www.gorcauto.com#website"
+   },
+   "about": {
+    "@id": "https://www.gorcauto.com#organization"
+   },
+   "publisher": {
+    "@id": "https://www.gorcauto.com#organization"
+   },
+   "author": {
+    "@id": "https://www.gorcauto.com/new-jeep-ram-dodge-chrysler-models-in-newell-wv/#author-sean-broadbent"
+   },
+   "reviewedBy": {
+    "@id": "https://www.gorcauto.com/new-jeep-ram-dodge-chrysler-models-in-newell-wv/#reviewer-roger-wood"
+   },
+   "datePublished": "2026-12-14",
+   "dateModified": "2026-12-14",
+   "breadcrumb": {
+    "@id": "https://www.gorcauto.com/new-jeep-ram-dodge-chrysler-models-in-newell-wv/#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://www.gorcauto.com/new-jeep-ram-dodge-chrysler-models-in-newell-wv/#model-guides"
+   },
+   "significantLink": [
+    "https://www.gorcauto.com/2026-jeep-lineup-for-sale-newell-wv/",
+    "https://www.gorcauto.com/2026-jeep-wrangler-trims-for-sale-newell-wv/",
+    "https://www.gorcauto.com/2026-jeep-grand-cherokee-trims-for-sale-newell-wv/",
+    "https://www.gorcauto.com/2026-jeep-compass-trims-for-sale-newell-wv/",
+    "https://www.gorcauto.com/2026-jeep-compass-latitude-altitude-for-sale-newell-wv/",
+    "https://www.gorcauto.com/2026-jeep-compass-trailhawk-for-sale-newell-wv/",
+    "https://www.gorcauto.com/2026-ram-lineup-for-sale-newell-wv/",
+    "https://www.gorcauto.com/2026-ram-1500-trims-for-sale-newell-wv/",
+    "https://www.gorcauto.com/2026-ram-1500-big-horn-for-sale-newell-wv/",
+    "https://www.gorcauto.com/2026-ram-1500-rebel-for-sale-newell-wv/",
+    "https://www.gorcauto.com/2026-ram-1500-express-for-sale-newell-wv/",
+    "https://www.gorcauto.com/2026-ram-2500-trims-for-sale-newell-wv/",
+    "https://www.gorcauto.com/2026-dodge-lineup-for-sale-newell-wv/",
+    "https://www.gorcauto.com/2026-chrysler-lineup-for-sale-newell-wv/",
+    "https://www.gorcauto.com/featured-vehicles-in-newell-wv/",
+    "https://www.gorcauto.com/dealer-select-pre-owned-vehicles-in-newell-wv/"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://www.gorcauto.com/new-jeep-ram-dodge-chrysler-models-in-newell-wv/#author-sean-broadbent",
+   "name": "Sean Broadbent",
+   "jobTitle": "Sales Manager",
+   "worksFor": {
+    "@id": "https://www.gorcauto.com#organization"
+   },
+   "url": "https://www.gorcauto.com/meet-the-staff/",
+   "image": "https://www.gorcauto.com/wp-content/uploads/2026/02/3.png"
+  },
+  {
+   "@type": "Person",
+   "@id": "https://www.gorcauto.com/new-jeep-ram-dodge-chrysler-models-in-newell-wv/#reviewer-roger-wood",
+   "name": "Roger Wood",
+   "jobTitle": "General Sales Manager",
+   "worksFor": {
+    "@id": "https://www.gorcauto.com#organization"
+   },
+   "url": "https://www.gorcauto.com/meet-the-staff/",
+   "image": "https://www.gorcauto.com/wp-content/uploads/2026/02/2.png"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.gorcauto.com/new-jeep-ram-dodge-chrysler-models-in-newell-wv/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.gorcauto.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "New",
+     "item": "https://www.gorcauto.com/new/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Shop by Model",
+     "item": "https://www.gorcauto.com/new-jeep-ram-dodge-chrysler-models-in-newell-wv/"
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://www.gorcauto.com/new-jeep-ram-dodge-chrysler-models-in-newell-wv/#model-guides",
+   "name": "New Jeep, Ram, Dodge and Chrysler model guides at RC Chrysler Dodge Jeep Ram",
+   "numberOfItems": 14,
+   "itemListOrder": "https://schema.org/ItemListOrderAscending",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "WebPage",
+      "@id": "https://www.gorcauto.com/2026-jeep-lineup-for-sale-newell-wv/#webpage",
+      "url": "https://www.gorcauto.com/2026-jeep-lineup-for-sale-newell-wv/",
+      "name": "2026 Jeep Lineup at RC Chrysler Dodge Jeep Ram",
+      "description": "The 2026 Jeep models we sell, why shoppers pick Jeep, and current Jeep offers."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "WebPage",
+      "@id": "https://www.gorcauto.com/2026-jeep-wrangler-trims-for-sale-newell-wv/#webpage",
+      "url": "https://www.gorcauto.com/2026-jeep-wrangler-trims-for-sale-newell-wv/",
+      "name": "Jeep Wrangler trims at RC Chrysler Dodge Jeep Ram",
+      "description": "Every 2026 Wrangler trim, removable roof and doors, and how to choose a trim."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "WebPage",
+      "@id": "https://www.gorcauto.com/2026-jeep-grand-cherokee-trims-for-sale-newell-wv/#webpage",
+      "url": "https://www.gorcauto.com/2026-jeep-grand-cherokee-trims-for-sale-newell-wv/",
+      "name": "Jeep Grand Cherokee trims at RC Chrysler Dodge Jeep Ram",
+      "description": "2026 Grand Cherokee trim levels, engines, 4x4 systems and safety features."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "WebPage",
+      "@id": "https://www.gorcauto.com/2026-jeep-compass-trims-for-sale-newell-wv/#webpage",
+      "url": "https://www.gorcauto.com/2026-jeep-compass-trims-for-sale-newell-wv/",
+      "name": "Jeep Compass trims at RC Chrysler Dodge Jeep Ram",
+      "description": "2026 Compass trims side by side, with packages and options."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "WebPage",
+      "@id": "https://www.gorcauto.com/2026-jeep-compass-latitude-altitude-for-sale-newell-wv/#webpage",
+      "url": "https://www.gorcauto.com/2026-jeep-compass-latitude-altitude-for-sale-newell-wv/",
+      "name": "Jeep Compass Latitude Altitude at RC Chrysler Dodge Jeep Ram",
+      "description": "The Latitude Altitude's styling, 2.0L turbo, 4x4, cabin tech and safety."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "WebPage",
+      "@id": "https://www.gorcauto.com/2026-jeep-compass-trailhawk-for-sale-newell-wv/#webpage",
+      "url": "https://www.gorcauto.com/2026-jeep-compass-trailhawk-for-sale-newell-wv/",
+      "name": "Jeep Compass Trailhawk at RC Chrysler Dodge Jeep Ram",
+      "description": "The Trail Rated Compass: Active Drive Low, Selec-Terrain and skid plates."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "item": {
+      "@type": "WebPage",
+      "@id": "https://www.gorcauto.com/2026-ram-lineup-for-sale-newell-wv/#webpage",
+      "url": "https://www.gorcauto.com/2026-ram-lineup-for-sale-newell-wv/",
+      "name": "2026 Ram Lineup at RC Chrysler Dodge Jeep Ram",
+      "description": "The 2026 Ram trucks we sell, with current cash and APR offers by trim."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "item": {
+      "@type": "WebPage",
+      "@id": "https://www.gorcauto.com/2026-ram-1500-trims-for-sale-newell-wv/#webpage",
+      "url": "https://www.gorcauto.com/2026-ram-1500-trims-for-sale-newell-wv/",
+      "name": "RAM 1500 trims at RC Chrysler Dodge Jeep Ram",
+      "description": "2026 RAM 1500 trims at a glance, engines, towing and fuel economy."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "item": {
+      "@type": "WebPage",
+      "@id": "https://www.gorcauto.com/2026-ram-1500-big-horn-for-sale-newell-wv/#webpage",
+      "url": "https://www.gorcauto.com/2026-ram-1500-big-horn-for-sale-newell-wv/",
+      "name": "RAM 1500 Big Horn at RC Chrysler Dodge Jeep Ram",
+      "description": "The Big Horn for work and family: engines, 4x4, Crew Cab, cabin tech."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "item": {
+      "@type": "WebPage",
+      "@id": "https://www.gorcauto.com/2026-ram-1500-rebel-for-sale-newell-wv/#webpage",
+      "url": "https://www.gorcauto.com/2026-ram-1500-rebel-for-sale-newell-wv/",
+      "name": "RAM 1500 Rebel at RC Chrysler Dodge Jeep Ram",
+      "description": "The off-road RAM 1500: locking rear axle, skid plates and engine options."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "item": {
+      "@type": "WebPage",
+      "@id": "https://www.gorcauto.com/2026-ram-1500-express-for-sale-newell-wv/#webpage",
+      "url": "https://www.gorcauto.com/2026-ram-1500-express-for-sale-newell-wv/",
+      "name": "RAM 1500 Express at RC Chrysler Dodge Jeep Ram",
+      "description": "The work-ready RAM 1500: cab choices, trailer tech and Express styling."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "item": {
+      "@type": "WebPage",
+      "@id": "https://www.gorcauto.com/2026-ram-2500-trims-for-sale-newell-wv/#webpage",
+      "url": "https://www.gorcauto.com/2026-ram-2500-trims-for-sale-newell-wv/",
+      "name": "RAM 2500 trims at RC Chrysler Dodge Jeep Ram",
+      "description": "Heavy-duty 2500 trims, gas and Cummins turbo diesel engines, towing tech."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "item": {
+      "@type": "WebPage",
+      "@id": "https://www.gorcauto.com/2026-dodge-lineup-for-sale-newell-wv/#webpage",
+      "url": "https://www.gorcauto.com/2026-dodge-lineup-for-sale-newell-wv/",
+      "name": "2026 Dodge Lineup at RC Chrysler Dodge Jeep Ram",
+      "description": "The 2026 Dodge Charger and Durango, with feature highlights for each."
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "item": {
+      "@type": "WebPage",
+      "@id": "https://www.gorcauto.com/2026-chrysler-lineup-for-sale-newell-wv/#webpage",
+      "url": "https://www.gorcauto.com/2026-chrysler-lineup-for-sale-newell-wv/",
+      "name": "2026 Chrysler Lineup at RC Chrysler Dodge Jeep Ram",
+      "description": "The Chrysler lineup, including Pacifica with seating for up to 8."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>

@@ -1,45 +1,45 @@
 {
   "slug": "2026-12-10-rc-featured-vehicles-f241ef",
   "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
-  "title": "RC Featured Models hub: 14 model guides + 7 new in-stock picks (A-079)",
+  "title": "RC Featured Vehicles: permanent page, 16 manager picks (new + used)",
   "store": "rc",
   "store_label": "RC Auto Group",
   "cms": "Pixel Motion",
   "cms_rules": "pixel-motion",
-  "post_id": "live since 2026-12-10 (update in place)",
-  "sha256": "eb2ac30242db1aeaa6d1283b8b830cd06cf930d1032ec77f491583d3e8538229",
+  "post_id": "new page (not pasted)",
+  "sha256": "f241ef22c35826c739fda3ad98efc578fd7bd85503c283b6f7899ca273f0f4e5",
   "created": "2026-12-10",
   "status": "draft",
   "paste": {
-    "status_note": "Rebuilt 12/13/2026 as the model research hub (Sean 12/13). All 7 new picks re-checked live 12/13 (VDP loads, price unchanged). D26006 Durango is gone from its VDP: removed. Used picks moved off this page (Dealer Select owns used). Re-check prices the morning of paste if it is not 12/13. JSON-LD (files/block-B.jsonld) is NOT pasted: RC strips it, so it goes to Val: https://sovara-forever.github.io/aegis-intelligent-html-viewer/reviews/2026-12-10-rc-featured-vehicles-f241ef/files/block-B.jsonld",
-    "post_title": "Featured New Jeep, Ram, Dodge & Chrysler Models in Newell, WV",
+    "status_note": "Checked live by Alpha 12/10/2026 6-7 AM ET: all 16 units InStock, not sale pending, not in transit, prices unchanged; slug free (redirects home); staff, contact, pre-approval and trade pages exist. Re-check prices the morning of paste if it is not 12/10. JSON-LD (Block B) is NOT pasted: RC strips it, so it goes to Val: https://sovara-forever.github.io/aegis-intelligent-html-viewer/reviews/2026-12-10-rc-featured-vehicles-f241ef/files/block-B.jsonld",
+    "post_title": "Featured New & Used Vehicles in Newell, WV",
     "slug": "featured-vehicles-in-newell-wv",
     "expected_url": "https://www.gorcauto.com/featured-vehicles-in-newell-wv/",
     "publish_date": "2026-12-10 (a Page, so the date is not in the URL)",
-    "meta_title": "Featured New Jeep, Ram, Dodge & Chrysler Models | Newell, WV",
-    "meta_description": "Compare new Jeep, Ram, Dodge and Chrysler models at RC Chrysler Dodge Jeep Ram in Newell, WV: 14 model and trim guides plus in-stock picks.",
-    "og_title": "Featured New Jeep, Ram, Dodge & Chrysler Models in Newell, WV",
-    "og_description": "14 model and trim guides plus new vehicles on our lot in Newell, WV, each with its stock number, VIN and dated price.",
+    "meta_title": "Featured New & Used Vehicles in Newell, WV | RC Auto Group",
+    "meta_description": "New and used vehicles picked by our managers at RC Chrysler Dodge Jeep Ram in Newell, WV. Every card shows the stock number, VIN and RC Price.",
+    "og_title": "Featured New & Used Vehicles in Newell, WV",
+    "og_description": "New and used vehicles picked by our managers at RC Chrysler Dodge Jeep Ram in Newell, WV, each with its stock number, VIN and price.",
     "faq": [
       {
-        "q": "Which new vehicles does RC Chrysler Dodge Jeep Ram sell?",
-        "a": "We sell new Chrysler, Dodge, Jeep and Ram vehicles at 845 Washington St in Newell, WV. This page links 14 guides: 6 Jeep, 6 Ram, 1 Dodge and 1 Chrysler."
+        "q": "Is this the whole RC inventory?",
+        "a": "No. These are 16 vehicles our managers picked from our lot in Newell. Our full new and used inventory pages show every vehicle we have today."
       },
       {
-        "q": "Where can I compare trims?",
-        "a": "Our trim guides compare every trim of the Jeep Wrangler, Jeep Grand Cherokee, Jeep Compass, RAM 1500 and RAM 2500. Each guide is linked in its brand section above."
+        "q": "What does the price on each card include?",
+        "a": "The RC Price includes the $575 doc fee. Tax, title and license are extra. New-vehicle RC Prices include the manufacturer incentives listed on each vehicle's detail page; some apply to retail purchases only and can change or end. On used vehicles, the big number is the price any buyer pays; the lower RC Price applies with in-house financing, a trade-in, loyalty or affiliate status."
       },
       {
-        "q": "Are the prices on this page current?",
-        "a": "Each price was checked on December 13, 2026. Prices and incentives change, so each vehicle's detail page always shows today's price."
+        "q": "Can I trade in my current vehicle?",
+        "a": "Yes. Start on our Value Your Trade page, or bring your vehicle to 845 Washington St in Newell and we will appraise it."
       },
       {
-        "q": "Do you have used vehicles?",
-        "a": "Yes. Our Dealer Select Pre-Owned page lists the used vehicles our managers picked, and our used inventory page shows every used vehicle on the lot."
+        "q": "Can I apply for financing before I visit?",
+        "a": "Yes. Our Get Pre-Approved page lets you apply for financing online before you come in."
       },
       {
-        "q": "Can I trade in my vehicle or get pre-approved online?",
-        "a": "Yes. Start on our Value Your Trade page for an appraisal, and our Get Pre-Approved page lets you apply for financing before you visit."
+        "q": "How often does this list change?",
+        "a": "Our sales managers update this list as vehicles sell. The prices on this page were checked on December 10, 2026. Each vehicle's detail page always shows today's price."
       },
       {
         "q": "How do I check a VIN for open recalls?",
@@ -47,20 +47,18 @@
       }
     ],
     "steps": [
-      "Pixel Motion admin: Pages > open 'Featured New & Used Vehicles in Newell, WV' (page 37855). Do NOT add a new page; the URL stays /featured-vehicles-in-newell-wv/.",
-      "Title field: replace with the Post title below. The slug stays the same.",
-      "Page Builder > Section 1 (Custom HTML): select all and replace with the Body. It is one line on purpose. Do not move it into a Content section: the Visual editor (TinyMCE) rewrites the markup.",
-      "Page Builder: do NOT add a Page Title widget or a Hero SEO Component. The Body already carries the one H1 and the hero; either would add a second H1.",
-      "Page Builder > Add Section > Widgets > Google Maps - Standard, Section Padding 40px, placed after Section 1 (the same map block the 14 model guides use).",
-      "Meta SEO panel: Noindex = No. Fill Meta Title, Meta Description and Meta Keyword from the fields below; then Facebook Meta Title/Description and Twitter Meta Title/Description (same as the og fields). Facebook and Twitter Meta Image: Add Image, upload the Wrangler 2-Door (J26068) photo from its detail page. This closes the open og:image item.",
-      "Page Information > Page Type: Model Showroom.",
-      "FAQ Schema box (if this page shows one; the guides do not): delete the 6 old pairs and paste the 6 new pairs below. If there is no box, skip it: the FAQs stay visible on the page.",
-      "Update, then PM Clear Cache.",
-      "Menu (Sean): Appearance > Menus. Move this page under New and set the Navigation Label to: Shop by Model. Remove the old top-level 'Featured' item. Save Menu, then PM Clear Cache.",
-      "Send Val the new JSON-LD file (link above); it replaces the 12/10 file on this URL.",
-      "Tell Claude the page is updated: the live check confirms 1 H1, the Home > New > Featured Models breadcrumb, 14 guide links, 7 picks with prices against each detail page, the map, and mobile at 390px."
+      "Pixel Motion admin: Pages > Add New (a Page, not a Post). Paste the Post title into the title field. The theme does not print it; the body carries the H1.",
+      "Set the URL slug to featured-vehicles-in-newell-wv.",
+      "Add ONE Custom HTML block, Text tab only (never Visual), and paste the Body. It is one line on purpose: line breaks turn into gaps.",
+      "Images: nothing to upload. Each card shows that vehicle's own photo from Pixel Motion's inventory image server, the same photo as its detail page. If a photo is missing after a unit sells, that unit comes off the page at the next refresh.",
+      "Fill Meta Title, Meta Description and Meta Keywords, then Facebook title, Facebook description and Facebook keywords, from the fields below (keywords are comma-separated). For the Facebook image, use the Durango (first card) photo from its detail page if the page has an image field.",
+      "If the Page editor has the 'FAQ Schema' box, paste the 6 FAQ pairs below. If it does not, skip it: the FAQs stay visible on the page, and tell Alpha.",
+      "Publish, then PM Clear Cache.",
+      "Menu (Sean): Appearance > Menus > this page is a top-level item, Menu Order 4 (right after Used), No Parent. Set the Navigation Label to just: Featured (type it; do not keep the page title, which shows as 'Featured New &amp; Used...'). Save Menu, then PM Clear Cache.",
+      "Send Val the JSON-LD file (link in the note above) to load on this URL only.",
+      "Tell Alpha the page is up: Alpha checks the live URL (1 H1, breadcrumb, 16 cards, prices against each detail page, phone link, mobile at 390px), logs it and retires this preview."
     ],
-    "meta_keywords": "new Jeep Newell WV, new Ram trucks Newell WV, new Dodge Newell WV, new Chrysler Newell WV, Jeep Wrangler trims, Jeep Grand Cherokee trims, Jeep Compass trims, RAM 1500 trims, RAM 2500 trims, RC Chrysler Dodge Jeep Ram, Hancock County WV car dealer, Jeep dealer near Steubenville OH, Ram dealer near Weirton WV",
-    "og_keywords": "RC Auto Group, RC Chrysler Dodge Jeep Ram, Newell WV, new Jeep, new Ram, new Dodge, new Chrysler, model guides, trim guides"
+    "meta_keywords": "featured vehicles Newell WV, RC Chrysler Dodge Jeep Ram, RC Auto Group, new Jeep Newell WV, new RAM trucks Newell WV, Dodge Durango Newell WV, used trucks Newell WV, used SUVs Newell WV, used cars near Weirton WV, car dealer near East Liverpool OH, Jeep dealer near Steubenville OH, Hancock County WV car dealer",
+    "og_keywords": "RC Auto Group, RC Chrysler Dodge Jeep Ram, Newell WV, featured vehicles, new Jeep, new RAM, Dodge Durango, used trucks, used SUVs, Weirton, East Liverpool, Steubenville, Chester WV"
   }
 }
