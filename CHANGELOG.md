@@ -7,7 +7,24 @@ Changes to this repo, newest first. One entry per change set so Val and Sean can
 - `reviews/2026-10-12-rc-37658-preowned-752bbb/page.html`: stock P311 (VIN 3GNAXWEG9PS164124, 2023 Chevrolet Equinox RS) RC Price $19,708 to $19,642. That card is the only place this unit's price appears. No JSON-LD offer for this VIN in the body.
 - `reviews/2026-10-12-rc-37658-preowned-752bbb/meta.json`: sha256 updated so the review page matches. This folder has no PASTE-BODY markers, so the review page hashes the whole `page.html`.
 - `reviews/2026-10-12-rc-37658-preowned-752bbb/notes.md`: dated line for 2026-12-12.
-- Why: Sean approved 2026-12-12 as a test of the commit, PR, and GitHub Pages review-link loop. Price from the 12/11 VIN watch digest (VDP RC Price $19,642; Retail $26,850; Doc Fee +$575; Dealer Discount -$7,783; down $66 from $19,708 on 12/10). CMS paste is not approved. Action ID not yet assigned.
+- Why: Sean approved 2026-12-12 as a test of the commit, PR, and GitHub Pages review-link loop. Price from the 12/11 VIN watch digest (VDP RC Price $19,642; Retail $26,850; Doc Fee +$575; Dealer Discount -$7,783; down $66 from $19,708 on 12/10). CMS paste is not approved. Actions row A-033 (Sean 12/13).
+
+## 2026-12-13: J3 Dec 16 guide, 300+ projects
+
+- `reviews/2026-12-16-j3-shingle-vs-metal-69284e/page.html`: "500+ completed projects" is now "300+" (Jordan, 12/12 4:16 PM: "closer to 300+"). Owens Corning Preferred Contractor confirmed in the same reply, so its two yellow marks are gone. sha256 updated. The j3-callback mark is still open.
+## 2026-12-13: Checker accepts both marker styles + per-client CMS profile
+
+- `tools/review_check.py`: accepts the old `<!-- PAGE CONTENT BEGINS/ENDS -->` markers as well as `<!--PASTE-BODY-START/END-->`, so October and November folders don't have to be rewritten. The sha256 rule matches `review-kit/review.js` (new markers: text between them; old markers: whole page.html). New check: the store must be listed in `cms-rules/<cms_rules>.json` `stores`, so a page can't be checked against another client's CMS. JSON-LD notes per store policy (never a fail when JSON-LD is missing).
+- `cms-rules/*.json`: every active store listed under its CMS with a `json_ld` policy: genford/holman in-body (Dealer.com), moses/mchugh unverified (DealerOn), rc via-val and weekley in-body (Pixel Motion), kbw in-body, sip and logan unverified (WordPress), j3 none (Base44). Client-to-CMS map confirmed by Sean 12/13: Pixel Motion = RC, Weekley; DealerOn = McHugh, Moses; Dealer.com = Gen Ford, Holman; WordPress = SIP, Logan, KBW; Base44 = J3.
+- `docs/NICKY_PR_GUIDE.md`: step 5 explains both marker styles and the store-to-CMS list.
+- Why: Nicky's PR #22 failed only on the old markers. Sean 12/13: accept both; CMS rules must be per client.
+
+## 2026-12-12: Nicky's PR guide + review checker
+
+- `docs/NICKY_PR_GUIDE.md`: how Nicky (and Alpha) branch, build or fix a review folder, run the checks, write the PR, and hand off for Sean's merge. Roles, may/needs-Sean/never, names, templates, content rules.
+- `tools/review_check.py`: one command per review folder. Checks the four files, meta.json, the folder name, the PASTE-BODY markers, that meta.sha256 matches the body (`--fix-sha` writes it), the reviews/index.json entry, and runs the paste gate with the post title (O-13).
+- `docs/AGENT_RULES.md` connector table points to both.
+- Existing reviews the checker flags (not changed here): sha256 mismatch on J3 freeze-thaw and shingle-vs-metal (body edited 12/11 without a new hash); 3 October reviews predate the markers; hero repeats on 10 reviews (O-13); open owner claims on J3 Dec 16/21/28.
 
 ## 2026-12-12: Hero must not repeat the page title (O-13, PS-17)
 

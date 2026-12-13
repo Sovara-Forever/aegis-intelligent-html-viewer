@@ -12,6 +12,6 @@ plus a new `render_rules` block used by `review-kit/review.js` to show a "CMS-sa
 - `keep_css` (list): documentation of what survives.
 - `flag_tags` (list): tags shown as warnings in the review.
 
-`stores.<store>.render_rules` overrides the CMS defaults for one store (e.g. RC on Pixel Motion).
+`stores.<store>` lists every client on that CMS (the review checker fails a review whose store isn't listed in its `cms_rules` file). `stores.<store>.json_ld` = `in-body` | `via-val` | `none` | `unverified`. `stores.<store>.render_rules` overrides the CMS defaults for one store (e.g. RC on Pixel Motion).
 To add a rule: edit the JSON, commit to main; Pages redeploys. No build step.
 The preview is an approximation of the CMS, not the CMS itself. Always confirm on the live page.

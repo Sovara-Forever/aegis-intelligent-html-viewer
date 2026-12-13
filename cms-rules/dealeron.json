@@ -22,7 +22,16 @@
       "table"
     ]
   },
-  "stores": {},
+  "stores": {
+    "moses": {
+      "label": "Moses AutoMall (mosesmeansmore.com + store sites)",
+      "json_ld": "unverified"
+    },
+    "mchugh": {
+      "label": "McHugh CDJR",
+      "json_ld": "unverified"
+    }
+  },
   "allowed_tags": [
     "p",
     "h2",
