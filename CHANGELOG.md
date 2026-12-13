@@ -2,6 +2,13 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-13: Checker accepts both marker styles + per-client CMS profile
+
+- `tools/review_check.py`: accepts the old `<!-- PAGE CONTENT BEGINS/ENDS -->` markers as well as `<!--PASTE-BODY-START/END-->`, so October and November folders don't have to be rewritten. The sha256 rule matches `review-kit/review.js` (new markers: text between them; old markers: whole page.html). New check: the store must be listed in `cms-rules/<cms_rules>.json` `stores`, so a page can't be checked against another client's CMS. JSON-LD notes per store policy (never a fail when JSON-LD is missing).
+- `cms-rules/*.json`: every active store listed under its CMS with a `json_ld` policy: genford/holman in-body (Dealer.com), moses/mchugh unverified (DealerOn), rc via-val and weekley in-body (Pixel Motion), kbw in-body (Divi), j3 none (Base44).
+- `docs/NICKY_PR_GUIDE.md`: step 5 explains both marker styles and the store-to-CMS list.
+- Why: Nicky's PR #22 failed only on the old markers. Sean 12/13: accept both; CMS rules must be per client.
+
 ## 2026-12-12: Nicky's PR guide + review checker
 
 - `docs/NICKY_PR_GUIDE.md`: how Nicky (and Alpha) branch, build or fix a review folder, run the checks, write the PR, and hand off for Sean's merge. Roles, may/needs-Sean/never, names, templates, content rules.

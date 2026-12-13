@@ -44,7 +44,8 @@
     "kbw": {
       "site": "https://kitchensbywoodys.com",
       "contact": "/contact/",
-      "phone": "(304) 736-2007"
+      "phone": "(304) 736-2007",
+      "json_ld": "in-body"
     }
   },
   "verified": {

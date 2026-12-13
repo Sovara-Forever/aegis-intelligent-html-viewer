@@ -38,7 +38,16 @@
       "table"
     ]
   },
-  "stores": {},
+  "stores": {
+    "genford": {
+      "label": "Generations Ford (generationsford.com)",
+      "json_ld": "in-body"
+    },
+    "holman": {
+      "label": "Holman Motors",
+      "json_ld": "in-body"
+    }
+  },
   "verified": {
     "date": "2026-11-27",
     "by": "Alpha (built-in browser)",
