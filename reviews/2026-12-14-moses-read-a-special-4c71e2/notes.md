@@ -6,3 +6,5 @@
 - Authors kept from the live post: Trent Thompson, Eric Bodmer; reviewed by Jason Moses.
 - Internal links: only pages live 12/13 (A-007/A-008/A-065 are not linked because they are not live yet).
 - Tracker: Actions A-006
+
+- 2026-12-13: Restyled to the Moses house style (Sean 12/13: "Notice the red and proper colors of other pages"). Colours from the live Pathfinder guide (#C8102E red, #111111 ink), visible Home > Blog > title breadcrumb added at the top, staff headshots in the byline. Words, prices, dates and links unchanged. tools/brand_restyle.py; sha256 updated.

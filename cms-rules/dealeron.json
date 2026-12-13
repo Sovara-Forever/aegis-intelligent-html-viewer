@@ -25,7 +25,50 @@
   "stores": {
     "moses": {
       "label": "Moses AutoMall (mosesmeansmore.com + store sites)",
-      "json_ld": "unverified"
+      "json_ld": "in-body",
+      "json_ld_note": "Verified 12/13: the live A-006 post kept our @graph (BlogPosting, FAQPage, BreadcrumbList) after the DealerOn paste.",
+      "brand": {
+        "source": "Moses house blog style, copied from the live Pathfinder guide (Nov 2, 2026): https://www.mosesmeansmore.com/blog/2026-nissan-pathfinder-rock-creek-vs-sl-huntington",
+        "primary": "#C8102E",
+        "primary_dark": "#8A0B1F",
+        "ink": "#111111",
+        "text": "#1A1A1A",
+        "muted": "#555555",
+        "border": "#E0E0E0",
+        "tint": "#FDF6F6",
+        "panel": "#F5F5F5",
+        "breadcrumb_required": true,
+        "breadcrumb_html": "<div aria-label=\"Breadcrumb\" role=\"navigation\" style=\"font-size:13px;color:#666666;line-height:1.5;margin:0 0 14px 0;\"><a href=\"https://www.mosesmeansmore.com/\" style=\"color:#C8102E;text-decoration:none;font-weight:600;\">Home</a> &rsaquo; <a href=\"https://www.mosesmeansmore.com/blog\" style=\"color:#C8102E;text-decoration:none;font-weight:600;\">Blog</a> &rsaquo; <span>{title}</span></div>",
+        "headshots": {
+          "Trent Thompson": "https://www.mosesmeansmore.com/static/dealer-6200/staff/HeadshotsTrent.png",
+          "Eric Bodmer": "https://www.mosesmeansmore.com/static/dealer-6200/staff/HeadshotsEricBodmer.png",
+          "Jason Moses": "https://www.mosesmeansmore.com/static/dealer-6200/staff/Jason-01.png",
+          "Travis Castle": "https://www.mosesmeansmore.com/static/dealer-6200/staff/Travis_Castle-01.png",
+          "Don Pruitt": "https://www.mosesmeansmore.com/static/dealer-6200/HeadshotsDonPruitt.png",
+          "Colton Van Bibber": "https://www.mosesmeansmore.com/static/dealer-6200/staff/HeadshotsColtonVanBibber.png"
+        },
+        "off_brand": [
+          "#0B3A5B",
+          "#11B1E0",
+          "#D6EEF7",
+          "#BFE6F5",
+          "#E8F6FC",
+          "#D9E2EA",
+          "#1F2933",
+          "#4B5563"
+        ],
+        "restyle_map": {
+          "#0B3A5B": "#C8102E",
+          "#11B1E0": "#111111",
+          "#1F2933": "#1A1A1A",
+          "#4B5563": "#555555",
+          "#D9E2EA": "#E0E0E0",
+          "#D6EEF7": "#FCE4E8",
+          "#BFE6F5": "#FCE4E8",
+          "#E8F6FC": "#FDF6F6"
+        },
+        "headshot_html": "<img decoding=\"async\" src=\"{src}\" alt=\"{name}, Moses AutoMall\" width=\"52\" height=\"52\" style=\"width:52px;height:52px;border-radius:50%;object-fit:cover;vertical-align:middle;margin:0 10px 8px 0;border:2px solid {ring};\" loading=\"lazy\">"
+      }
     },
     "mchugh": {
       "label": "McHugh CDJR",

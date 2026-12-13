@@ -7,3 +7,5 @@
 - Tracker: Actions A-065
 
 - 2026-12-13: hero line rewritten for O-13 (no longer repeats the title). Was: "Year-end car deals in Huntington, WV: what to line up before you shop Nissan, GMC and Cadillac on US-60." Now: "Nissan, GMC and Cadillac on one US-60 lot: what to line up before December 31."
+
+- 2026-12-13: Restyled to the Moses house style (Sean 12/13: "Notice the red and proper colors of other pages"). Colours from the live Pathfinder guide (#C8102E red, #111111 ink), visible Home > Blog > title breadcrumb added at the top, staff headshots in the byline. Words, prices, dates and links unchanged. tools/brand_restyle.py; sha256 updated.

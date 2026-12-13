@@ -2,6 +2,13 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-13: Moses pages in Moses colours, with visible breadcrumbs (Sean 12/13)
+
+- `cms-rules/dealeron.json` stores.moses: new `brand` block (Moses house style from the live Pathfinder guide: red #C8102E, ink #111111, tints, breadcrumb HTML, staff headshot URLs, off-brand colours, restyle map). `json_ld` moses is now `in-body`: the live A-006 post kept our @graph after the paste (checked 12/13).
+- `tools/brand_restyle.py` (new): swaps our old navy palette for the dealer's colours, adds the visible breadcrumb and byline headshots. Changes no words, prices, dates or links.
+- `tools/review_check.py`: a store with a `brand` block now FAILS on off-brand colours, a missing primary colour or a missing visible breadcrumb.
+- Restyled: `2026-12-14-moses-read-a-special-4c71e2` (A-006, already live: re-paste), `2026-12-01-moses-used-trade-tax-a8fa99` (A-007/A-008), `2026-12-01-moses-year-end-deals-dc0bb4` (A-065), `2026-12-01-moses-section-179-7e8a06`. All PASS review_check.
+
 ## 2026-12-13: Gen Ford Ford Final Days offer page (new review, draft)
 
 - `reviews/2026-12-13-genford-final-days-offer-2e64b1/`: new Dealer.com custom specials page, publish target Dec 14, 2026. Four Ford Final Days F-150 cash programs ("up to", select VINs, never summed), links to the First Responder and Section 179 pages, 5 FAQs, one JSON-LD script (AutoDealer, WebPage, FAQPage, BreadcrumbList). Hero line differs from the post title (O-13). Paste panel includes a GBP post; notes.md has Google Ads RSA sets and Fullpath copy.

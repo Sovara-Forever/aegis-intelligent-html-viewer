@@ -83,6 +83,17 @@ try:
             notes.append('NOTE: JSON-LD kept by this CMS is unverified for %s: confirm on the live page' % store)
         elif not has_ld:
             notes.append('NOTE: no JSON-LD in the body (fine; policy for %s: %s)' % (store, policy))
+        # Dealer brand (Sean 12/13): the page must use the dealer's own colours and show a visible breadcrumb.
+        brand = stores[store].get('brand')
+        if brand:
+            low = body.lower()
+            off = sorted({c for c in brand.get('off_brand', []) if c.lower() in low})
+            if off:
+                errs.append('brand: off-brand colours for %s: %s (run tools/brand_restyle.py)' % (store, ', '.join(off)))
+            if brand.get('primary') and brand['primary'].lower() not in low:
+                errs.append('brand: %s primary colour %s is not used' % (store, brand['primary']))
+            if brand.get('breadcrumb_required') and 'aria-label="breadcrumb"' not in low:
+                errs.append('brand: no visible breadcrumb (aria-label="Breadcrumb") for %s' % store)
 except FileNotFoundError:
     errs.append('cms-rules/%s.json does not exist (meta.cms_rules)' % meta.get('cms_rules'))
 except Exception as e:

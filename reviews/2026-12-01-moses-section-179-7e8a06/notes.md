@@ -5,3 +5,5 @@
 - Facts: /home/claude/moses_posts/facts.md (WV DMV, KY Revenue + county clerks, Ohio Admin Code 5703-9-36, IRS Rev. Proc. 2025-32)
 - Checks: paste gate PASS; Sonnet fact cross-check + Haiku mechanical check 11/30, fixes applied; 390px phone render, no sideways scroll
 - Tracker: Actions A-008
+
+- 2026-12-13: Restyled to the Moses house style (Sean 12/13: "Notice the red and proper colors of other pages"). Colours from the live Pathfinder guide (#C8102E red, #111111 ink), visible Home > Blog > title breadcrumb added at the top, staff headshots in the byline. Words, prices, dates and links unchanged. tools/brand_restyle.py; sha256 updated.
