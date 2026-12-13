@@ -13,3 +13,5 @@
 ## Dec 11 sign-off
 - Sean confirmed Jim approved every highlighted claim. All yellow marks removed; status approved; paste gate PASS on the body.
 - 2026 Section 179 figures checked against IRS Rev. Proc. 2025-32, section 4.24 ($2,560,000 limit, $4,090,000 phase-out, $32,000 SUV cap).
+
+- 2026-12-13: hero line rewritten for O-13 (no longer repeats the title). Was: "Section 179 for WV small business owners: how a new Ford can count on your 2026 taxes" Now: "In service by December 31, a qualifying work vehicle can lower your 2026 tax bill"

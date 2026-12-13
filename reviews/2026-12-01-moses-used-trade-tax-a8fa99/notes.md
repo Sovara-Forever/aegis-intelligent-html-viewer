@@ -5,3 +5,5 @@
 - Facts: /home/claude/moses_posts/facts.md (WV DMV, KY Revenue + county clerks, Ohio Admin Code 5703-9-36, IRS Rev. Proc. 2025-32)
 - Checks: paste gate PASS; Sonnet fact cross-check + Haiku mechanical check 11/30, fixes applied; 390px phone render, no sideways scroll
 - Tracker: Actions A-007
+
+- 2026-12-13: hero line rewritten for O-13 (no longer repeats the title). Was: "Used cars in Huntington, WV: how your trade-in changes the tax in WV, KY and OH." Now: "Your trade-in can cut the tax you pay, and the rules change at the state line."
