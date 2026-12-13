@@ -7,3 +7,5 @@
 - Tracker: Actions A-007
 
 - 2026-12-13: hero line rewritten for O-13 (no longer repeats the title). Was: "Used cars in Huntington, WV: how your trade-in changes the tax in WV, KY and OH." Now: "Your trade-in can cut the tax you pay, and the rules change at the state line."
+
+- 2026-12-13: Restyled to the Moses house style (Sean 12/13: "Notice the red and proper colors of other pages"). Colours from the live Pathfinder guide (#C8102E red, #111111 ink), visible Home > Blog > title breadcrumb added at the top, staff headshots in the byline. Words, prices, dates and links unchanged. tools/brand_restyle.py; sha256 updated.

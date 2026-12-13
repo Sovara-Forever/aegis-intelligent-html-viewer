@@ -1,0 +1,60 @@
+{
+ "slug": "2026-12-30-moses-cadillac-top-in-stock-33dc5c",
+ "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+ "title": "Moses Cadillac year-end series Part 4: Top Cadillacs in Stock on US-60 Right Now: Final 48 Hours for Dec 31 Offers",
+ "store": "moses-cadillac",
+ "store_label": "Moses AutoMall (Cadillac posts on mosesmeansmore.com)",
+ "cms": "DealerOn",
+ "cms_rules": "dealeron",
+ "post_id": "new (not pasted)",
+ "sha256": "d491c800b2cc2c33f6e183f7018a6dd385699f366daa7da8833fa8f8c2bf5675",
+ "created": "2026-12-13",
+ "status": "draft",
+ "paste": {
+  "status_note": "Sean's Moses Cadillac year-end package (Drive, 12/13), restyled to the dealer's colours with CSS inlined, visible breadcrumb and headshots. Publishes on www.mosesmeansmore.com/blog (Sean 12/13): every link, image, headshot and schema URL is on mosesmeansmore.com. The in-blog image and facecard are the vehicle's own photo hosted on mosesmeansmore.com.",
+  "post_title": "Top Cadillacs in Stock on US-60 Right Now: Final 48 Hours for Dec 31 Offers",
+  "slug": "top-cadillacs-in-stock-huntington-wv-year-end-2026",
+  "publish_date": "2026-12-30",
+  "expected_url": "https://www.mosesmeansmore.com/blog/top-cadillacs-in-stock-huntington-wv-year-end-2026",
+  "category": "Huntington Cadillac Dealer",
+  "meta_title": "Top Cadillacs in Stock in Huntington, WV | Moses Cadillac",
+  "meta_description": "Final 48 hours for Dec 31 offers on US-60. Compare our top in-stock 2025 XT5, 2026 CT5, 2026 XT5, and 2025 ESCALADE IQ with $499 doc fee itemized.",
+  "focus_keyphrase": "Cadillacs in stock Huntington WV",
+  "og_title": "Top Cadillacs on US-60 Before Dec 31 Offers Expire",
+  "og_description": "48 hours left for 2026 year-end specials at Moses Cadillac. See our top in-stock XT5, CT5, and ESCALADE IQ units today.",
+  "excerpt": "Final 48 hours on US-60. Eric Bodmer highlights the top in-stock Cadillacs at Moses Cadillac of Huntington before December 31 offers expire—pairing up to $6,500 in posted savings with U.S.-assembled tax eligibility and My GM Rewards points.",
+  "facecard_image": "https://www.mosesmeansmore.com/inventoryphotos/10278/1gyteekl1su107129/ip/2.jpg?bg-color=FFFFFF&width=800",
+  "facecard_alt": "2025 Cadillac ESCALADE IQ Sport 1 (stock C25088), one of the top Cadillacs in stock at Moses AutoMall in Huntington, WV",
+  "inblog_image": "vehicle photo on mosesmeansmore.com (see body)",
+  "package_images_not_used": [
+   "blog4-inblog-top4-1200x675.png",
+   "blog4-facecard-800x450.png"
+  ],
+  "faq": [
+   {
+    "q": "Are these featured Cadillacs physically on the lot in Huntington?",
+    "a": "Yes, all featured stock numbers were checked on mosesmeansmore.com before publishing, though year-end inventory moves fast. Call 304-782-0993 or check searchnew.aspx before driving in."
+   },
+   {
+    "q": "Do all four featured Cadillacs qualify for the U.S.-assembled loan interest deduction?",
+    "a": "Yes. The XT5 (Spring Hill, TN), CT5 (Lansing, MI), and ESCALADE IQ (Detroit, MI) are all U.S.-assembled models. Consult your tax advisor to confirm your individual MAGI and filing eligibility."
+   },
+   {
+    "q": "What happens to these specials on January 1, 2027?",
+    "a": "Current posted specials expire December 31, 2026. Manufacturer programs reset for January, so pricing and finance allowances can change on January 1."
+   },
+   {
+    "q": "Does the Final Price shown include the $499 documentation fee?",
+    "a": "Yes. Every Final Price listed in this guide includes our $499 documentation fee and excludes tax, title, license, and optional equipment."
+   }
+  ],
+  "steps": [
+   "mosesmeansmore.com DealerOn > Blog > New post, category Huntington Cadillac Dealer",
+   "Title = post_title (DealerOn prints it as the H1)",
+   "Source/code view: paste everything between the PASTE-BODY markers (images already point at mosesmeansmore.com; nothing to upload)",
+   "Slug, meta title, meta description, OG and excerpt from this meta; facecard = facecard_image URL",
+   "Re-check that the stock numbers in the post are still on mosesmeansmore.com the day it publishes",
+   "Publish on 2026-12-30, then tell Alpha 'I pasted this row'"
+  ]
+ }
+}

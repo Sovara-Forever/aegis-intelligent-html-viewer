@@ -1,0 +1,60 @@
+{
+ "slug": "2026-12-13-moses-cadillac-year-end-offers-f19d17",
+ "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+ "title": "Moses Cadillac year-end series Part 1: Year-End Cadillac Offers on US-60: How 2025 and 2026 Savings Work Before Dec 31",
+ "store": "moses-cadillac",
+ "store_label": "Moses AutoMall (Cadillac posts on mosesmeansmore.com)",
+ "cms": "DealerOn",
+ "cms_rules": "dealeron",
+ "post_id": "new (not pasted)",
+ "sha256": "3161fa725ee63aa1e43cec82054354d6a6aeb4e211cf9cbe2822c3aa19871205",
+ "created": "2026-12-13",
+ "status": "draft",
+ "paste": {
+  "status_note": "Sean's Moses Cadillac year-end package (Drive, 12/13), restyled to the dealer's colours with CSS inlined, visible breadcrumb and headshots. Publishes on www.mosesmeansmore.com/blog (Sean 12/13): every link, image, headshot and schema URL is on mosesmeansmore.com. The in-blog image and facecard are the vehicle's own photo hosted on mosesmeansmore.com.",
+  "post_title": "Year-End Cadillac Offers on US-60: How 2025 and 2026 Savings Work Before Dec 31",
+  "slug": "year-end-cadillac-offers-huntington-wv-2026",
+  "publish_date": "2026-12-13",
+  "expected_url": "https://www.mosesmeansmore.com/blog/year-end-cadillac-offers-huntington-wv-2026",
+  "category": "Huntington Cadillac Dealer",
+  "meta_title": "Year-End Cadillac Offers in Huntington, WV | Moses Cadillac",
+  "meta_description": "No mystery doorbusters on US-60. Every 2025 & 2026 Cadillac special is posted online through Dec 31, 2026, with the $499 doc fee and APR math itemized.",
+  "focus_keyphrase": "year-end Cadillac offers Huntington WV",
+  "og_title": "Year-End Cadillac Offers on US-60: 2025 vs. 2026 Savings",
+  "og_description": "How to read Moses Cadillac's itemized 2025 and 2026 specials in Huntington, WV, cash vs. Cadillac Financial APR, and WV/OH/KY tax rules.",
+  "excerpt": "No one-day doorbusters on US-60. Eric Bodmer explains how to read Moses Cadillac's itemized year-end specials through December 31, 2026, including up to $6,500 off 2025 XT5 Sport, 2026 CT5 offers, cash vs. Cadillac Financial APR, and Tri-State tax rules.",
+  "facecard_image": "https://www.mosesmeansmore.com/inventoryphotos/10278/1gykngrs7sz147562/ip/1.jpg?bg-color=FFFFFF&width=800",
+  "facecard_alt": "2025 Cadillac XT5 Sport (stock C25112) on the lot at Moses AutoMall in Huntington, WV",
+  "inblog_image": "vehicle photo on mosesmeansmore.com (see body)",
+  "package_images_not_used": [
+   "blog1-inblog-savings-1200x675.png",
+   "blog1-facecard-800x450.png"
+  ],
+  "faq": [
+   {
+    "q": "When do the current year-end Cadillac offers end?",
+    "a": "All six posted New Vehicle Specials on mosesmeansmore.com/newspecials.html expire December 31, 2026, subject to prior sale. January brings new manufacturer programs."
+   },
+   {
+    "q": "Does the posted price include the doc fee?",
+    "a": "Open the line-item breakdown on any special card: the Final Price includes our $499 documentation fee (below West Virginia's $575 cap) and excludes tax, title, and license."
+   },
+   {
+    "q": "Why does the 2025 ESCALADE IQ (stock C25088) have 6,515 miles?",
+    "a": "It is a higher-mileage new/demo unit and is clearly labeled on our site as having more mileage than a normal new unit. If you want under 200 miles, compare it with stock C25045 (192 miles)."
+   },
+   {
+    "q": "Are military rebates included in the posted price?",
+    "a": "No. The $500 GM Military Offer is listed separately below the price so every buyer sees the baseline price first. Bring proof of eligibility at signing."
+   }
+  ],
+  "steps": [
+   "mosesmeansmore.com DealerOn > Blog > New post, category Huntington Cadillac Dealer",
+   "Title = post_title (DealerOn prints it as the H1)",
+   "Source/code view: paste everything between the PASTE-BODY markers (images already point at mosesmeansmore.com; nothing to upload)",
+   "Slug, meta title, meta description, OG and excerpt from this meta; facecard = facecard_image URL",
+   "Re-check that the stock numbers in the post are still on mosesmeansmore.com the day it publishes",
+   "Publish on 2026-12-13, then tell Alpha 'I pasted this row'"
+  ]
+ }
+}

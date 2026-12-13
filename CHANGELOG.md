@@ -2,6 +2,29 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-13: Moses links, images and authors stay on mosesmeansmore.com (Sean 12/13)
+
+- Rule (Sean, 10:59 AM): Moses AutoMall is one group site for its Cadillac, GM and Nissan stores and their pre-owned cars. Every link, image, author headshot and schema URL lives on www.mosesmeansmore.com. Cadillac colours on Cadillac posts are fine.
+- `cms-rules/dealeron.json`: `allowed_link_hosts` = www.mosesmeansmore.com on stores `moses` and `moses-cadillac`. The `moses-cadillac` breadcrumb and headshots now use the group site, and its JSON-LD policy is `in-body` (same DealerOn site as A-006).
+- `tools/review_check.py`: FAIL when a store with `allowed_link_hosts` has any other URL host in the body, the JSON-LD or meta.paste.expected_url (schema.org allowed).
+- Cadillac series (4 folders): rebuilt for www.mosesmeansmore.com/blog (category Huntington Cadillac Dealer). Links remapped (specials, Cadillac inventory, staff, vehicle-protection, blog). My GM Rewards and the Cadillac tax page have no group page: those links are plain text now, or point at finance.aspx. The package PNGs were never hosted, so each post shows an in-stock vehicle photo from mosesmeansmore.com/inventoryphotos, linked to its VDP (also the facecard and BlogPosting image). The Cadillac sales line 304-782-0993 is kept.
+- A-006, A-065, Section 179: brand-site specials links now go to mosesmeansmore.com (inventory by make, or newspecials.html).
+- All 8 Moses folders PASS review_check.
+
+## 2026-12-13: Moses Cadillac year-end series, 4 posts (Sean's package, reviewed)
+
+- 4 new review folders for moses-cadillac.com from Sean's Moses_Cadillac_YearEnd_Master_Package_2026 (Drive): `2026-12-13-moses-cadillac-year-end-offers-f19d17`, `2026-12-18-moses-cadillac-us-built-tax-0cc584`, `2026-12-23-moses-cadillac-ownership-value-0a15f7`, `2026-12-30-moses-cadillac-top-in-stock-33dc5c`.
+- `cms-rules/dealeron.json`: new store `moses-cadillac` with its own brand (black #111111 and Cadillac red #E5002D from moses-cadillac.com, breadcrumb, headshots). JSON-LD unverified on this rooftop.
+- Changes from the package: class CSS inlined (DealerOn keeps inline styles; a style block is not proven), black/gold swapped for the store colours, visible breadcrumb and headshots added, BreadcrumbList added to the JSON-LD. Part 2: "#1 in Luxury" became "4 U.S. plants", the lead now says "Cadillac says...", "real-world" removed (paste gate), and it now notes that some rival luxury SUVs are U.S.-built too.
+- All 4 PASS review_check. Images still use UPLOAD_MEDIA_URL until they are uploaded to DealerOn Media.
+
+## 2026-12-13: Moses pages in Moses colours, with visible breadcrumbs (Sean 12/13)
+
+- `cms-rules/dealeron.json` stores.moses: new `brand` block (Moses house style from the live Pathfinder guide: red #C8102E, ink #111111, tints, breadcrumb HTML, staff headshot URLs, off-brand colours, restyle map). `json_ld` moses is now `in-body`: the live A-006 post kept our @graph after the paste (checked 12/13).
+- `tools/brand_restyle.py` (new): swaps our old navy palette for the dealer's colours, adds the visible breadcrumb and byline headshots. Changes no words, prices, dates or links.
+- `tools/review_check.py`: a store with a `brand` block now FAILS on off-brand colours, a missing primary colour or a missing visible breadcrumb.
+- Restyled: `2026-12-14-moses-read-a-special-4c71e2` (A-006, already live: re-paste), `2026-12-01-moses-used-trade-tax-a8fa99` (A-007/A-008), `2026-12-01-moses-year-end-deals-dc0bb4` (A-065), `2026-12-01-moses-section-179-7e8a06`. All PASS review_check.
+
 ## 2026-12-13: Gen Ford Ford Final Days offer page (new review, draft)
 
 - `reviews/2026-12-13-genford-final-days-offer-2e64b1/`: new Dealer.com custom specials page, publish target Dec 14, 2026. Four Ford Final Days F-150 cash programs ("up to", select VINs, never summed), links to the First Responder and Section 179 pages, 5 FAQs, one JSON-LD script (AutoDealer, WebPage, FAQPage, BreadcrumbList). Hero line differs from the post title (O-13). Paste panel includes a GBP post; notes.md has Google Ads RSA sets and Fullpath copy.

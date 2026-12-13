@@ -83,6 +83,30 @@ try:
             notes.append('NOTE: JSON-LD kept by this CMS is unverified for %s: confirm on the live page' % store)
         elif not has_ld:
             notes.append('NOTE: no JSON-LD in the body (fine; policy for %s: %s)' % (store, policy))
+        # Dealer brand (Sean 12/13): the page must use the dealer's own colours and show a visible breadcrumb.
+        brand = stores[store].get('brand')
+        if brand:
+            low = body.lower()
+            off = sorted({c for c in brand.get('off_brand', []) if c.lower() in low})
+            if off:
+                errs.append('brand: off-brand colours for %s: %s (run tools/brand_restyle.py)' % (store, ', '.join(off)))
+            if brand.get('primary') and brand['primary'].lower() not in low:
+                errs.append('brand: %s primary colour %s is not used' % (store, brand['primary']))
+            if brand.get('breadcrumb_required') and 'aria-label="breadcrumb"' not in low:
+                errs.append('brand: no visible breadcrumb (aria-label="Breadcrumb") for %s' % store)
+        # Link hosts (Sean 12/13, Moses): every link, image, author and schema URL must live on the store's own site.
+        allowed = stores[store].get('allowed_link_hosts')
+        if allowed:
+            ok = {h.lower() for h in allowed} | {'schema.org', 'www.schema.org'}
+            urls = re.findall(r'https?://[^\s"\'<>)\\]+', body) + [(meta.get('paste') or {}).get('expected_url') or '']
+            bad = {}
+            for u in urls:
+                h = re.sub(r'^https?://', '', u).split('/')[0].split('?')[0].split('#')[0].lower()
+                if h and h not in ok:
+                    bad.setdefault(h, 0); bad[h] += 1
+            if bad:
+                errs.append('hosts: %s allows only %s; found %s' % (store, ', '.join(allowed),
+                            ', '.join('%s (%d)' % kv for kv in sorted(bad.items()))))
 except FileNotFoundError:
     errs.append('cms-rules/%s.json does not exist (meta.cms_rules)' % meta.get('cms_rules'))
 except Exception as e:
