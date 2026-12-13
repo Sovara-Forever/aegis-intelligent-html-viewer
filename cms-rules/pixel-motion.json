@@ -69,14 +69,16 @@
           "list-style-type"
         ],
         "notes": "RC strips JSON-LD from page content; JSON-LD goes via Val. RC strips overflow-x and the list-style shorthand; overflow and list-style-type survive."
-      }
+      },
+      "json_ld": "via-val"
     },
     "weekley": {
       "label": "Weekley CDJR",
       "render_rules": {
         "strip_json_ld": false,
         "strip_css": []
-      }
+      },
+      "json_ld": "in-body"
     }
   },
   "own_h1": true,
