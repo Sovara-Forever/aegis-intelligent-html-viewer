@@ -22,3 +22,5 @@
 - Page title field (prints the H1) still says Memorial Day: change it in the editor if allowed, else via the support ticket.
 - Rename + 301: Dealer.com support ticket (draft in Zoho).
 - CPO link: /used-inventory/certified-used-vehicles.htm not verified; Shop Pre-Owned uses /used-inventory/index.htm.
+
+- 2026-12-13: hero line rewritten for O-13 (no longer repeats the title). Was: "Used or new at year-end? Compare the loan, not the sticker." Now: "Two loans, two rates: see which Ford payment costs less this December."

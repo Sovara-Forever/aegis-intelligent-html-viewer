@@ -5,3 +5,5 @@
 - Facts: /home/claude/moses_posts/facts.md (WV DMV, KY Revenue + county clerks, Ohio Admin Code 5703-9-36, IRS Rev. Proc. 2025-32)
 - Checks: paste gate PASS; Sonnet fact cross-check + Haiku mechanical check 11/30, fixes applied; 390px phone render, no sideways scroll
 - Tracker: Actions A-065
+
+- 2026-12-13: hero line rewritten for O-13 (no longer repeats the title). Was: "Year-end car deals in Huntington, WV: what to line up before you shop Nissan, GMC and Cadillac on US-60." Now: "Nissan, GMC and Cadillac on one US-60 lot: what to line up before December 31."

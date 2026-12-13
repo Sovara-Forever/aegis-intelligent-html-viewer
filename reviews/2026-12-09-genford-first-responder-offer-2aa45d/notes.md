@@ -42,3 +42,5 @@
 - Sean confirmed Jim approved every highlighted claim. All yellow marks removed; status approved; paste gate PASS on the body.
 - 2026 Section 179 figures checked against IRS Rev. Proc. 2025-32, section 4.24 ($2,560,000 limit, $4,090,000 phase-out, $32,000 SUV cap).
 
+
+- 2026-12-13: hero line rewritten for O-13 (no longer repeats the title). Was: "First Responder Special: $500 under Factory Invoice on new Ford inventory" Now: "$500 under Factory Invoice for the people who answer the call"
