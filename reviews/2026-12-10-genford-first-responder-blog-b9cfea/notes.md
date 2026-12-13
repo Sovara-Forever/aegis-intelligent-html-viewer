@@ -43,3 +43,14 @@
 
 ## Dec 11: re-dated
 - Publish moved to Sat Dec 12, 2026 (URL /2026/december/12/, byline and JSON-LD dates updated).
+
+## Dec 13 rewrite (Alpha, Sean's yes 12/13)
+- Re-dated to Mon Dec 14, 2026 [ASSUMED publish day]: URL /2026/december/14/, byline, disclaimer and JSON-LD dates match.
+- O-13 fix: hero line is now "You answer the call. We put the invoice on the table." (no longer repeats the title).
+- AI-first structure: question H2s, a 'quick answer' paragraph with Ends/Covers/Bring, a 'math on your VIN' box, new H2 'Are Shelby and Roush vehicles included?'. Every offer claim reuses Jim's Dec 11-approved wording.
+- FAQ 3 to 5 (visible H3 + P and FAQPage match): added end date and ID.me questions, built only from approved facts.
+- Internal links checked live 12/13 (Firecrawl, 200, index,follow): offer page, new inventory, F-150, Super Duty, Explorer, Bronco, Bronco Sport, Roush dealer page, Oct 14 Roush vs Shelby vs Raptor post.
+- Forward link to blog 2 left unlinked until Dec 15 (back-fill step in the paste panel).
+- Excerpt is now a one-paragraph code paste (<p>) for the Dealer.com Excerpt field.
+- Buttons 16px with 13px padding for thumb taps; cards wrap at 240px for the 390px phone view.
+- Related reading block for the live offer page (paste at the bottom of its content after Dec 15): <div style="border-top:1px solid #dfe3ea;margin:24px 0 0;padding:14px 0 0;"><p style="margin:0 0 8px;font-weight:800;color:#003478;">Related reading</p><p style="margin:0 0 6px;"><a href="https://www.generationsford.com/blog/2026/december/14/wv-first-responder-500-under-factory-invoice.htm" style="color:#003478;font-weight:700;text-decoration:underline;">How West Virginia First Responders Can Save $500 Under Factory Invoice Before Year-End</a></p><p style="margin:0;"><a href="https://www.generationsford.com/blog/2026/december/15/best-new-ford-trucks-suvs-wv-first-responders.htm" style="color:#003478;font-weight:700;text-decoration:underline;">Top New Ford Trucks &amp; SUVs for WV First Responders</a></p></div>
