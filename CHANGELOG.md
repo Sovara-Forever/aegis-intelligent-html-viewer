@@ -8,6 +8,12 @@ Changes to this repo, newest first. One entry per change set so Val and Sean can
 - `reviews/index.json`: new entry (draft).
 - Why: Ford regional "C&I Enhancement - YESE Final Days!" email of 12/9, forwarded by Jim 12/10 (Intake R-044). Amounts verified on Gen Ford's live 2026 F-150 listings 12/13. No APR stated: 0% APR/60 not verified for this region. Co-op check with the Ford rep still open.
 
+## 2026-12-13: Gen Ford First Responder blog 1 re-dated to Dec 13 (paste today)
+
+- `reviews/2026-12-10-genford-first-responder-blog-b9cfea/`: publish date, URL (/december/13/), byline and JSON-LD dates moved from Dec 14 to Dec 13 because Sean wants to paste it today. No other copy changed.
+- `reviews/2026-12-15-genford-first-responder-guide-25b833/page.html`: back link to blog 1 now points at the /december/13/ URL.
+- Checks: `tools/review_check.py` PASS on both folders.
+
 ## 2026-12-13: Moses A-006 refresh, no expired offers
 
 - New review `reviews/2026-12-14-moses-read-a-special-4c71e2/` for the LIVE post https://www.mosesmeansmore.com/blog/black-friday-year-end-nissan-gmc-offers-huntington-wv, which still showed offers that ended Nov 30. Sean chose "refresh in place" 12/13: same URL, new title and body.
