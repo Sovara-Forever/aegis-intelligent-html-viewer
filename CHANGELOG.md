@@ -2,6 +2,14 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-13: RC Featured page rebuilt as the model research hub (A-079)
+
+- `2026-12-10-rc-featured-vehicles-f241ef`: same live URL, now the hub for RC's 14 model and trim guides. At a Glance block on top, a need-to-guide table, one card per guide grouped by brand, each with its in-stock new pick, 6 new FAQs, breadcrumb Home › New › Featured Models.
+- New only: the 8 used picks moved off (Dealer Select owns used). D26006 Durango removed (gone from its VDP 12/13). R26049 title now says Night Edition. 7 picks re-checked live 12/13, prices unchanged.
+- JSON-LD for Val (`files/block-B.jsonld`): CollectionPage with mainEntity = ItemList of the 14 guides, hasPart = ItemList of the 7 Cars with Offers, 3-level BreadcrumbList, author and reviewer. No FAQPage (PM FAQ Schema box).
+- `files/build.py` rewritten for the hub; `files/models.json` added (guide list and which stock sits under which guide). notes.md holds the 14-guide scorecard and the next-wave fixes.
+- Checks: `tools/review_check.py` PASS (paste gate PASS, pixel-motion). CMS paste is not approved by this change.
+
 ## 2026-12-13: Hero lines rewritten so no Gen Ford or Moses page repeats its title (O-13)
 
 - 7 folders had a hero line that repeated the page title the CMS prints as the H1. Each hero now carries the hook or the offer in new words: `2026-12-01-genford-used-vs-new-1bdf2e`, `2026-12-09-genford-first-responder-offer-2aa45d`, `2026-12-11-genford-section-179-offer-dbc618`, `2026-12-14-genford-section-179-blog-6e8fee`, `2026-12-17-genford-section-179-trucks-00259b`, `2026-12-01-moses-used-trade-tax-a8fa99`, `2026-12-01-moses-year-end-deals-dc0bb4`.

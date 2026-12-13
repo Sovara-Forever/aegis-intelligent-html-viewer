@@ -1,37 +1,78 @@
-# Review notes: RC Featured Vehicles (permanent page)
+# Review notes: RC Featured page, rebuilt as the model research hub (A-079)
 
-- Date: 2026-12-10 · Status: draft (nothing pasted)
-- Built by Nicky 12/9; reviewed, re-checked live and finished by Alpha 12/10
-- Live URL once pasted: https://www.gorcauto.com/featured-vehicles-in-newell-wv/
-- Tracker: Actions A-036 (price display) and the VIN Driven request (Roger Wood via Halsey, 11/18)
+- Live URL (unchanged): https://www.gorcauto.com/featured-vehicles-in-newell-wv/
+- 12/10: first build (16 picks, new + used) pasted live. 12/13: rebuilt as the hub at Sean's request (project thread, 12/13 9:25 AM ET).
+- Status: draft update. Nothing pasted. Paste steps are in the paste panel.
 
-## Live check, 12/10/2026 6 to 7 AM ET (Firecrawl, one call at a time)
-| Check | Result |
+## What the page is now
+1. Hero H1, then the breadcrumb Home › New › Featured Models.
+2. A direct answer paragraph, then **At a Glance**: dealer and address, brands, guide count, in-stock picks with the price date, what prices include, phone, hours and links to the used pages.
+3. **Which Model Fits Your Needs?**: a 2-column table that sends each need to one guide.
+4. One section per brand (Jeep 6, Ram 6, Dodge 1, Chrysler 1). Each of the 14 guides gets a card with what it covers, a link to it, its in-stock pick or picks, and the brand's new inventory link.
+5. 6 FAQs (H3 + P), authors, NAP, disclaimer.
+
+## Why these choices (authority)
+- **Same URL.** It has been live and in the sitemap since 12/10, so moving it would throw away what it has earned.
+- **The hub does not repeat the guides.** Each card has one sentence about what the guide covers and nothing from its trim tables, so the hub never competes with a guide for that guide's model or trim searches. The hub targets the brand and model-choice searches ("new Jeep Newell WV", "which Jeep").
+- **New only.** Used picks moved off this page. Dealer Select Pre-Owned is now the only used-picks page, so no unit shows on two pages with two prices (P297 and P311 did on 12/13).
+- **Keywords.** "used trucks Newell WV" and other used terms were removed from this page's keywords.
+
+## Live check, 12/13/2026 (WebFetch, $0)
+| Unit | Result |
 |---|---|
-| 16 units (8 new, 8 used) | All InStock, not sale pending, not in transit; price and miles unchanged |
-| The 3 units held on 12/9 (R26049, J26163, P407) | Loaded today, on the lot, same price: back on the page |
-| Slug /featured-vehicles-in-newell-wv/ | Free (redirects to home) |
-| Writer and reviewer | Sean Broadbent (Sales Manager) and Roger Wood (General Sales Manager) on Meet the Staff, photos match |
-| CTA pages | /contact-us/, /get-pre-approved/, /value-your-trade/, /location-directions/ all load |
-| GBP phone | (304) 387-3100 (Nicky's DataForSEO pull P-038, 12/9) |
+| J26113, R26049, J26068, R27003, J26036, J26105, J26163 | VDP loads, price unchanged from 12/10 |
+| D26006 Durango | Gone: the VDP now shows D26010 and D26012. Removed. The live page still shows it until this update is pasted. |
+| R26049 title | VDP lists Night Edition and Trailer Tow Group II, so the card title now says Big Horn Night Edition |
+| J26105 Cherokee | Sold as new with 1,614 miles; the card shows the miles |
 
-## What Alpha changed from Nicky's build
-1. **Used price display (A-036, FTC):** the big number on a used card is now Retail + $575 doc, the price any buyer pays. The RC Price sits under it with its condition (in-house financing, trade-in, loyalty or affiliate). Nicky's build showed the conditional RC Price as the big number.
-2. **Card questions are visible headings (h4 + p),** not drop-downs. Sean's rule: FAQs are never collapsible.
-3. **No FAQPage in the JSON-LD.** Pixel Motion rule: FAQ schema comes only from the "FAQ Schema" box (6 pairs in the paste panel).
-4. **One line, breadcrumb under the H1:** Pixel Motion turns line breaks into gaps; the rule is H1 then breadcrumb.
-5. **Removed "Photos are of the actual vehicles":** the detail pages themselves say images may not show the exact vehicle.
-6. **New-vehicle discounts:** the detail-page script carries the same RC Assistance wording for new units, so the disclaimer now says some dealer discounts may need qualifying conditions.
-7. **Hero box:** "From $11,301" was a conditional used price; it now reads "Prices checked December 10".
+## How shoppers reach the 14 guides today (12/13)
+- **Main nav:** none of the 14 guides is in it (New, Used, Finance, Service & Parts, Specials, About).
+- **HTML sitemap (/sitemap/):** all 14 appear under Pages, with no grouping.
+- **XML sitemap (page-sitemap.xml):** all 14 plus this page are listed. Nothing to add.
+- **Breadcrumbs:** none of the 14 guides has one.
+- After this paste, the path is New › Shop by Model › guide (Sean moves the menu item; step 7).
 
-## Decisions (Alpha's defaults are built in; say the word to change)
-- Phone on the page: GBP (304) 387-3100. The header keeps the 714 numbers (site chrome).
-- Nav: top-level "Featured", right after Used. Fallback: first child under Specials.
-- JSON-LD (Block B): RC strips it from page content, so Val hosts it on this URL.
-- Used price display: Retail + doc as the big number (A-036). If RC wants the RC Price as the big number, Alpha flips one line and rebuilds.
+## Model guide scorecard, 12/13 (10 checks, 1 point each)
+Checks: direct answer or At a Glance; numeric specs (MSRP, engine, towing, mpg); dated prices; FAQ; byline, reviewer and date; breadcrumb; links to other guides; inventory widget matches the model; facts current and correct; page schema beyond the theme.
 
-## Separate request for Pixel Motion (not this page)
-Site-wide JSON-LD on every page: two AutoDealer nodes with different @ids, the 714 phone instead of the GBP phone, a Maps cid that is not the GBP's, two different hour sets, and a generic Home › New › Used breadcrumb.
+| Guide | Score | Biggest problem |
+|---|---|---|
+| Jeep lineup | 1/10 | Offers only, no specs |
+| Ram lineup | 1/10 | Offers only, H1 not confirmed |
+| Dodge lineup | 1/10 | Unsourced claims, empty sections |
+| Chrysler lineup | 1/10 | Trims differ from the offers |
+| Wrangler trims | 1/10 | Widget shows 1 trim of 7 |
+| Grand Cherokee trims | 0/10 | Names SRT, Trackhawk: not on lot |
+| Compass trims | 1/10 | No numbers, no FAQ |
+| Compass Latitude Altitude | 1/10 | Widget says 0 results |
+| Compass Trailhawk | 1/10 | Widget shows another trim |
+| RAM 1500 trims | 2/10 | 6.2L 702 hp row needs a source |
+| RAM 1500 Big Horn | 1/10 | Engines differ from the unit |
+| RAM 1500 Rebel | 1/10 | Widget shows a Big Horn |
+| RAM 1500 Express | 1/10 | Widget: 0 vehicles |
+| RAM 2500 trims | 0/10 | Hedged wording, widget shows 1500s |
+
+All 14 also miss: a byline and date, a breadcrumb, an FAQ and links to each other. None was changed in this PR. The hub links them as they are, which does not hurt them; each guide's fixes are the next wave.
+
+## What every guide needs to be quoted by AI answers and the chatbot (next wave)
+1. **At a Glance on top:** model, model year, trims, starting price with a date, engines, towing, mpg, each with its source (the OEM site).
+2. **A first paragraph that answers the page's question** in 2 sentences.
+3. **A numeric spec table** sourced from the OEM site and dated.
+4. **4 to 6 FAQs** (H3 + P) with the real local questions, pasted into the FAQ Schema box too.
+5. **Byline and reviewer** (Sean Broadbent, Roger Wood) with an updated date.
+6. **Breadcrumb** Home › New › Featured Models › guide, so the guide points back to this hub.
+7. **Links across guides** (Compass trims ↔ Latitude Altitude ↔ Trailhawk; RAM 1500 trims ↔ Big Horn ↔ Rebel ↔ Express) and back to the hub.
+8. **Fix the wrong facts and widgets** first (Grand Cherokee trims, RAM 2500 widget, Rebel widget).
+9. **JSON-LD through Val:** WebPage + BreadcrumbList + Vehicle (model) per guide.
+10. **2027 model year:** the slugs say 2026 and 2027 units are arriving (R27003). Plan 2027 guides or a year-neutral update before the 2027s land.
+
+## Still open
+- Sean moves the menu item under New as "Shop by Model".
+- Val swaps the JSON-LD on this URL (files/block-B.jsonld).
+- og:image (paste step 4).
+- Dealer Select: add Featured's 8 used units, refresh its 11/27 prices, fix its Get Pre-Approved link and the "Jeeps" promise in its intro.
+- Dodge has no in-stock pick on this build (D26006 gone). Add D26010 or D26012 next refresh if Sean wants one.
+- Claims to confirm with the dealer (carried over): none on this page.
 
 ## Refreshing the page later
-Edit files/vehicles.json (include true or false, price, miles), set prices_as_of and date_modified in files/page.json, rebuild with files/build.py, and run the paste gate.
+Edit files/vehicles.json (include, price, miles) and files/models.json (which stock numbers sit under which guide), set prices_as_of and date_modified in files/page.json, run `python3 files/build.py`, then `python3 tools/review_check.py reviews/2026-12-10-rc-featured-vehicles-f241ef/ --fix-sha`.
