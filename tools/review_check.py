@@ -35,7 +35,7 @@ for k in ['title', 'store', 'store_label', 'cms', 'cms_rules', 'status', 'create
     if not meta.get(k): errs.append('meta.%s is empty' % k)
 if meta.get('status') not in ('draft', 'tested', 'approved'): errs.append('meta.status must be draft, tested or approved')
 
-raw = open(os.path.join(folder, 'page.html'), encoding='utf-8').read()
+raw = open(os.path.join(folder, 'page.html'), encoding='utf-8', newline='').read()  # raw bytes, as review.js hashes them
 # Two marker styles are accepted (Sean 12/13): new <!--PASTE-BODY-START/END--> and old <!-- PAGE CONTENT BEGINS/ENDS -->.
 # The sha256 follows review-kit/review.js exactly: text between new-style markers, otherwise the whole page.html.
 m = re.search(r'<!--PASTE-BODY-START-->([\s\S]*?)<!--PASTE-BODY-END-->', raw)
