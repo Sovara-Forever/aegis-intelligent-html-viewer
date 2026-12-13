@@ -2,6 +2,12 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-13: Retire 1 review (live pages verified)
+
+- `reviews/2026-12-01-genford-year-end-b61ec4/`: removed. Actions A-043, live at https://www.generationsford.com/blog/2026/december/1/ford-year-end-in-hurricane-wv-roush-trucks-super-duty-and-your-financing-plan.htm
+- `reviews/index.json`: 1 entry removed.
+- Why: Live URL verified on the Tracker (A-043 VERIFIED LIVE 12/6, title and H1 match). A-080 and A-081 wait until the Gen Ford desk decides on a hero re-paste (PR 26). Git history keeps the folders.
+
 ## 2026-12-12: RC pre-owned P311 price (test PR)
 
 - `reviews/2026-10-12-rc-37658-preowned-752bbb/page.html`: stock P311 (VIN 3GNAXWEG9PS164124, 2023 Chevrolet Equinox RS) RC Price $19,708 to $19,642. That card is the only place this unit's price appears. No JSON-LD offer for this VIN in the body.
