@@ -4,8 +4,9 @@
 # What it does (only inside <!--PASTE-BODY-START--> ... <!--PASTE-BODY-END-->):
 #   1. swaps every colour in brand.restyle_map (case-insensitive), so our old palette becomes the dealer's;
 #   3. adds staff headshots (brand.headshots) to the byline, like the dealer's own posts;
-#   2. adds the dealer's visible breadcrumb (brand.breadcrumb_html, {title} = meta.paste.post_title) as the
-#      first element of the body when the body has no aria-label="Breadcrumb" yet.
+#   2. adds the dealer's visible breadcrumb (brand.breadcrumb_html, {title} = meta.paste.post_title) at the
+#      end of the body, before the JSON-LD, when the body has no aria-label="Breadcrumb" yet (excerpt-first:
+#      run tools/excerpt_first.py too).
 # It changes no words, prices, dates or links. Why (Sean 12/13): "In addition to the Per CMS rules, the
 # dealer's own schema, colour and more are needed", and breadcrumbs must be visible for people and crawlers.
 import html, json, os, re, sys
@@ -35,9 +36,12 @@ added = False
 if brand.get('breadcrumb_required') and 'aria-label="Breadcrumb"' not in body:
     title = html.escape((meta.get('paste') or {}).get('post_title') or meta.get('title') or '', quote=False)
     crumb = brand['breadcrumb_html'].replace('{title}', title)
-    # first element inside the outer wrapper div, else the very start of the body
-    w = re.match(r'(\s*<div[^>]*>)', body)
-    body = (w.group(1) + crumb + body[w.end():]) if w else crumb + body
+    # DealerOn excerpt-first (Sean 12/13): the blog list shows the first body text, so the crumb goes at the
+    # end of the body, just before the JSON-LD (DealerOn prints its own Blog / category crumb above the title)
+    crumb = crumb.replace('margin:0 0 14px 0', 'margin:24px 0 0 0')
+    j = body.find('<script type="application/ld+json">')
+    j = j if j >= 0 else len(body)
+    body = body[:j] + crumb + body[j:]
     added = True
 
 # 3. staff headshots in the byline (the div that holds "Written by"), in the order the names appear there
