@@ -47,15 +47,18 @@
       }
     ],
     "steps": [
-      "Pixel Motion admin: Pages > open the live page 'Featured New & Used Vehicles in Newell, WV' (do NOT add a new page; the URL stays /featured-vehicles-in-newell-wv/).",
-      "Change the page title to the Post title below. The slug stays the same.",
-      "In the ONE Custom HTML block, Text tab only, select all and replace with the Body. It is one line on purpose.",
-      "Replace Meta Title, Meta Description and Meta Keywords, then the Facebook title, description and keywords, with the fields below. Facebook image: the Wrangler 2-Door (J26068) photo from its detail page, if the page has an image field (closes the open og:image item).",
-      "FAQ Schema box: delete the 6 old pairs and paste the 6 new pairs below.",
+      "Pixel Motion admin: Pages > open 'Featured New & Used Vehicles in Newell, WV' (page 37855). Do NOT add a new page; the URL stays /featured-vehicles-in-newell-wv/.",
+      "Title field: replace with the Post title below. The slug stays the same.",
+      "Page Builder > Section 1 (Custom HTML): select all and replace with the Body. It is one line on purpose. Do not move it into a Content section: the Visual editor (TinyMCE) rewrites the markup.",
+      "Page Builder: do NOT add a Page Title widget or a Hero SEO Component. The Body already carries the one H1 and the hero; either would add a second H1.",
+      "Page Builder > Add Section > Widgets > Google Maps - Standard, Section Padding 40px, placed after Section 1 (the same map block the 14 model guides use).",
+      "Meta SEO panel: Noindex = No. Fill Meta Title, Meta Description and Meta Keyword from the fields below; then Facebook Meta Title/Description and Twitter Meta Title/Description (same as the og fields). Facebook and Twitter Meta Image: Add Image, upload the Wrangler 2-Door (J26068) photo from its detail page. This closes the open og:image item.",
+      "Page Information > Page Type: Model Showroom.",
+      "FAQ Schema box (if this page shows one; the guides do not): delete the 6 old pairs and paste the 6 new pairs below. If there is no box, skip it: the FAQs stay visible on the page.",
       "Update, then PM Clear Cache.",
-      "Menu (Sean): Appearance > Menus. Move this page under New (after the brand links) and set the Navigation Label to: Shop by Model. Remove the old top-level 'Featured' item. Save Menu, then PM Clear Cache.",
+      "Menu (Sean): Appearance > Menus. Move this page under New and set the Navigation Label to: Shop by Model. Remove the old top-level 'Featured' item. Save Menu, then PM Clear Cache.",
       "Send Val the new JSON-LD file (link above); it replaces the 12/10 file on this URL.",
-      "Tell Claude the page is updated: the live check confirms 1 H1, the Home > New > Featured Models breadcrumb, 14 guide links, 7 picks with prices against each detail page, and mobile at 390px."
+      "Tell Claude the page is updated: the live check confirms 1 H1, the Home > New > Featured Models breadcrumb, 14 guide links, 7 picks with prices against each detail page, the map, and mobile at 390px."
     ],
     "meta_keywords": "new Jeep Newell WV, new Ram trucks Newell WV, new Dodge Newell WV, new Chrysler Newell WV, Jeep Wrangler trims, Jeep Grand Cherokee trims, Jeep Compass trims, RAM 1500 trims, RAM 2500 trims, RC Chrysler Dodge Jeep Ram, Hancock County WV car dealer, Jeep dealer near Steubenville OH, Ram dealer near Weirton WV",
     "og_keywords": "RC Auto Group, RC Chrysler Dodge Jeep Ram, Newell WV, new Jeep, new Ram, new Dodge, new Chrysler, model guides, trim guides"

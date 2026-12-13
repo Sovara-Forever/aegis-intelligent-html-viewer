@@ -76,3 +76,20 @@ All 14 also miss: a byline and date, a breadcrumb, an FAQ and links to each othe
 
 ## Refreshing the page later
 Edit files/vehicles.json (include, price, miles) and files/models.json (which stock numbers sit under which guide), set prices_as_of and date_modified in files/page.json, run `python3 files/build.py`, then `python3 tools/review_check.py reviews/2026-12-10-rc-featured-vehicles-f241ef/ --fix-sha`.
+
+## Pixel Motion page builder, as read in the Wrangler guide's editor 12/13 (page 37622, read-only)
+| # | Section | Setting |
+|---|---|---|
+| 1 | Custom HTML | `[pm_programmatic_seo make="Jeep " model="Wrangler" location="Newell, WV" theme-color="#018bcb"]` (note the space after Jeep) |
+| 2 | SEO Component | Hero Section with CTA: "WELCOME TO / RC Auto Group", stock photo, CTA "Search Inventory" |
+| 3 | Widgets | Page Title |
+| 4-9 | Content | The article (1 or 2 columns, TinyMCE). Pasted with chat-tool classes (`PDq2pG_selectionAnchorContainer`) |
+| 10 | SEO Component | CTA with 2-Line Labels |
+| 11 | Widgets | Google Maps - Standard |
+| 12 | Custom HTML | `[pm_inventory_display external="true" filters="condition=new|year=2026|make=Jeep|model=Wrangler"]` |
+Side panels: Meta SEO (noindex, meta title/description/keyword, Facebook and Twitter meta with images), Page Information (Page Type), Add CSS, Interior Banner, Modal Content, Personalization. No FAQ Schema box on this page. The Model SEO post type behind `pm_programmatic_seo` is locked to our login.
+
+What this explains:
+- The Wrangler widget shows only the 2-door because the filter says `model=Wrangler`; the 4-doors list as Wrangler Unlimited (see J26113's VDP URL). The same kind of filter mismatch is the likely cause on the Rebel, Express, 2500 and Trailhawk guides [UNVERIFIED until each editor is read].
+- The hero on the guides is generic ("WELCOME TO RC Auto Group"); Line 1 and Line 2 should name the model.
+- The hub keeps its body in one Custom HTML section and adds the built-in map, Meta SEO fields and Page Type (paste steps 3 to 7).
