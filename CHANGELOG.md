@@ -2,6 +2,12 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-13: Moses A-006 refresh, no expired offers
+
+- New review `reviews/2026-12-14-moses-read-a-special-4c71e2/` for the LIVE post https://www.mosesmeansmore.com/blog/black-friday-year-end-nissan-gmc-offers-huntington-wv, which still showed offers that ended Nov 30. Sean chose "refresh in place" 12/13: same URL, new title and body.
+- New angle: how to read a Moses special (price lines, $499 doc fee, offers you may qualify for, cash vs APR, end dates). No dated offers, rates or unit prices. Facts checked on newspecials.html 12/13.
+- Checks: `tools/review_check.py` PASS (paste gate PASS, dealeron); 390px phone width, no sideways scroll.
+
 ## 2026-12-13: Hero lines rewritten so no Gen Ford or Moses page repeats its title (O-13)
 
 - 7 folders had a hero line that repeated the page title the CMS prints as the H1. Each hero now carries the hook or the offer in new words: `2026-12-01-genford-used-vs-new-1bdf2e`, `2026-12-09-genford-first-responder-offer-2aa45d`, `2026-12-11-genford-section-179-offer-dbc618`, `2026-12-14-genford-section-179-blog-6e8fee`, `2026-12-17-genford-section-179-trucks-00259b`, `2026-12-01-moses-used-trade-tax-a8fa99`, `2026-12-01-moses-year-end-deals-dc0bb4`.
