@@ -9,3 +9,5 @@
 
 - 2026-12-13: Restyled to the Moses house style (Sean 12/13: "Notice the red and proper colors of other pages"). Colours from the live Pathfinder guide (#C8102E red, #111111 ink), visible Home > Blog > title breadcrumb added at the top, staff headshots in the byline. Words, prices, dates and links unchanged. tools/brand_restyle.py; sha256 updated.
 - 2026-12-13 (Sean 10:59 AM, links stay on mosesmeansmore.com): brand-site specials links (moses-nissan.com, moseshuntingtongm.com, moses-cadillac.com) now point at mosesmeansmore.com (searchnew.aspx?Make=Nissan/GMC/Cadillac or newspecials.html). review_check now fails any other host.
+- 2026-12-13 (Sean 11:33 AM, DealerOn image rule): added the 2026 GMC Sierra 2500 HD photo already in the Moses Media library (static/dealer-6200/2026GMCSIERRA2500HD.png) before the first H2, 600x450 with the responsive style, linked to new GMC inventory.
+- 2026-12-13 (Sean 11:58 AM): Sierra photo now 600x450.

@@ -107,6 +107,29 @@ try:
             if bad:
                 errs.append('hosts: %s allows only %s; found %s' % (store, ', '.join(allowed),
                             ', '.join('%s (%d)' % kv for kv in sorted(bad.items()))))
+        # Images (Sean 12/13, DealerOn): at least one picture, and every <img> has alt plus whole-number width and height.
+        img_rule = (cms.get('content_rules') or {}).get('images')
+        if img_rule:
+            probs = []
+            imgs = re.findall(r'<img\b[^>]*>', body, re.I)
+            attr = lambda tag, a: (re.search(r'\s%s\s*=\s*"([^"]*)"' % a, tag, re.I) or [None, None])[1]
+            content = [t for t in imgs if attr(t, 'width') != '52']
+            if len(content) < img_rule.get('min_content_images', 0):
+                probs.append('no content image (byline headshots do not count)')
+            for t in imgs:
+                name = (attr(t, 'src') or '?').split('?')[0].rsplit('/', 1)[-1]
+                if not (attr(t, 'alt') or '').strip():
+                    probs.append('%s has no alt text' % name)
+                for a in ('width', 'height'):
+                    v = attr(t, a)
+                    if not (v or '').isdigit():
+                        probs.append('%s %s is "%s", not a pixel number' % (name, a, v if v is not None else 'missing'))
+            if probs:
+                msg = 'images: ' + '; '.join(probs)
+                if (meta.get('created') or '') >= img_rule.get('enforced_from', ''):
+                    errs.append(msg)
+                else:
+                    notes.append('WARN (older review, rule from %s): %s' % (img_rule.get('enforced_from'), msg))
 except FileNotFoundError:
     errs.append('cms-rules/%s.json does not exist (meta.cms_rules)' % meta.get('cms_rules'))
 except Exception as e:
