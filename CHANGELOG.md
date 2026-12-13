@@ -2,6 +2,13 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-13: Moses Cadillac year-end series, 4 posts (Sean's package, reviewed)
+
+- 4 new review folders for moses-cadillac.com from Sean's Moses_Cadillac_YearEnd_Master_Package_2026 (Drive): `2026-12-13-moses-cadillac-year-end-offers-f19d17`, `2026-12-18-moses-cadillac-us-built-tax-0cc584`, `2026-12-23-moses-cadillac-ownership-value-0a15f7`, `2026-12-30-moses-cadillac-top-in-stock-33dc5c`.
+- `cms-rules/dealeron.json`: new store `moses-cadillac` with its own brand (black #111111 and Cadillac red #E5002D from moses-cadillac.com, breadcrumb, headshots). JSON-LD unverified on this rooftop.
+- Changes from the package: class CSS inlined (DealerOn keeps inline styles; a style block is not proven), black/gold swapped for the store colours, visible breadcrumb and headshots added, BreadcrumbList added to the JSON-LD. Part 2: "#1 in Luxury" became "4 U.S. plants", the lead now says "Cadillac says...", "real-world" removed (paste gate), and it now notes that some rival luxury SUVs are U.S.-built too.
+- All 4 PASS review_check. Images still use UPLOAD_MEDIA_URL until they are uploaded to DealerOn Media.
+
 ## 2026-12-13: Moses pages in Moses colours, with visible breadcrumbs (Sean 12/13)
 
 - `cms-rules/dealeron.json` stores.moses: new `brand` block (Moses house style from the live Pathfinder guide: red #C8102E, ink #111111, tints, breadcrumb HTML, staff headshot URLs, off-brand colours, restyle map). `json_ld` moses is now `in-body`: the live A-006 post kept our @graph after the paste (checked 12/13).

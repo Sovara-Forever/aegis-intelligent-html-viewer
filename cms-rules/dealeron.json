@@ -73,6 +73,44 @@
     "mchugh": {
       "label": "McHugh CDJR",
       "json_ld": "unverified"
+    },
+    "moses-cadillac": {
+      "label": "Moses Cadillac of Huntington (moses-cadillac.com, child of mosesmeansmore.com)",
+      "json_ld": "unverified",
+      "brand": {
+        "source": "moses-cadillac.com site branding 12/13 (buttons and links #E5002D on black/white). The store's own blog posts have no colour system, so this follows the Moses group layout with Cadillac's red.",
+        "primary": "#E5002D",
+        "primary_dark": "#A8001F",
+        "ink": "#111111",
+        "text": "#1A1A1A",
+        "muted": "#555555",
+        "border": "#E0E0E0",
+        "tint": "#F7F7F7",
+        "panel": "#F5F5F5",
+        "breadcrumb_required": true,
+        "breadcrumb_html": "<div aria-label=\"Breadcrumb\" role=\"navigation\" style=\"font-size:13px;color:#666666;line-height:1.5;margin:0 0 14px 0;\"><a href=\"https://www.moses-cadillac.com/\" style=\"color:#E5002D;text-decoration:none;font-weight:600;\">Home</a> &rsaquo; <a href=\"https://www.moses-cadillac.com/blog\" style=\"color:#E5002D;text-decoration:none;font-weight:600;\">Blog</a> &rsaquo; <span>{title}</span></div>",
+        "headshots": {
+          "Eric Bodmer": "https://www.moses-cadillac.com/static/dealer-18838/HeadshotsEricBodmer.png",
+          "Jason Moses": "https://www.moses-cadillac.com/static/dealer-18838/Jason-01.png",
+          "Pete Clay": "https://www.moses-cadillac.com/static/dealer-18838/peteclayportrait.png",
+          "Chet Fung": "https://www.moses-cadillac.com/static/dealer-18838/HeadshotsChet.png"
+        },
+        "headshot_html": "<img decoding=\"async\" src=\"{src}\" alt=\"{name}, Moses AutoMall\" width=\"52\" height=\"52\" style=\"width:52px;height:52px;border-radius:50%;object-fit:cover;vertical-align:middle;margin:0 10px 8px 0;border:2px solid {ring};\" loading=\"lazy\">",
+        "off_brand": [
+          "#D4AF37",
+          "#111317",
+          "#E2D9C2",
+          "#F9F7F2"
+        ],
+        "restyle_map": {
+          "#D4AF37": "#E5002D",
+          "#111317": "#111111",
+          "#E2D9C2": "#E0E0E0",
+          "#F9F7F2": "#F7F7F7",
+          "#F4F5F7": "#F5F5F5",
+          "#D5D9E0": "#E0E0E0"
+        }
+      }
     }
   },
   "allowed_tags": [

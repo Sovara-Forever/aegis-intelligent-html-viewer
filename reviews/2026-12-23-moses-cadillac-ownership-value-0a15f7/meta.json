@@ -1,0 +1,56 @@
+{
+ "slug": "2026-12-23-moses-cadillac-ownership-value-0a15f7",
+ "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+ "title": "Moses Cadillac year-end series Part 3: Why a New Cadillac Costs Less to Own Long-Term: Protection Plans & My GM Rewards on US-60",
+ "store": "moses-cadillac",
+ "store_label": "Moses Cadillac of Huntington",
+ "cms": "DealerOn",
+ "cms_rules": "dealeron",
+ "post_id": "new (not pasted)",
+ "sha256": "d67ccddbe225fc99286a0f315a74f87f39b3b5e75e9bd37567ae102954655de8",
+ "created": "2026-12-13",
+ "status": "draft",
+ "paste": {
+  "status_note": "Sean's Moses Cadillac year-end package (Drive, 12/13), restyled to the dealer's colours with CSS inlined, visible breadcrumb and headshots. Upload the in-blog image to DealerOn Media and replace UPLOAD_MEDIA_URL first.",
+  "post_title": "Why a New Cadillac Costs Less to Own Long-Term: Protection Plans & My GM Rewards on US-60",
+  "slug": "why-new-cadillac-costs-less-to-own-huntington-wv",
+  "publish_date": "2026-12-23",
+  "expected_url": "https://www.moses-cadillac.com/blog/why-new-cadillac-costs-less-to-own-huntington-wv",
+  "category": "Huntington Cadillac Dealer",
+  "meta_title": "Why a New Cadillac Costs Less to Own | Moses Huntington WV",
+  "meta_description": "See how GM-backed Cadillac Protection Plans, $0-deductible Tire & Wheel coverage, and 3x My GM Rewards service points protect your budget on US-60.",
+  "focus_keyphrase": "Cadillac ownership benefits Huntington WV",
+  "og_title": "Why a New Cadillac Costs Less to Own Long-Term on US-60",
+  "og_description": "GM-backed Protection Plans (up to 1,500 parts), $0-deductible Tire & Wheel for WV roads, and 3x My GM Rewards service points.",
+  "excerpt": "The purchase price is only half the math. Eric Bodmer explains why a new Cadillac is built for predictable long-term ownership in Huntington—pairing GM-backed Protection Plans and $0-deductible Tire & Wheel coverage with 3x My GM Rewards service points.",
+  "facecard_image": "blog3-facecard-800x450.png",
+  "facecard_alt": "Why a new Cadillac costs less to own long-term with GM-backed Protection Plans and My GM Rewards at Moses Cadillac of Huntington.",
+  "inblog_image": "blog3-inblog-protection-1200x675.png",
+  "faq": [
+   {
+    "q": "Are Cadillac Protection Plans required to get year-end financing?",
+    "a": "No. Every Cadillac Protection Plan, EV Protection Plan, Pre-Paid Maintenance agreement, Tire and Wheel plan, and GAP waiver is completely optional and is not insurance."
+   },
+   {
+    "q": "Can I add a Cadillac Protection Plan after I drive off the lot?",
+    "a": "Yes. Eligible owners can add a Cadillac Protection Plan at vehicle purchase or any time up to 8 years or 100,000 miles, whichever comes first."
+   },
+   {
+    "q": "How does Cadillac Tire and Wheel Protection help on Huntington roads?",
+    "a": "If you hit a covered road hazard on I-64 or US-60, optional Cadillac Tire and Wheel Protection covers repair or replacement of damaged tires or wheels with no deductible."
+   },
+   {
+    "q": "Do My GM Rewards points cover sales tax on service visits?",
+    "a": "No. Per GM Rewards rules, points cannot be earned on or redeemed toward taxes, shipping fees, warranty repairs, or body shop orders."
+   }
+  ],
+  "steps": [
+   "moses-cadillac.com DealerOn > Blog > New post",
+   "Title = post_title (DealerOn prints it as the H1)",
+   "Upload blog3-inblog-protection-1200x675.png and blog3-facecard-800x450.png to Media; replace UPLOAD_MEDIA_URL in the body with the media folder URL",
+   "Source/code view: paste everything between the PASTE-BODY markers",
+   "Slug, meta title, meta description, OG and excerpt from this meta; set facecard",
+   "Publish on 2026-12-23, then tell Alpha 'I pasted this row'"
+  ]
+ }
+}

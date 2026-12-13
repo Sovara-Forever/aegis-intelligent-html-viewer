@@ -1,0 +1,56 @@
+{
+ "slug": "2026-12-18-moses-cadillac-us-built-tax-0cc584",
+ "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+ "title": "Moses Cadillac year-end series Part 2: Why Buying a New Cadillac Beats Imported Luxury Right Now: The $10,000 Tax Advantage",
+ "store": "moses-cadillac",
+ "store_label": "Moses Cadillac of Huntington",
+ "cms": "DealerOn",
+ "cms_rules": "dealeron",
+ "post_id": "new (not pasted)",
+ "sha256": "79eaddcdd8f46aafadf8cc77a40adc3e2b50af1beef67f90a8cfd45737f89556",
+ "created": "2026-12-13",
+ "status": "draft",
+ "paste": {
+  "status_note": "Sean's Moses Cadillac year-end package (Drive, 12/13), restyled to the dealer's colours with CSS inlined, visible breadcrumb and headshots. Upload the in-blog image to DealerOn Media and replace UPLOAD_MEDIA_URL first.",
+  "post_title": "Why Buying a New Cadillac Beats Imported Luxury Right Now: The $10,000 Tax Advantage",
+  "slug": "why-buy-us-assembled-cadillac-tax-advantage-huntington-wv",
+  "publish_date": "2026-12-18",
+  "expected_url": "https://www.moses-cadillac.com/blog/why-buy-us-assembled-cadillac-tax-advantage-huntington-wv",
+  "category": "Huntington Cadillac Dealer",
+  "meta_title": "Why Buy a U.S.-Built Cadillac? $10K Tax Advantage | Moses",
+  "meta_description": "Cadillac builds more U.S.-assembled models than any luxury brand, unlocking up to $10,000/yr in auto loan interest deductions (2025-2028) on US-60.",
+  "focus_keyphrase": "why buy a Cadillac tax deduction",
+  "og_title": "Why Buying a New Cadillac Beats Imported Luxury Right Now",
+  "og_description": "See which U.S.-assembled Cadillacs on US-60 unlock up to $10,000/yr in federal loan interest deductions (2025-2028) plus My GM Rewards points.",
+  "excerpt": "Cadillac builds more U.S.-assembled models than any other luxury brand. Eric Bodmer explains why financing a qualifying U.S.-built Cadillac unlocks up to $10,000/yr in federal loan interest deductions (2025-2028) and how My GM Rewards stacks on top.",
+  "facecard_image": "blog2-facecard-800x450.png",
+  "facecard_alt": "Why a U.S.-assembled Cadillac beats imported luxury with up to $10,000 in annual federal auto loan interest deductions at Moses Cadillac of Huntington.",
+  "inblog_image": "blog2-inblog-plants-1200x675.png",
+  "faq": [
+   {
+    "q": "Do I have to itemize my taxes to claim the Cadillac auto loan interest deduction?",
+    "a": "No. Under the federal statute, eligible buyers can claim up to $10,000 in annual qualifying loan interest for tax years 2025 through 2028 whether they itemize or take the standard deduction."
+   },
+   {
+    "q": "Does a leased Cadillac qualify for the interest deduction?",
+    "a": "No. The deduction applies strictly to individual retail financing on new, U.S.-assembled vehicles. Leases, used vehicles, and commercial or fleet purchases are excluded."
+   },
+   {
+    "q": "Which Cadillac model is excluded from the U.S.-assembly deduction?",
+    "a": "The Cadillac OPTIQ is assembled in Ramos Arizpe, Mexico and is excluded. Core U.S.-built models including XT5, CT4, CT5, LYRIQ, VISTIQ, Escalade, and ESCALADE IQ qualify when VIN assembly is confirmed."
+   },
+   {
+    "q": "How many My GM Rewards points do I earn on a new Cadillac?",
+    "a": "Members earn 1 point per $5 of vehicle MSRP (excluding taxes and fees) on an eligible new GM vehicle, such as 12,000 points on a $60,000 MSRP Cadillac."
+   }
+  ],
+  "steps": [
+   "moses-cadillac.com DealerOn > Blog > New post",
+   "Title = post_title (DealerOn prints it as the H1)",
+   "Upload blog2-inblog-plants-1200x675.png and blog2-facecard-800x450.png to Media; replace UPLOAD_MEDIA_URL in the body with the media folder URL",
+   "Source/code view: paste everything between the PASTE-BODY markers",
+   "Slug, meta title, meta description, OG and excerpt from this meta; set facecard",
+   "Publish on 2026-12-18, then tell Alpha 'I pasted this row'"
+  ]
+ }
+}
