@@ -2,6 +2,10 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-13: J3 Dec 16 guide, 300+ projects
+
+- `reviews/2026-12-16-j3-shingle-vs-metal-69284e/page.html`: "500+ completed projects" is now "300+" (Jordan, 12/12 4:16 PM: "closer to 300+"). Owens Corning Preferred Contractor confirmed in the same reply, so its two yellow marks are gone. sha256 updated. The j3-callback mark is still open.
+
 ## 2026-12-12: Nicky's PR guide + review checker
 
 - `docs/NICKY_PR_GUIDE.md`: how Nicky (and Alpha) branch, build or fix a review folder, run the checks, write the PR, and hand off for Sean's merge. Roles, may/needs-Sean/never, names, templates, content rules.

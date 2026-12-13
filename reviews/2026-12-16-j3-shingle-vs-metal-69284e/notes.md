@@ -27,3 +27,5 @@
 - Also confirm: the packet's free estimates, insurance claims support, and the j3roofingwv@gmail.com contact (not marked).
 - The blog hub (/Blog, /BlogPost, BlogPost entity) is not built on Base44 yet; nothing is pasted until Jordan and Alejandro approve.
 - Phase 1, 2 and 4 of the package (layout alignment, SEO hooks, indexing and directory fixes) are not in these reviews.
+
+- Dec 13 (Jordan's 12/12 4:16 PM reply, confirmed in Gmail): "closer to 300+" projects, so 500+ is now 300+; Owens Corning Preferred Contractor confirmed. Both yellow marks removed. Still open: j3-callback (24-hour wording).
