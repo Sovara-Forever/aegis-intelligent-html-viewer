@@ -2,6 +2,9 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-13: J3 Dec 16 guide, 300+ projects
+
+- `reviews/2026-12-16-j3-shingle-vs-metal-69284e/page.html`: "500+ completed projects" is now "300+" (Jordan, 12/12 4:16 PM: "closer to 300+"). Owens Corning Preferred Contractor confirmed in the same reply, so its two yellow marks are gone. sha256 updated. The j3-callback mark is still open.
 ## 2026-12-13: Checker accepts both marker styles + per-client CMS profile
 
 - `tools/review_check.py`: accepts the old `<!-- PAGE CONTENT BEGINS/ENDS -->` markers as well as `<!--PASTE-BODY-START/END-->`, so October and November folders don't have to be rewritten. The sha256 rule matches `review-kit/review.js` (new markers: text between them; old markers: whole page.html). New check: the store must be listed in `cms-rules/<cms_rules>.json` `stores`, so a page can't be checked against another client's CMS. JSON-LD notes per store policy (never a fail when JSON-LD is missing).
