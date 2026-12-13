@@ -11,3 +11,4 @@
 - 2026-12-13 (Sean 10:59 AM, links stay on mosesmeansmore.com): brand-site specials links (moses-nissan.com, moseshuntingtongm.com, moses-cadillac.com) now point at mosesmeansmore.com (searchnew.aspx?Make=Nissan/GMC/Cadillac or newspecials.html). review_check now fails any other host.
 - 2026-12-13 (Sean 11:33 AM, DealerOn image rule): added the 2026 GMC Sierra 2500 HD photo already in the Moses Media library (static/dealer-6200/2026GMCSIERRA2500HD.png) before the first H2, 600x450 with the responsive style, linked to new GMC inventory.
 - 2026-12-13 (Sean 11:58 AM): Sierra photo now 600x450.
+- 2026-12-13 (Sean 12:10 PM, DealerOn excerpt): lead sentence now opens the body (DealerOn's blog list shows the first body text; there is no excerpt field). Byline/date line follows it; the visible breadcrumb moved to the end of the body (tools/excerpt_first.py).
