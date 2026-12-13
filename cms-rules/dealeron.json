@@ -68,17 +68,21 @@
           "#E8F6FC": "#FDF6F6"
         },
         "headshot_html": "<img decoding=\"async\" src=\"{src}\" alt=\"{name}, Moses AutoMall\" width=\"52\" height=\"52\" style=\"width:52px;height:52px;border-radius:50%;object-fit:cover;vertical-align:middle;margin:0 10px 8px 0;border:2px solid {ring};\" loading=\"lazy\">"
-      }
+      },
+      "allowed_link_hosts": [
+        "www.mosesmeansmore.com"
+      ],
+      "allowed_link_hosts_note": "Sean 12/13: Moses AutoMall = Cadillac, GM and Nissan franchise stores plus pre-owned. Every link, image, author headshot and schema URL lives on mosesmeansmore.com (never moses-cadillac.com, moseshuntingtongm.com or moses-nissan.com). Brand colours may follow the store (Cadillac red is fine)."
     },
     "mchugh": {
       "label": "McHugh CDJR",
       "json_ld": "unverified"
     },
     "moses-cadillac": {
-      "label": "Moses Cadillac of Huntington (moses-cadillac.com, child of mosesmeansmore.com)",
-      "json_ld": "unverified",
+      "label": "Moses AutoMall Cadillac posts (published on mosesmeansmore.com/blog in Cadillac colours)",
+      "json_ld": "in-body",
       "brand": {
-        "source": "moses-cadillac.com site branding 12/13 (buttons and links #E5002D on black/white). The store's own blog posts have no colour system, so this follows the Moses group layout with Cadillac's red.",
+        "source": "moses-cadillac.com site branding 12/13 (buttons and links #E5002D on black/white). The store's own blog posts have no colour system, so this follows the Moses group layout with Cadillac's red. Posts publish on mosesmeansmore.com (Sean 12/13), so breadcrumb and headshots use the group site.",
         "primary": "#E5002D",
         "primary_dark": "#A8001F",
         "ink": "#111111",
@@ -88,12 +92,16 @@
         "tint": "#F7F7F7",
         "panel": "#F5F5F5",
         "breadcrumb_required": true,
-        "breadcrumb_html": "<div aria-label=\"Breadcrumb\" role=\"navigation\" style=\"font-size:13px;color:#666666;line-height:1.5;margin:0 0 14px 0;\"><a href=\"https://www.moses-cadillac.com/\" style=\"color:#E5002D;text-decoration:none;font-weight:600;\">Home</a> &rsaquo; <a href=\"https://www.moses-cadillac.com/blog\" style=\"color:#E5002D;text-decoration:none;font-weight:600;\">Blog</a> &rsaquo; <span>{title}</span></div>",
+        "breadcrumb_html": "<div aria-label=\"Breadcrumb\" role=\"navigation\" style=\"font-size:13px;color:#666666;line-height:1.5;margin:0 0 14px 0;\"><a href=\"https://www.mosesmeansmore.com/\" style=\"color:#E5002D;text-decoration:none;font-weight:600;\">Home</a> &rsaquo; <a href=\"https://www.mosesmeansmore.com/blog\" style=\"color:#E5002D;text-decoration:none;font-weight:600;\">Blog</a> &rsaquo; <span>{title}</span></div>",
         "headshots": {
-          "Eric Bodmer": "https://www.moses-cadillac.com/static/dealer-18838/HeadshotsEricBodmer.png",
-          "Jason Moses": "https://www.moses-cadillac.com/static/dealer-18838/Jason-01.png",
-          "Pete Clay": "https://www.moses-cadillac.com/static/dealer-18838/peteclayportrait.png",
-          "Chet Fung": "https://www.moses-cadillac.com/static/dealer-18838/HeadshotsChet.png"
+          "Eric Bodmer": "https://www.mosesmeansmore.com/static/dealer-6200/staff/HeadshotsEricBodmer.png",
+          "Jason Moses": "https://www.mosesmeansmore.com/static/dealer-6200/staff/Jason-01.png",
+          "Trent Thompson": "https://www.mosesmeansmore.com/static/dealer-6200/staff/HeadshotsTrent.png",
+          "Travis Castle": "https://www.mosesmeansmore.com/static/dealer-6200/staff/Travis_Castle-01.png",
+          "Don Pruitt": "https://www.mosesmeansmore.com/static/dealer-6200/HeadshotsDonPruitt.png",
+          "Colton Van Bibber": "https://www.mosesmeansmore.com/static/dealer-6200/staff/HeadshotsColtonVanBibber.png",
+          "Pete Clay": "https://www.mosesmeansmore.com/static/dealer-6200/staff/peteclayportrait.png",
+          "Chet Fung": "https://www.mosesmeansmore.com/static/dealer-6200/HeadshotsChet.png"
         },
         "headshot_html": "<img decoding=\"async\" src=\"{src}\" alt=\"{name}, Moses AutoMall\" width=\"52\" height=\"52\" style=\"width:52px;height:52px;border-radius:50%;object-fit:cover;vertical-align:middle;margin:0 10px 8px 0;border:2px solid {ring};\" loading=\"lazy\">",
         "off_brand": [
@@ -110,7 +118,12 @@
           "#F4F5F7": "#F5F5F5",
           "#D5D9E0": "#E0E0E0"
         }
-      }
+      },
+      "allowed_link_hosts": [
+        "www.mosesmeansmore.com"
+      ],
+      "allowed_link_hosts_note": "Sean 12/13: Cadillac posts live on www.mosesmeansmore.com/blog, not moses-cadillac.com. Links, images, headshots and schema URLs on mosesmeansmore.com only; Cadillac red #E5002D is allowed.",
+      "json_ld_note": "Same DealerOn site as stores.moses (A-006 live kept our JSON-LD)."
     }
   },
   "allowed_tags": [
