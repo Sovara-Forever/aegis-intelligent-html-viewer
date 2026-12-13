@@ -2,6 +2,13 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-12: RC pre-owned P311 price (test PR)
+
+- `reviews/2026-10-12-rc-37658-preowned-752bbb/page.html`: stock P311 (VIN 3GNAXWEG9PS164124, 2023 Chevrolet Equinox RS) RC Price $19,708 to $19,642. That card is the only place this unit's price appears. No JSON-LD offer for this VIN in the body.
+- `reviews/2026-10-12-rc-37658-preowned-752bbb/meta.json`: sha256 updated so the review page matches. This folder has no PASTE-BODY markers, so the review page hashes the whole `page.html`.
+- `reviews/2026-10-12-rc-37658-preowned-752bbb/notes.md`: dated line for 2026-12-12.
+- Why: Sean approved 2026-12-12 as a test of the commit, PR, and GitHub Pages review-link loop. Price from the 12/11 VIN watch digest (VDP RC Price $19,642; Retail $26,850; Doc Fee +$575; Dealer Discount -$7,783; down $66 from $19,708 on 12/10). CMS paste is not approved. Actions row A-033 (Sean 12/13).
+
 ## 2026-12-13: Gen Ford First Responder blogs 1 and 2 rewritten for Dealer.com (Sean's yes 12/13)
 
 - `reviews/2026-12-10-genford-first-responder-blog-b9cfea/`: re-dated to Dec 14, 2026 (URL, byline, JSON-LD). New hero line so it no longer repeats the title (O-13). Quick answer with Ends/Covers/Bring, "math on your VIN" box, new H2 on Shelby and Roush, FAQ 3 to 5. Excerpt is now a one-paragraph code paste. Forward link to blog 2 left unlinked until Dec 15 (back-fill step in the paste panel).
