@@ -13,3 +13,5 @@
 ## Dec 11 sign-off
 - Sean confirmed Jim approved every highlighted claim. All yellow marks removed; status approved; paste gate PASS on the body.
 - 2026 Section 179 figures checked against IRS Rev. Proc. 2025-32, section 4.24 ($2,560,000 limit, $4,090,000 phase-out, $32,000 SUV cap).
+
+- 2026-12-13: hero line rewritten for O-13 (no longer repeats the title). Was: "Best new Ford work trucks and vans for WV small businesses before year-end" Now: "F-150, Super Duty or Transit: which one earns its keep on your job?"
