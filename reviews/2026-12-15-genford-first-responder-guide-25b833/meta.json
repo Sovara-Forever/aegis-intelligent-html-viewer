@@ -7,11 +7,11 @@
   "cms": "Dealer.com",
   "cms_rules": "dealer-com",
   "post_id": "new (A-031 parent, not pasted)",
-  "sha256": "998e8d474d9ff4d8d130da0ce4bd7b55774bd27baf7297d6d6228938e8a5bf7c",
+  "sha256": "ad6ea09f78db0846f96052c4c726fc407cd636a697a72cd9e826c70b259d93da",
   "created": "2026-12-09",
-  "status": "approved",
+  "status": "draft",
   "paste": {
-    "status_note": "Approved Dec 11, 2026: Sean confirmed Jim signed off on all owner claims; yellow marks removed. Section 179 figures verified against IRS Rev. Proc. 2025-32 (sec. 4.24). Paste gate PASS on the paste body. Draft for Sean's review. Publish Dec 15, 2026. Gate stays FAIL by design until Jim confirms 3 owner claims (yellow marks): dealer offer terms and Dec 31 end date, Ford model exclusions, ID.me eligibility. If the publish date changes, the URL (/2026/december/15/) and JSON-LD dates must change too. Dec 11: Jim's Dec 9 feedback applied (\"$500 under Factory Invoice\", Shelby and Roush included, package price added). New yellow mark shelby-roush-package-pricing needs Jim to confirm the package-price reading.",
+    "status_note": "Dec 13 rewrite for Dealer.com (Sean's yes): new hero (O-13), Excerpt as a code paste, 4 FAQs, model-page links, back link to blog 1. Publish Dec 15, 2026, after blog 1 is live. Offer claims unchanged from Jim's Dec 11 sign-off. Gate PASS.",
     "post_title": "Top New Ford Trucks & SUVs for WV First Responders: Year-End Invoice Savings",
     "slug": "best-new-ford-trucks-suvs-wv-first-responders",
     "publish_date": "2026-12-15",
@@ -21,7 +21,7 @@
     "meta_description": "Compare the new Ford F-150, Super Duty, Explorer and Bronco with $500 under Factory Invoice for first responders at Generations Ford in Hurricane, WV.",
     "og_title": "Top New Ford Trucks & SUVs for WV First Responders",
     "og_description": "F-150, Super Duty, Explorer and Bronco picks for WV first responders, with year-end invoice savings at Generations Ford.",
-    "excerpt": "Which new Ford fits a first responder's shift? F-150 and Super Duty for towing, Explorer for family and gear, Bronco for winter traction, with $500 under Factory Invoice through December 31, 2026.",
+    "excerpt": "<p>Which new Ford fits a West Virginia first responder's shift? We match the F-150 and Super Duty to towing, the Explorer to family and gear, and the Bronco and Bronco Sport to winter roads. Each qualifies for $500 under Factory Invoice through Dec. 31, 2026.</p>",
     "faq": [
       {
         "q": "Which new Fords are best for first responders in West Virginia?",
@@ -32,9 +32,23 @@
         "a": "The Generations Ford dealer offer applies to new in-stock Ford inventory through December 31, 2026 for qualifying first responders. This includes in-stock Shelby and Roush vehicles. Any other Ford factory incentives you qualify for are applied too. On a Shelby or Roush vehicle, the price of the Shelby or Roush package installed on that vehicle is added to the discounted invoice price. Ford's separate OEM cash reward through January 4, 2027 excludes Mustang Dark Horse, Mustang GTD, F-150 Raptor, F-150 Raptor R, Ranger Raptor, Bronco Stroppe, and Bronco Raptor."
       },
       {
+        "q": "Can I combine the dealer offer with Ford's First Responder reward?",
+        "a": "They are separate programs. Our $500 under Factory Invoice dealer discount covers new in-stock inventory through December 31, 2026. Ford's First Responder Recognition Program (PGM# 32898) runs through January 4, 2027 and excludes Mustang Dark Horse, Mustang GTD, F-150 Raptor, F-150 Raptor R, Ranger Raptor, Bronco Stroppe, and Bronco Raptor. We confirm stacking on your chosen VIN in SmartVINcent."
+      },
+      {
         "q": "How do I check my Ford OEM first responder reward?",
         "a": "Visit fordrecognizesu.com, enter your registration ZIP code, and verify through ID.me. Then call Generations Ford at (304) 562-3315 and we confirm stacking on your chosen VIN in SmartVINcent."
       }
+    ],
+    "steps": [
+      "Before pasting: run python3 tools/review_check.py on this folder (it runs the paste gate). Only paste the Body from this panel.",
+      "Dealer.com SmartBlog: New post. Paste the Post title into the Title field (Dealer.com prints it as the H1; the body hero says something different on purpose, O-13).",
+      "Paste the Excerpt in code (source) view: it is one <p> paragraph.",
+      "Paste the Body into BOTH the Desktop and the Mobile content fields, in source view.",
+      "Set the publish date shown here, the slug, category New Inventory, meta title and meta description. The publish date sets the /2026/december/DD/ URL; if you post on another day, tell Alpha so the URL, byline and JSON-LD dates match.",
+      "Save, then preview desktop and mobile. View source: our one JSON-LD script is present (SmartBlog adds its own Article schema, ticket A-041).",
+      "Publish after Sean's OK. Alpha rechecks the live URL with Firecrawl and screenshots.",
+      "Blog 1 must be live before this post publishes (this post links back to it at /2026/december/14/). If blog 1 posts on another day, Alpha updates that link first."
     ]
   }
 }

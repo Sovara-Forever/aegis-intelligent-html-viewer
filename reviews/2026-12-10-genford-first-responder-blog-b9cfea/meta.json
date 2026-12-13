@@ -7,35 +7,54 @@
   "cms": "Dealer.com",
   "cms_rules": "dealer-com",
   "post_id": "new (A-031 parent, not pasted)",
-  "sha256": "08a772efafd212121f1290923beaa1da47a04e56c84bc48658a6e0010fe348ae",
+  "sha256": "ee50d08d370c67c33af9e0121169ee06c08fbd72521d58ea37221415079b670e",
   "created": "2026-12-09",
-  "status": "approved",
+  "status": "draft",
   "paste": {
-    "status_note": "Approved Dec 11, 2026: Sean confirmed Jim signed off on all owner claims; yellow marks removed. Section 179 figures verified against IRS Rev. Proc. 2025-32 (sec. 4.24). Paste gate PASS on the paste body. Draft for Sean's review. Publish Dec 12, 2026 (moved from Dec 10, which passed before Jim signed off) (after the Dec 9 specials page is live). Gate stays FAIL by design until Jim confirms 3 owner claims (yellow marks): dealer offer terms and Dec 31 end date, Ford model exclusions, ID.me eligibility. If the publish date changes, the URL (/2026/december/12/) and JSON-LD dates must change too. Dec 11: Jim's Dec 9 feedback applied (\"$500 under Factory Invoice\", Shelby and Roush included, package price added). New yellow mark shelby-roush-package-pricing needs Jim to confirm the package-price reading.",
+    "status_note": "Dec 13 rewrite for Dealer.com (Sean's yes): new hero (O-13), Excerpt as a code paste, 5 FAQs, model and Roush links, re-dated to Dec 14, 2026. Offer claims unchanged from Jim's Dec 11 sign-off. Gate PASS.",
     "post_title": "How West Virginia First Responders Can Save $500 Under Factory Invoice Before Year-End",
     "slug": "wv-first-responder-500-under-factory-invoice",
-    "publish_date": "2026-12-12",
-    "expected_url": "https://www.generationsford.com/blog/2026/december/12/wv-first-responder-500-under-factory-invoice.htm",
+    "publish_date": "2026-12-14",
+    "expected_url": "https://www.generationsford.com/blog/2026/december/14/wv-first-responder-500-under-factory-invoice.htm",
     "category": "New Inventory",
     "meta_title": "WV First Responders: $500 Under Factory Invoice",
     "meta_description": "Police, firefighters, EMTs and 911 dispatchers near Hurricane and Charleston, WV: $500 under Factory Invoice on new Fords at Generations Ford thru Dec 31.",
     "og_title": "WV First Responders: $500 Under Factory Invoice",
     "og_description": "How $500 under Factory Invoice works for WV first responders at Generations Ford in Hurricane, plus Ford's OEM recognition program.",
-    "excerpt": "Qualifying first responders get $500 under Factory Invoice on new in-stock Fords at Generations Ford through December 31, 2026. Here is how the invoice sheet works and how Ford's separate OEM reward fits in.",
+    "excerpt": "<p>Qualifying first responders get $500 under Factory Invoice on new in-stock Fords at Generations Ford through December 31, 2026, Shelby and Roush included. This post shows the invoice math line by line, who qualifies, and how Ford's separate reward can stack.</p>",
     "faq": [
       {
         "q": "What does $500 under Factory Invoice mean?",
         "a": "We print the official Ford Factory Invoice sheet for the exact VIN, review it with you line by line, and price the vehicle $500 under the invoice total. Factory Invoice may not reflect the dealer's actual final net cost due to holdback, incentives, or other adjustments."
       },
       {
+        "q": "Does the dealer offer apply to every new Ford?",
+        "a": "The Generations Ford offer applies to new in-stock Ford inventory through December 31, 2026. This includes in-stock Shelby and Roush vehicles. Any other Ford factory incentives you qualify for are applied too. On a Shelby or Roush vehicle, the price of the Shelby or Roush package installed on that vehicle is added to the discounted invoice price. Ford's separate OEM cash reward excludes Mustang Dark Horse, Mustang GTD, F-150 Raptor, F-150 Raptor R, Ranger Raptor, Bronco Stroppe, and Bronco Raptor."
+      },
+      {
+        "q": "When does the First Responder offer end?",
+        "a": "The Generations Ford dealer offer ends December 31, 2026. Ford's separate First Responder Recognition Program (PGM# 32898) runs through January 4, 2027."
+      },
+      {
         "q": "Who can use Ford's First Responder Recognition Program?",
         "a": "Active law enforcement officers, career and volunteer firefighters, EMTs, paramedics, 911 dispatchers, and qualifying household members verify through ID.me at fordrecognizesu.com. The program runs through January 4, 2027 (PGM# 32898)."
       },
       {
-        "q": "Does the dealer offer apply to every new Ford?",
-        "a": "The Generations Ford offer applies to new in-stock Ford inventory through December 31, 2026. This includes in-stock Shelby and Roush vehicles. Any other Ford factory incentives you qualify for are applied too. On a Shelby or Roush vehicle, the price of the Shelby or Roush package installed on that vehicle is added to the discounted invoice price. Ford's separate OEM cash reward excludes Mustang Dark Horse, Mustang GTD, F-150 Raptor, F-150 Raptor R, Ranger Raptor, Bronco Stroppe, and Bronco Raptor."
+        "q": "Do I need ID.me for the Generations Ford offer?",
+        "a": "ID.me is how you verify for Ford's separate program at fordrecognizesu.com. For the Generations Ford dealer offer, bring proof of active first responder eligibility at time of sale. Call (304) 562-3315 if you are not sure which document to bring."
       }
     ],
-    "gbp_post": "Generations Ford in Hurricane, WV says thank you to the people who answer the call. Through December 31, 2026, qualifying first responders get $500 under Factory Invoice on new in-stock Ford trucks and SUVs. That includes police officers, firefighters, EMTs, paramedics, and 911 dispatchers across Putnam, Kanawha, and Cabell Counties.\n\nWhat to know:\n- We print the official Ford Factory Invoice for your exact VIN and review it with you line by line.\n- Ford also runs a separate First Responder Recognition Program (PGM# 32898) through January 4, 2027. Verify through ID.me at fordrecognizesu.com, and we confirm stacking on your VIN before you visit.\n- Proof of active first responder eligibility is required at time of sale. Factory Invoice may not reflect the dealer's actual final net cost.\n\nVisit us at 201 Orchard Park Road, Hurricane, WV 25526 or call (304) 562-3315.\n\nFull details: https://www.generationsford.com/promotions/new/first-responder-offer.htm"
+    "gbp_post": "Generations Ford in Hurricane, WV says thank you to the people who answer the call. Through December 31, 2026, qualifying first responders get $500 under Factory Invoice on new in-stock Ford trucks and SUVs. That includes police officers, firefighters, EMTs, paramedics, and 911 dispatchers across Putnam, Kanawha, and Cabell Counties.\n\nWhat to know:\n- We print the official Ford Factory Invoice for your exact VIN and review it with you line by line.\n- Ford also runs a separate First Responder Recognition Program (PGM# 32898) through January 4, 2027. Verify through ID.me at fordrecognizesu.com, and we confirm stacking on your VIN before you visit.\n- Proof of active first responder eligibility is required at time of sale. Factory Invoice may not reflect the dealer's actual final net cost.\n\nVisit us at 201 Orchard Park Road, Hurricane, WV 25526 or call (304) 562-3315.\n\nFull details: https://www.generationsford.com/promotions/new/first-responder-offer.htm",
+    "steps": [
+      "Before pasting: run python3 tools/review_check.py on this folder (it runs the paste gate). Only paste the Body from this panel.",
+      "Dealer.com SmartBlog: New post. Paste the Post title into the Title field (Dealer.com prints it as the H1; the body hero says something different on purpose, O-13).",
+      "Paste the Excerpt in code (source) view: it is one <p> paragraph.",
+      "Paste the Body into BOTH the Desktop and the Mobile content fields, in source view.",
+      "Set the publish date shown here, the slug, category New Inventory, meta title and meta description. The publish date sets the /2026/december/DD/ URL; if you post on another day, tell Alpha so the URL, byline and JSON-LD dates match.",
+      "Save, then preview desktop and mobile. View source: our one JSON-LD script is present (SmartBlog adds its own Article schema, ticket A-041).",
+      "Publish after Sean's OK. Alpha rechecks the live URL with Firecrawl and screenshots.",
+      "After blog 2 is live (Dec 15): in this post's Body, wrap the sentence in <span id=\"read-next\"> in a link to https://www.generationsford.com/blog/2026/december/15/best-new-ford-trucks-suvs-wv-first-responders.htm (Desktop and Mobile fields).",
+      "After both blogs are live: add the Related reading links (see notes.md) to the live First Responder Offer page so it is no longer an orphan."
+    ]
   }
 }

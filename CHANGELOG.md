@@ -2,6 +2,13 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-13: Gen Ford First Responder blogs 1 and 2 rewritten for Dealer.com (Sean's yes 12/13)
+
+- `reviews/2026-12-10-genford-first-responder-blog-b9cfea/`: re-dated to Dec 14, 2026 (URL, byline, JSON-LD). New hero line so it no longer repeats the title (O-13). Quick answer with Ends/Covers/Bring, "math on your VIN" box, new H2 on Shelby and Roush, FAQ 3 to 5. Excerpt is now a one-paragraph code paste. Forward link to blog 2 left unlinked until Dec 15 (back-fill step in the paste panel).
+- `reviews/2026-12-15-genford-first-responder-guide-25b833/`: new hero (O-13), quick answer, "best for" H2s, model-page links, Shelby/Roush/Raptor section, back link to blog 1, FAQ 3 to 4, Excerpt as a code paste.
+- Every offer claim reuses Jim's Dec 11-approved wording. All internal links checked live 12/13 with Firecrawl (200, index,follow). Both folders: review_check PASS, paste gate PASS. Status back to draft for Sean's review.
+- Why: the blogs were not in Dealer.com yet, both failed O-13 after 12/12, and blog 1's Dec 12 date had passed. Sean asked for Title (H1) + Excerpt code paste + Body, AI-first, with internal links.
+
 ## 2026-12-13: J3 Dec 16 guide, 300+ projects
 
 - `reviews/2026-12-16-j3-shingle-vs-metal-69284e/page.html`: "500+ completed projects" is now "300+" (Jordan, 12/12 4:16 PM: "closer to 300+"). Owens Corning Preferred Contractor confirmed in the same reply, so its two yellow marks are gone. sha256 updated. The j3-callback mark is still open.
