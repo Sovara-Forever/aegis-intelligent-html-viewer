@@ -2,6 +2,14 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-13: DealerOn image rule (Sean 12/13)
+
+- Rule: every DealerOn blog needs at least one content picture (byline headshots don't count). Every `<img>` needs alt text plus whole-number `width` and `height`, and gets the responsive style `width:100%;max-width:<w>px;height:auto;aspect-ratio:<w>/<h>;object-fit:cover`. DealerOn Media inserts only src and alt (as seen on the live Pathfinder guide), so add the size in Source view.
+- `cms-rules/dealeron.json` content_rules.images: hero standard 800x450 (`<slug>-800x450.jpg`); inventory photos 800x600.
+- `tools/review_check.py`: FAILs reviews created on or after 2026-12-13 with no content image, or with an image that lacks alt or has a non-numeric width or height. Older reviews get a WARN.
+- Cadillac series: premailer had turned the photo size into `width="100%" height="auto"`. It is now 800x600 with the responsive style. A-006 gets the 2026 GMC Sierra 2500 HD photo from the Moses Media library.
+- WARN only (no picture yet): A-007, A-008, A-065 and the two McHugh November posts.
+
 ## 2026-12-13: Moses links, images and authors stay on mosesmeansmore.com (Sean 12/13)
 
 - Rule (Sean, 10:59 AM): Moses AutoMall is one group site for its Cadillac, GM and Nissan stores and their pre-owned cars. Every link, image, author headshot and schema URL lives on www.mosesmeansmore.com. Cadillac colours on Cadillac posts are fine.

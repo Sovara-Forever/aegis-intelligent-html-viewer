@@ -165,6 +165,24 @@
     "Publish after Sean's OK. Mark PASTED in the tracker."
   ],
   "content_rules": {
-    "first_headline_must_not_repeat_title": true
+    "first_headline_must_not_repeat_title": true,
+    "images": {
+      "rule": "Sean 12/13: no DealerOn blog ships without a picture, and every picture has a fixed size.",
+      "min_content_images": 1,
+      "content_image_excludes": "byline headshots (width=52)",
+      "required_attrs": [
+        "alt",
+        "width",
+        "height"
+      ],
+      "width_height": "whole numbers in pixels (never 100% or auto); the style makes it responsive",
+      "required_style": "width:100%;max-width:<width>px;height:auto;aspect-ratio:<width>/<height>;object-fit:cover;display:block;",
+      "hero_standard": "800x450 (16:9), file named <post-slug>-800x450.jpg, as on the live Pathfinder guide",
+      "vdp_photo_standard": "800x600 (4:3) for inventory photos from /inventoryphotos/ (size [ASSUMED], cover-cropped by the style)",
+      "media_tool_note": "DealerOn Media inserts only src and alt (live Pathfinder guide: 2026GMCSIERRA2500HD.png has no width or height). After inserting, open Source view and add width, height and the style.",
+      "host": "src must be on the store's allowed_link_hosts",
+      "enforced_from": "2026-12-13",
+      "enforced_note": "FAIL for reviews created on or after this date; WARN for older ones."
+    }
   }
 }
