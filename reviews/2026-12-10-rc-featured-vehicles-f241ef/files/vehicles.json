@@ -1,7 +1,7 @@
 [
  {
-  "include": true,
-  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged",
+  "include": false,
+  "live_check": "GONE 2026-12-13 (Alpha, WebFetch): VDP now shows other Durangos (D26010, D26012); treat as sold",
   "price_checked": "2026-12-10",
   "condition": "New",
   "vin": "1C4RDJDG5TC180314",
@@ -25,8 +25,8 @@
  },
  {
   "include": true,
-  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged",
-  "price_checked": "2026-12-10",
+  "live_check": "OK 2026-12-13 (Alpha, WebFetch): VDP loads, price unchanged",
+  "price_checked": "2026-12-13",
   "condition": "New",
   "vin": "1C4PJXDG6TW282674",
   "stock": "J26113",
@@ -49,22 +49,22 @@
  },
  {
   "include": true,
-  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged",
-  "price_checked": "2026-12-10",
+  "live_check": "OK 2026-12-13 (Alpha, WebFetch): VDP loads, price unchanged",
+  "price_checked": "2026-12-13",
   "condition": "New",
   "vin": "1C6SRFFT1TN317710",
   "stock": "R26049",
-  "title": "2026 RAM 1500 Big Horn Crew Cab 4x4",
+  "title": "2026 RAM 1500 Big Horn Night Edition Crew Cab 4x4",
   "make": "RAM",
   "model": "1500",
-  "trim": "Big Horn Crew Cab 4x4",
+  "trim": "Big Horn Night Edition Crew Cab 4x4",
   "drive": "4x4",
   "engine_line": "5.7L HEMI V8 eTorque, 8-speed automatic",
   "exterior": "Forged Blue Metallic",
   "interior": "Black",
   "rc_price_usd": 50100,
   "odometer_mi": 372,
-  "highlight": "Night Edition",
+  "highlight": "Trailer Tow Group II",
   "qa_question": "Does this RAM 1500 have towing equipment?",
   "qa_answer": "Yes. Its listing shows Trailer Tow Group II, with Trailer Reverse Steering Control, Trailer Brake Control and trailer tire pressure monitoring.",
   "image": "https://images.otf3.pixelmotiondemo.com/800x600/VrEkV-20261111054819.jpg",
@@ -73,8 +73,8 @@
  },
  {
   "include": true,
-  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged",
-  "price_checked": "2026-12-10",
+  "live_check": "OK 2026-12-13 (Alpha, WebFetch): VDP loads, price unchanged",
+  "price_checked": "2026-12-13",
   "condition": "New",
   "vin": "1C4PJXAN9TW205591",
   "stock": "J26068",
@@ -97,8 +97,8 @@
  },
  {
   "include": true,
-  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged",
-  "price_checked": "2026-12-10",
+  "live_check": "OK 2026-12-13 (Alpha, WebFetch): VDP loads, price unchanged",
+  "price_checked": "2026-12-13",
   "condition": "New",
   "vin": "3C6UR5CJ6VG373272",
   "stock": "R27003",
@@ -121,8 +121,8 @@
  },
  {
   "include": true,
-  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged",
-  "price_checked": "2026-12-10",
+  "live_check": "OK 2026-12-13 (Alpha, WebFetch): VDP loads, price unchanged",
+  "price_checked": "2026-12-13",
   "condition": "New",
   "vin": "3C4NJDBN2TT199143",
   "stock": "J26036",
@@ -145,8 +145,8 @@
  },
  {
   "include": true,
-  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged",
-  "price_checked": "2026-12-10",
+  "live_check": "OK 2026-12-13 (Alpha, WebFetch): VDP loads, price unchanged",
+  "price_checked": "2026-12-13",
   "condition": "New",
   "vin": "3C4PJMB29TT236722",
   "stock": "J26105",
@@ -169,8 +169,8 @@
  },
  {
   "include": true,
-  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged",
-  "price_checked": "2026-12-10",
+  "live_check": "OK 2026-12-13 (Alpha, WebFetch): VDP loads, price unchanged",
+  "price_checked": "2026-12-13",
   "condition": "New",
   "vin": "1C4RJHAR1TC306708",
   "stock": "J26163",
@@ -192,8 +192,8 @@
   "note": "Add-on. Ticket had no stock number; live stock is J26163. Not the same unit as J26161 (excluded)"
  },
  {
-  "include": true,
-  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged",
+  "include": false,
+  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged | 12/13: moved to Dealer Select (Featured is new-only, hub decision 12/13)",
   "price_checked": "2026-12-10",
   "condition": "Used",
   "vin": "1C6SRFFT5RN128731",
@@ -217,8 +217,8 @@
   "retail_usd": 40200
  },
  {
-  "include": true,
-  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged",
+  "include": false,
+  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged | 12/13: moved to Dealer Select (Featured is new-only, hub decision 12/13)",
   "price_checked": "2026-12-10",
   "condition": "Used",
   "vin": "3GNAXWEG9PS164124",
@@ -242,8 +242,8 @@
   "retail_usd": 26850
  },
  {
-  "include": true,
-  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged",
+  "include": false,
+  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged | 12/13: moved to Dealer Select (Featured is new-only, hub decision 12/13)",
   "price_checked": "2026-12-10",
   "condition": "Used",
   "vin": "7MMVABEM7SN371978",
@@ -267,8 +267,8 @@
   "retail_usd": 33675
  },
  {
-  "include": true,
-  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged",
+  "include": false,
+  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged | 12/13: moved to Dealer Select (Featured is new-only, hub decision 12/13)",
   "price_checked": "2026-12-10",
   "condition": "Used",
   "vin": "1C4RJFBG8KC601529",
@@ -292,8 +292,8 @@
   "retail_usd": 23060
  },
  {
-  "include": true,
-  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged",
+  "include": false,
+  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged | 12/13: moved to Dealer Select (Featured is new-only, hub decision 12/13)",
   "price_checked": "2026-12-10",
   "condition": "Used",
   "vin": "1GCPDDEK1RZ264213",
@@ -317,8 +317,8 @@
   "retail_usd": 35825
  },
  {
-  "include": true,
-  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged",
+  "include": false,
+  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged | 12/13: moved to Dealer Select (Featured is new-only, hub decision 12/13)",
   "price_checked": "2026-12-10",
   "condition": "Used",
   "vin": "3GNKBCR40SS250075",
@@ -342,8 +342,8 @@
   "retail_usd": 28725
  },
  {
-  "include": true,
-  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged",
+  "include": false,
+  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged | 12/13: moved to Dealer Select (Featured is new-only, hub decision 12/13)",
   "price_checked": "2026-12-10",
   "condition": "Used",
   "vin": "1FMCU0F79KUB85114",
@@ -367,8 +367,8 @@
   "retail_usd": 11551
  },
  {
-  "include": true,
-  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged",
+  "include": false,
+  "live_check": "OK 2026-12-10 (Alpha, Firecrawl): InStock, not sale pending, not in transit, price unchanged | 12/13: moved to Dealer Select (Featured is new-only, hub decision 12/13)",
   "price_checked": "2026-12-10",
   "condition": "Used",
   "vin": "3VV3B7AX1NM097744",

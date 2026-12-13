@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "statuses": [
     "draft",
     "tested",
@@ -262,7 +262,7 @@
       "slug": "2026-12-10-rc-featured-vehicles-f241ef",
       "client": "RC Auto Group",
       "store": "rc",
-      "page_id": "new (featured-vehicles-in-newell-wv)",
+      "page_id": "live (featured-vehicles-in-newell-wv), hub update 12/13",
       "date": "2026-12-10",
       "status": "draft",
       "side_by_side": false,

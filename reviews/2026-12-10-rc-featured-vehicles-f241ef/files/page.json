@@ -2,14 +2,14 @@
  "_note": "Page-level settings. Swapping vehicles = edit vehicles.json only. Change this file only when the page itself changes (slug, phone, dates).",
  "site": "https://www.gorcauto.com",
  "slug": "/featured-vehicles-in-newell-wv/",
- "nav_label": "Featured",
- "breadcrumb_label": "Featured Vehicles",
- "h1": "Featured New & Used Vehicles in Newell, WV",
- "meta_title": "Featured New & Used Vehicles in Newell, WV | RC Auto Group",
- "meta_description": "New and used vehicles picked by our managers at RC Chrysler Dodge Jeep Ram in Newell, WV. Every card shows the stock number, VIN and RC Price.",
- "prices_as_of": "December 10, 2026",
+ "nav_label": "Shop by Model",
+ "breadcrumb_label": "Featured Models",
+ "h1": "Featured New Jeep, Ram, Dodge & Chrysler Models in Newell, WV",
+ "meta_title": "Featured New Jeep, Ram, Dodge & Chrysler Models | Newell, WV",
+ "meta_description": "Compare new Jeep, Ram, Dodge and Chrysler models at RC Chrysler Dodge Jeep Ram in Newell, WV: 14 model and trim guides plus in-stock picks.",
+ "prices_as_of": "December 13, 2026",
  "date_published": "2026-12-10",
- "date_modified": "2026-12-10",
+ "date_modified": "2026-12-13",
  "phone_display": "(304) 387-3100",
  "phone_tel": "+13043873100",
  "phone_source": "Google Business Profile (DataForSEO via Treg, 12/09/2026 8:31 PM ET, place_id ChIJH8rPjQgXNIgR6vZa7QfHEPc)",
@@ -17,33 +17,6 @@
  "hours_line": "Sales hours: Monday to Friday 9:00 AM to 8:00 PM, Saturday 9:00 AM to 5:00 PM, closed Sunday.",
  "doc_fee_usd": 575,
  "used_discount_condition": "Used-vehicle RC Prices include a dealer discount (the RC Assistance Discount) that requires in-house financing, a trade-in, loyalty or affiliate status to qualify. See dealer for details.",
- "comparisons": [
-  {
-   "title": "Wrangler 2-Door Sport vs 4-Door 85th Anniversary Edition",
-   "stocks": [
-    "J26068",
-    "J26113"
-   ],
-   "cheaper_note": "The 4-door adds rear doors and the 3.6L V6."
-  },
-  {
-   "title": "RAM 1500 Big Horn: new vs used",
-   "stocks": [
-    "R26049",
-    "P297"
-   ],
-   "cheaper_note": "Both are Big Horn Crew Cab 4x4 trucks with the same engine."
-  },
-  {
-   "title": "New Jeep SUVs by price",
-   "stocks": [
-    "J26036",
-    "J26105",
-    "J26163"
-   ],
-   "cheaper_note": ""
-  }
- ],
  "authors": {
   "writer": {
    "name": "Sean Broadbent",
@@ -55,5 +28,68 @@
    "role": "General Sales Manager",
    "image": "/wp-content/uploads/2026/02/2.png"
   }
- }
+ },
+ "breadcrumb": [
+  [
+   "Home",
+   "/"
+  ],
+  [
+   "New",
+   "/new/"
+  ],
+  [
+   "Featured Models",
+   null
+  ]
+ ],
+ "dealer_select_url": "/dealer-select-pre-owned-vehicles-in-newell-wv/",
+ "brand_inventory": {
+  "Jeep": "/inventory/new/Jeep/",
+  "Ram": "/inventory/new/Ram/",
+  "Dodge": "/inventory/new/Dodge/",
+  "Chrysler": "/inventory/new/Chrysler/"
+ },
+ "need_finder": [
+  [
+   "Open-air driving and trail 4x4",
+   "wrangler"
+  ],
+  [
+   "A midsize SUV for family and commute",
+   "grand-cherokee"
+  ],
+  [
+   "A compact SUV with available 4x4",
+   "compass"
+  ],
+  [
+   "Compact SUV built for trails",
+   "compass-th"
+  ],
+  [
+   "A half-ton pickup for work and family",
+   "big-horn"
+  ],
+  [
+   "An off-road half-ton pickup",
+   "rebel"
+  ],
+  [
+   "A no-frills work truck",
+   "express"
+  ],
+  [
+   "Heavy-duty towing, gas or diesel",
+   "ram-2500"
+  ],
+  [
+   "Seating for up to 8 people",
+   "chrysler-lineup"
+  ],
+  [
+   "A muscle car or a 3-row performance SUV",
+   "dodge-lineup"
+  ]
+ ]
 }
