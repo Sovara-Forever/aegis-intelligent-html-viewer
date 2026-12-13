@@ -39,3 +39,10 @@
 ## Dec 11 sign-off
 - Sean confirmed Jim approved every highlighted claim. All yellow marks removed; status approved; paste gate PASS on the body.
 - 2026 Section 179 figures checked against IRS Rev. Proc. 2025-32, section 4.24 ($2,560,000 limit, $4,090,000 phase-out, $32,000 SUV cap).
+
+## Dec 13 rewrite (Alpha, Sean's yes 12/13)
+- O-13 fix: hero line is now "Four Fords built for shift work, snow, and gear".
+- AI-first structure: 'quick answer' paragraph plus three tick lines, 'best for' H2s, new H2s on Shelby/Roush/Raptor and on how the savings work.
+- Links checked live 12/13: F-150, Super Duty, trucks, Explorer, SUVs, Bronco, Bronco Sport model pages; Oct 14 Roush vs Shelby vs Raptor post; back link to blog 1 (Dec 14 URL).
+- FAQ 3 to 4: added 'Can I combine the dealer offer with Ford's reward?' from approved stacking wording.
+- Excerpt is now a one-paragraph code paste (<p>).
