@@ -44,7 +44,8 @@
     "j3": {
       "site": "https://j3roofingwv.com",
       "contact": "/contact",
-      "phone": "(304) 397-0550"
+      "phone": "(304) 397-0550",
+      "json_ld": "none"
     }
   },
   "verified": {
