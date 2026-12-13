@@ -1,0 +1,59 @@
+{
+ "slug": "2026-12-13-holman-year-end-sierra-blowout-407f1a",
+ "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+ "title": "Holman Year-End Sierra Blowout (specials page)",
+ "store": "holman",
+ "store_label": "Holman Motors Inc.",
+ "cms": "Dealer.com",
+ "cms_rules": "dealer-com",
+ "post_id": "new (not pasted)",
+ "sha256": "b5c3760ad535f77c4853b0c1bfe896fe5775a90a0d4efbba1becb9c7ad517a56",
+ "created": "2026-12-13",
+ "status": "draft",
+ "paste": {
+  "status_note": "Draft Dec 13, 2026 for Sean's review. Offer copy from Art Flores (Holman Motors) 12/12; stocks 55434 and 55442 verified 12/13. No end date given for the purchase discounts, so the page says year-end and see dealer for details. Open: confirm with Art that 'priced below GM Employee' is allowed in paid ads (GM co-op); palette is assumed. Publish 2026-12-14.",
+  "post_title": "Year-End Model Blowout: 2026 GMC Sierra 1500 and Sierra HD Deals in Batavia, OH",
+  "slug": "year-end-sierra-blowout",
+  "publish_date": "2026-12-14",
+  "expected_url": "https://www.holmangmc.com/promotions/new/year-end-sierra-blowout.htm",
+  "category": "Specials",
+  "meta_title": "Year-End Sierra Blowout | Holman GMC Batavia, OH",
+  "meta_description": "Up to $16,000 off MSRP on in-stock 2026 GMC Sierra 1500, $399/mo Sierra lease and $599/mo Acadia lease at Holman Motors, Batavia, OH.",
+  "meta_keywords": "gmc sierra 1500 deals batavia oh, sierra hd deals cincinnati, year end gmc sale, gmc sierra lease $399, gmc acadia lease $599, holman gmc, gmc dealer clermont county",
+  "og_title": "Year-End Sierra Blowout at Holman Motors",
+  "og_description": "Up to $16,000 off MSRP on in-stock 2026 GMC Sierra 1500. Lease specials valid until 1/4/27.",
+  "excerpt": "Holman Motors in Batavia, OH is running a year-end sell-down on 2026 GMC Sierra 1500 and Sierra HD trucks, plus two GM Financial lease specials valid until 1/4/27. Select models only.",
+  "faq": [
+   {
+    "q": "Who qualifies for the $399 a month Sierra 1500 lease?",
+    "a": "The $399 a month, 36 month, 10,000 miles per year lease on a 2026 GMC Sierra 1500 requires a current GMC or Buick lease in the household and a qualified buyer with GM Financial. The example is Stock 55434 with an MSRP of $62,889. The offer is valid until 1/4/27."
+   },
+   {
+    "q": "What is due at signing on the Sierra 1500 and Acadia leases?",
+    "a": "Both lease specials list $4,000 due at signing, not including applicable sales tax and title, doc, tag and fees. The Sierra 1500 example is Stock 55434 (MSRP $62,889) and the 2027 Acadia example is Stock 55442 (MSRP $51,849)."
+   },
+   {
+    "q": "When do the lease specials end?",
+    "a": "Both the $399 Sierra 1500 lease and the $599 2027 GMC Acadia lease are valid until 1/4/27. No end date has been published for the year-end purchase discounts, so see the dealer for details."
+   },
+   {
+    "q": "Are the Sierra HD trucks included in the year-end sale?",
+    "a": "Yes. Holman Motors lists an amazing selection of 2026 GMC Sierra HD trucks with over $10k off MSRP. Select models only, and the figure includes all applicable manufacturer rebates. The offer is available to all customers."
+   },
+   {
+    "q": "Is the Sierra 1500 purchase deal open to everyone?",
+    "a": "Yes. All in stock 2026 GMC Sierra 1500 trucks are priced below GM Employee, with up to $16,000 off MSRP. The offer is available to all customers, applies to select models only and includes all applicable manufacturer rebates."
+   }
+  ],
+  "gbp_post": "Year End Model Blowout Sale at Holman Motors in Batavia, OH. All in stock 2026 GMC Sierra 1500's priced below GM Employee, up to $16,000 off MSRP. Amazing selection of 2026 GMC Sierra HD's with over $10k off MSRP. Select models only. Includes all applicable manufacturer rebates. Available to all customers.\n\nLease special 2026 GMC Sierra 1500: $399/mo, 36 months, 10k miles per year. Must have a current GMC or Buick lease in the household. $4,000 due at signing not including applicable sales tax and title, doc, tag and fees. Example Stock 55434, MSRP $62,889. Must be a qualified buyer with GM Financial. Valid until 1/4/27.\n\nLease special 2027 GMC Acadia: $599/mo, 36 months, 10k miles per year. $4,000 due at signing not including applicable sales tax and title, doc, tag and fees. Example Stock 55442, MSRP $51,849. Must be a qualified buyer with GM Financial. Valid until 1/4/27.\n\nCall (513) 752-3123 or see the offers: https://www.holmangmc.com/promotions/new/year-end-sierra-blowout.htm",
+  "steps": [
+   "Before pasting: run python3 tools/paste_gate.py <file> --cms dealer-com on the exact file (strip the PASTE-BODY markers first). It must PASS. Confirm with Art Flores that the 'priced below GM Employee' wording is cleared before any paid ad uses it.",
+   "Dealer.com ControlCenter > Website > Composer > Pages > Add Page > Custom Page.",
+   "Set the URL path to /promotions/new/year-end-sierra-blowout.htm and nest it under Specials & Offers (New Specials).",
+   "Page Settings > SEO: paste the meta title, meta description and meta keywords from this panel.",
+   "Add a Content/Text widget in source view and paste the Body up to (not including) the JSON-LD script.",
+   "Drag a Raw HTML (Code) module to the bottom of the layout and paste the JSON-LD script block. Never inject schema through Google Tag Manager.",
+   "Save, preview desktop and mobile, then Publish after Sean's OK. Test the live URL in Rich Results Test and mark PASTED in the tracker."
+  ]
+ }
+}

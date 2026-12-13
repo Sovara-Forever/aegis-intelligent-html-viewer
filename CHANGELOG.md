@@ -2,6 +2,12 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-13: Holman year-end Sierra blowout specials page (new review, draft)
+
+- `reviews/2026-12-13-holman-year-end-sierra-blowout-407f1a/`: new Dealer.com custom specials page for Holman Motors Inc. (Batavia, OH), publish target Dec 14, 2026. Hero line differs from the post title (O-13). Sierra 1500 and Sierra HD purchase offers, the $399 Sierra 1500 and $599 2027 Acadia lease specials with full disclaimers, 5 FAQs, one JSON-LD script. Paste panel includes a GBP post; notes.md has Google Ads RSA sets.
+- `reviews/index.json`: new entry (draft).
+- Why: Art Flores's offer copy of 12/12 (Intake R-048). Purchase-discount end date not given; palette assumed; "priced below GM Employee" co-op wording still open.
+
 ## 2026-12-12: RC pre-owned P311 price (test PR)
 
 - `reviews/2026-10-12-rc-37658-preowned-752bbb/page.html`: stock P311 (VIN 3GNAXWEG9PS164124, 2023 Chevrolet Equinox RS) RC Price $19,708 to $19,642. That card is the only place this unit's price appears. No JSON-LD offer for this VIN in the body.
