@@ -8,6 +8,12 @@ Changes to this repo, newest first. One entry per change set so Val and Sean can
 - `reviews/2026-12-15-genford-first-responder-guide-25b833/page.html`: back link to blog 1 now points at the /december/13/ URL.
 - Checks: `tools/review_check.py` PASS on both folders.
 
+## 2026-12-13: Moses A-006 refresh, no expired offers
+
+- New review `reviews/2026-12-14-moses-read-a-special-4c71e2/` for the LIVE post https://www.mosesmeansmore.com/blog/black-friday-year-end-nissan-gmc-offers-huntington-wv, which still showed offers that ended Nov 30. Sean chose "refresh in place" 12/13: same URL, new title and body.
+- New angle: how to read a Moses special (price lines, $499 doc fee, offers you may qualify for, cash vs APR, end dates). No dated offers, rates or unit prices. Facts checked on newspecials.html 12/13.
+- Checks: `tools/review_check.py` PASS (paste gate PASS, dealeron); 390px phone width, no sideways scroll.
+
 ## 2026-12-13: Holman year-end Sierra blowout specials page (new review, draft)
 
 - `reviews/2026-12-13-holman-year-end-sierra-blowout-407f1a/`: new Dealer.com custom specials page for Holman Motors Inc. (Batavia, OH), publish target Dec 14, 2026. Hero line differs from the post title (O-13). Sierra 1500 and Sierra HD purchase offers, the $399 Sierra 1500 and $599 2027 Acadia lease specials with full disclaimers, 5 FAQs, one JSON-LD script. Paste panel includes a GBP post; notes.md has Google Ads RSA sets.

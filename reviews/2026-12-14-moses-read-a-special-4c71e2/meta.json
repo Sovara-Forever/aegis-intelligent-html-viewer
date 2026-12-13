@@ -1,0 +1,57 @@
+{
+ "slug": "2026-12-14-moses-read-a-special-4c71e2",
+ "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+ "title": "Moses A-006 refresh: How to Read a Moses Special: Nissan, GMC and Cadillac Offers in Huntington, WV",
+ "store": "moses",
+ "store_label": "Moses AutoMall",
+ "cms": "DealerOn",
+ "cms_rules": "dealeron",
+ "post_id": "live (A-006, same URL)",
+ "sha256": "3fe5151926d49e82550588e1de2ac992bf2354fe5df1e9926679dca2979969a5",
+ "created": "2026-12-13",
+ "status": "draft",
+ "paste": {
+  "status_note": "REFRESH of the live A-006 post (same URL). Sean chose refresh 12/13. Removes the Nov 30 offers; keeps the slug. Open the existing post in DealerOn, replace title, body and meta; do not create a new post.",
+  "post_title": "How to Read a Moses Special: Nissan, GMC and Cadillac Offers in Huntington, WV",
+  "slug": "black-friday-year-end-nissan-gmc-offers-huntington-wv",
+  "publish_date": "2026-12-14",
+  "expected_url": "https://www.mosesmeansmore.com/blog/black-friday-year-end-nissan-gmc-offers-huntington-wv",
+  "category": "Huntington New Nissan",
+  "meta_title": "How to Read a Moses Special | Moses AutoMall Huntington",
+  "meta_description": "How to read a Nissan, GMC or Cadillac special at Moses AutoMall in Huntington, WV: the price lines, the $499 doc fee, extra offers and the end date.",
+  "meta_keywords": "moses automall specials, how to read a car dealer special, nissan specials huntington wv, gmc specials huntington wv, cadillac specials huntington wv, dealer doc fee wv",
+  "og_title": "How to Read a Moses Special | Moses AutoMall Huntington",
+  "og_description": "How to read a Nissan, GMC or Cadillac special at Moses AutoMall in Huntington, WV: the price lines, the $499 doc fee, extra offers and the end date.",
+  "excerpt": "How to read a Nissan, GMC or Cadillac special at Moses AutoMall in Huntington, WV: the price lines, the $499 doc fee, extra offers and the end date.",
+  "faq": [
+   {
+    "q": "Why does a special show two different prices?",
+    "a": "The large number at the top of a listing can be shown before the documentation fee. The Final Price or Internet Price line in the breakdown adds the $499 documentation fee. Use that line when you compare vehicles."
+   },
+   {
+    "q": "Where is the documentation fee in the price?",
+    "a": "The $499 documentation fee is its own line on every Moses AutoMall special, and the Final Price includes it. Tax, title and license are added separately and depend on where you register the vehicle."
+   },
+   {
+    "q": "What does 'Add. Offers you may Qualify For' mean?",
+    "a": "Those offers are not in the posted price because not every buyer qualifies. Examples are the GM Military Offer, Nissan Military Cash, Nissan College Grad cash and finance-only bonus cash. We confirm which ones apply to you on the exact vehicle."
+   },
+   {
+    "q": "Can I combine a cash offer with a special APR?",
+    "a": "Sometimes not. Special APR programs often replace some cash offers instead of stacking with them. Ask us to price the same vehicle both ways so you can compare the total cost, not only the monthly payment."
+   },
+   {
+    "q": "When does a special end?",
+    "a": "Every listing shows an Offer Expires date. Offers change when the date passes, and the specials pages update with the new ones. Check the date before you visit."
+   }
+  ],
+  "steps": [
+   "Open the EXISTING post in DealerOn (Manage Blogs, find 'Black Friday Into Year-End on US-60'). Do not make a new post; the slug stays.",
+   "Replace the Title with the new Post title (DealerOn prints it as the H1).",
+   "In the HTML/source view, replace the whole body with the Body.",
+   "Replace the SEO meta title and meta description.",
+   "Keep the featured image (Sierra 2500 HD) or swap for any Moses lot photo.",
+   "Save, view the live URL, then tell us: Carsignment > I pasted this row (A-006)."
+  ]
+ }
+}
