@@ -1,6 +1,6 @@
 # Review notes: Weekley Dealer Select used (Butler OH), 8-pick rebuild
 
-- Date: 2026-12-17
+- Date: 2026-12-17 (SEO fields from Treg keyword volumes added 12/17)
 - Status: draft
 - Page: Weekley CDJR, page 4440 (live): https://www.weekleychryslerdodgejeep.com/dealer-select-used-butler-oh/
 - Built from: Stage 1 review (Claude Doc "Weekley Dealer Select used page review") and Stage 2 structure (Claude Doc "Weekley Dealer Select used page structure"), plus the live paste Sean sent 12/17.

@@ -8,7 +8,7 @@
  "cms_rules": "pixel-motion",
  "post_id": "4440 (live)",
  "live_url": "https://www.weekleychryslerdodgejeep.com/dealer-select-used-butler-oh/",
- "sha256": "129fea99e36e70622686f19131cc3f12860cca6d8c4002b08faf0eeaea7a53b4",
+ "sha256": "71c09d03ae540d96bcd7413238c503cac01b9af2e274962f38334d4d8eae130b",
  "created": "2026-12-17",
  "status": "draft",
  "side_by_side": false,
@@ -18,10 +18,10 @@
   "slug": "dealer-select-used-butler-oh",
   "publish_date": "2026-09-06 (keep)",
   "expected_url": "https://www.weekleychryslerdodgejeep.com/dealer-select-used-butler-oh/",
-  "meta_title": "Hand-Picked Used Jeep & RAM in Butler, OH | Weekley CDJR",
-  "meta_description": "Erik Schneeg's hand-picked used Jeep and RAM 4WDs in Butler, including Stellantis Certified units. Final Prices include the doc fee. Near Mansfield.",
-  "og_title": "Hand-Picked Used Jeep & RAM in Butler, OH",
-  "og_description": "Eight 4WD Jeep and RAM picks from Erik Schneeg, five of them certified. Final Prices include the $398 doc fee.",
+  "meta_title": "Used Jeep & RAM 1500 Near Mansfield, OH | Weekley CDJR",
+  "meta_description": "Hand-picked used Jeep Wrangler, Grand Cherokee, Gladiator and RAM trucks, all 4WD, with Stellantis Certified picks. Final Prices include the doc fee.",
+  "og_title": "Erik's Hand-Picked Used Jeeps and RAMs, Ready for Winter",
+  "og_description": "Wrangler, Grand Cherokee, Gladiator and RAM 1500 and 2500 picks, all 4WD and most certified. See each Final Price with the doc fee before you drive to Butler.",
   "og_image": "https://images.otf3.pixelmotiondemo.com/800x600/p5kZu-20261206002313.jpg",
   "faq": [
    {
@@ -117,6 +117,10 @@
    "Save, then PM Clear Cache",
    "Open the live URL: one H1, breadcrumb under it, 8 cards with photos, FAQs as headings, no line-break gaps; run Rich Results Test",
    "Tell Alpha 'I pasted this row'"
-  ]
+  ],
+  "meta_keywords": "used jeep, used jeep wrangler, used jeep grand cherokee, used ram 1500, used jeep gladiator, used jeep cherokee, used ram 2500 cummins, certified pre-owned jeep, used 3 row suv, used 4x4 trucks, used cars mansfield ohio, used cars mount vernon ohio, used cars ashland ohio, used jeep butler ohio, weekley chrysler dodge jeep",
+  "twitter_title": "Erik's Hand-Picked Used Jeeps and RAMs, Ready for Winter",
+  "twitter_description": "Wrangler, Grand Cherokee, Gladiator and RAM 1500 and 2500 picks, all 4WD and most certified. See each Final Price with the doc fee before you drive to Butler.",
+  "keyword_basis": "Treg DataForSEO Google Ads volume, Ohio (location 21168), 2025-12..2026-11 avg: used jeep wrangler 1300, used jeeps for sale near me 720, used jeep 590, used cars mansfield ohio 590, used ram 1500 390, used jeep grand cherokee for sale 320, used jeep gladiator 260, used jeep cherokee 260, used 3 row suv 170, used cars mount vernon ohio 170, weekley chrysler dodge jeep 170, used cars ashland ohio 140, certified pre owned jeep 110, used 4x4 trucks for sale 110. Butler and Mansfield+jeep combos: no volume. Wrangler and Grand Cherokee searches peak Feb-Mar. Call 01a2836e2f137af686e79aded4332a71, $0.09."
  }
 }
