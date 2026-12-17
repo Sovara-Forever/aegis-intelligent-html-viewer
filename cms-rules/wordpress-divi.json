@@ -45,15 +45,23 @@
       "site": "https://kitchensbywoodys.com",
       "contact": "/contact/",
       "phone": "(304) 736-2007",
-      "json_ld": "in-body"
+      "json_ld": "in-body",
+      "standards": "client-standards/kitchens-by-woodys.md",
+      "standards_note": "Path in the project folder (/mnt/project-files/), NOT in this public repo. Read it before any work for this store (PS-17); update it in the same turn when a fact is learned."
     },
     "sip": {
       "label": "SIP Downtown Brasserie (sipdowntownbrasserie.com; WordPress, page builder not confirmed)",
-      "json_ld": "unverified"
+      "json_ld": "unverified",
+      "standards": "client-standards/sip.md",
+      "standards_note": "Path in the project folder (/mnt/project-files/), NOT in this public repo. Read it before any work for this store (PS-17); update it in the same turn when a fact is learned.",
+      "first_job_note": "Editor, H1 behavior, SEO plugin and JSON-LD survival are unconfirmed: check them on the first job and update this file and the SIP standards file."
     },
     "logan": {
       "label": "Logan Corp (logancorp.com; WordPress, page builder not confirmed)",
-      "json_ld": "unverified"
+      "json_ld": "unverified",
+      "standards": "client-standards/logan-corp.md",
+      "standards_note": "Path in the project folder (/mnt/project-files/), NOT in this public repo. Read it before any work for this store (PS-17); update it in the same turn when a fact is learned.",
+      "first_job_note": "Editor and H1 behavior unconfirmed; sitewide Organization schema comes from WPCode snippet 976, so add no second Organization node."
     }
   },
   "verified": {
@@ -80,5 +88,6 @@
   ],
   "content_rules": {
     "first_headline_must_not_repeat_title": true
-  }
+  },
+  "prints_title_h1": true
 }

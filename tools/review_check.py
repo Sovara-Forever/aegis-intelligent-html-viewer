@@ -7,6 +7,13 @@
 # the store is listed in cms-rules/<meta.cms_rules>.json "stores" (per-client CMS lock) and its json_ld policy is respected;
 # reviews/index.json lists the slug; then runs tools/paste_gate.py on the paste body with the CMS from meta.cms_rules
 # and the title from meta.paste.post_title (so the hero-repeats-title rule O-13 is checked too).
+# Client standards (PS-17, Sean 12/17): every store names its read-first file (cms-rules stores.<store>.standards, a path in
+# the project folder /mnt/project-files/, never copied into this public repo). meta.standards = {"file": ..., "read": "YYYY-MM-DD"}
+# records that it was read; FAIL from 2026-12-18 (WARN before). If the project folder is mounted (or CLIENT_STANDARDS_DIR
+# is set), the file must exist there.
+# FAQ source (O-5): stores.<store>.faq_schema "pm-box" = FAQPage only from the PM box; "in-graph" = only our @graph, box empty.
+# Meta pack (client standards, every package): focus keyphrase, meta title <=60, description 140-155, 10-15 comma keywords,
+# OG title <=65, OG description 120-160, OG image. Missing fields FAIL from 2026-12-18; lengths and counts WARN.
 import sys, os, re, json, hashlib, subprocess, tempfile
 
 args = sys.argv[1:]
@@ -83,6 +90,46 @@ try:
             notes.append('NOTE: JSON-LD kept by this CMS is unverified for %s: confirm on the live page' % store)
         elif not has_ld:
             notes.append('NOTE: no JSON-LD in the body (fine; policy for %s: %s)' % (store, policy))
+        # Client standards (PS-17): the store's read-first file must be named in cms-rules and recorded as read in meta.json.
+        std = stores[store].get('standards')
+        created = meta.get('created') or ''
+        strict = created >= '2026-12-18'
+        if not std:
+            errs.append('standards: cms-rules/%s.json stores.%s has no "standards" file (add client-standards/<client>.md)' % (meta.get('cms_rules'), store))
+        else:
+            ms = meta.get('standards') or {}
+            prob = None
+            if not ms: prob = 'meta.standards is missing: read %s first, then record {"file": "%s", "read": "YYYY-MM-DD"}' % (std, std)
+            elif ms.get('file') != std: prob = 'meta.standards.file is "%s" but this store\'s file is %s' % (ms.get('file'), std)
+            elif not re.match(r'^\d{4}-\d{2}-\d{2}$', ms.get('read') or ''): prob = 'meta.standards.read must be the date the file was read (YYYY-MM-DD)'
+            if prob: (errs if strict else notes).append(('standards: ' if strict else 'WARN (older review, standards rule from 2026-12-18): ') + prob)
+            sd = os.environ.get('CLIENT_STANDARDS_DIR') or ('/mnt/project-files' if os.path.isdir('/mnt/project-files/client-standards') else '')
+            if sd:
+                fp = os.path.join(sd, std) if not os.environ.get('CLIENT_STANDARDS_DIR') else os.path.join(sd, os.path.basename(std))
+                if not os.path.exists(fp): errs.append('standards: %s not found at %s' % (std, fp))
+        # FAQ source (O-5): one FAQPage per page, from the place this store uses.
+        faq_src = stores[store].get('faq_schema')
+        n_faq = len(re.findall(r'"@type"\s*:\s*(?:\[[^\]]*)?"faqpage"', body.lower()))
+        if faq_src == 'pm-box' and n_faq:
+            if policy == 'in-body': errs.append('faq: %s takes FAQPage from the PM "FAQ Schema" box; remove FAQPage from the body JSON-LD' % store)
+            else: notes.append('WARN: FAQPage in the body, but %s uses the PM "FAQ Schema" box (the body JSON-LD is stripped anyway)' % store)
+        if faq_src == 'in-graph' and n_faq:
+            notes.append('NOTE: FAQPage is in our @graph for %s: leave the PM "FAQ Schema" box EMPTY' % store)
+        # Meta pack (client standards): every package ships all of it.
+        pk = meta.get('paste')
+        if pk is not None and created >= '2026-12-17':
+            need = ['focus_keyphrase', 'meta_title', 'meta_description', 'meta_keywords', 'og_title', 'og_description', 'og_image']
+            miss = [k for k in need if not (pk.get(k) or '').strip()]
+            if miss: (errs if strict else notes).append(('meta pack: ' if strict else 'WARN (meta pack FAILs from 2026-12-18): ') + 'missing paste.' + ', paste.'.join(miss))
+            lw = []
+            L = lambda k: len((pk.get(k) or '').strip())
+            if L('meta_title') > 60: lw.append('meta_title %d > 60' % L('meta_title'))
+            if L('meta_description') and not 140 <= L('meta_description') <= 155: lw.append('meta_description %d not 140-155' % L('meta_description'))
+            if L('og_title') > 65: lw.append('og_title %d > 65' % L('og_title'))
+            if L('og_description') and not 120 <= L('og_description') <= 160: lw.append('og_description %d not 120-160' % L('og_description'))
+            nk = len([k for k in (pk.get('meta_keywords') or '').split(',') if k.strip()])
+            if nk and not 10 <= nk <= 15: lw.append('%d meta keywords, not 10-15' % nk)
+            if lw: notes.append('WARN meta pack: ' + '; '.join(lw))
         # Dealer brand (Sean 12/13): the page must use the dealer's own colours and show a visible breadcrumb.
         brand = stores[store].get('brand')
         if brand:
@@ -144,6 +191,7 @@ except Exception as e:
 with tempfile.NamedTemporaryFile('w', suffix='.html', delete=False, encoding='utf-8') as tf:
     tf.write(body); tmp = tf.name
 cmd = [sys.executable, os.path.join(root, 'tools', 'paste_gate.py'), tmp, '--cms', meta.get('cms_rules') or 'dealer-com']
+if meta.get('created'): cmd += ['--created', meta['created']]
 title = (meta.get('paste') or {}).get('post_title')
 if title: cmd += ['--title', title]
 gate = subprocess.run(cmd, capture_output=True, text=True)

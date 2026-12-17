@@ -1,7 +1,7 @@
 {
   "id": "pixelmotion",
   "label": "PixelMotion (pm-motors-plugin)",
-  "cms_notes": "WordPress-based. Paste into the single Custom HTML block, Text tab only, as ONE line (no newlines: wpautop turns them into <br>). The theme prints no post title, so our content owns the H1 and breadcrumb. The theme forces div/p/li to #333 14px: pin color, size, weight and a ratio line-height inline. FAQPage JSON-LD comes from the 'FAQ Schema' box, so never put FAQPage in our @graph. Clear the PM cache after every update. Verified 2026-11-27/28.",
+  "cms_notes": "WordPress-based. Paste into the single Custom HTML block, Text tab only, as ONE line (no newlines: wpautop turns them into <br>). The theme prints no post title, so our content owns the H1 and breadcrumb. The theme forces div/p/li to #333 14px: pin color, size, weight and a ratio line-height inline. Where FAQPage JSON-LD comes from is set per store (stores.<store>.faq_schema): RC uses the PM 'FAQ Schema' box, Weekley keeps FAQPage in our @graph with the box EMPTY (Sean 12/17). Clear the PM cache after every update. Verified 2026-11-27/28.",
   "allowed_tags": [
     "h1",
     "p",
@@ -53,7 +53,9 @@
     ],
     "flag_tags": [
       "br"
-    ]
+    ],
+    "preview_css": "div,p,li{color:#333;font-size:14px}",
+    "preview_css_note": "The PM theme forces div/p/li to #333 14px (O-9). The CMS-saved preview applies it, so text without inline color/size shows what the live page will do."
   },
   "stores": {
     "rc": {
@@ -70,7 +72,24 @@
         ],
         "notes": "RC strips JSON-LD from page content; JSON-LD goes via Val. RC strips overflow-x and the list-style shorthand; overflow and list-style-type survive."
       },
-      "json_ld": "via-val"
+      "json_ld": "via-val",
+      "site": "https://www.gorcauto.com",
+      "phone": "(304) 387-3100",
+      "standards": "client-standards/rc-cdjr.md",
+      "standards_note": "Path in the project folder (/mnt/project-files/), NOT in this public repo. Read it before any work for this store (PS-17); update it in the same turn when a fact is learned.",
+      "faq_schema": "pm-box",
+      "faq_note": "FAQ pairs go in the PM 'FAQ Schema' box (our JSON-LD is stripped on RC; Val adds the rest). FAQs stay visible as H3/H4 + P, never drop-downs.",
+      "paste_steps": [
+        "Before pasting: the paste file must pass tools/paste_gate.py (starts with <div>, no doctype/html/head/body/title/meta/style/H1). Only files named *_PASTE-INTO-<CMS>.html are pasted; DO-NOT-PASTE_* files are previews. The gate also fails a first headline (hero line or first H2) that repeats the page title (O-13).",
+        "New post: paste the Post title into the title field (the theme does not print it; our body carries the H1).",
+        "Set the Publish date before saving: it sets the /YYYY/MM/DD/ part of the URL. Match the JSON-LD dates.",
+        "Set the slug.",
+        "Add a Custom HTML block, Text tab only, and paste the Body as one line. Never use Visual mode.",
+        "Fill every meta box: Meta Title, Meta Description, Meta Keywords, Facebook title + description + image, Twitter title + description + image, and the Excerpt. Copy each from the paste panel (boxes get crossed: on 12/17 Weekley's Meta Keywords held the description and the FB image was empty).",
+        "Paste each FAQ question and answer into the 'FAQ Schema' box (RC: our JSON-LD is stripped; send the rest of the schema to Val).",
+        "Save, then PM Clear Cache.",
+        "Open the live URL: one H1, breadcrumb, FAQs as headings, no line-break gaps. View source: every meta box shows the right text (keywords, og:image, twitter:*). Mark PASTED in the tracker."
+      ]
     },
     "weekley": {
       "label": "Weekley CDJR",
@@ -78,12 +97,29 @@
         "strip_json_ld": false,
         "strip_css": []
       },
-      "json_ld": "in-body"
+      "json_ld": "in-body",
+      "site": "https://www.weekleychryslerdodgejeep.com",
+      "phone": "(419) 883-2461",
+      "standards": "client-standards/weekley-cdjr.md",
+      "standards_note": "Path in the project folder (/mnt/project-files/), NOT in this public repo. Read it before any work for this store (PS-17); update it in the same turn when a fact is learned.",
+      "faq_schema": "in-graph",
+      "faq_note": "Settled 12/17 (Weekley standards): FAQPage stays in OUR @graph and the PM 'FAQ Schema' box stays EMPTY. Overrides faq_rule.",
+      "paste_steps": [
+        "Before pasting: the paste file must pass tools/paste_gate.py (starts with <div>, no doctype/html/head/body/title/meta/style/H1). Only files named *_PASTE-INTO-<CMS>.html are pasted; DO-NOT-PASTE_* files are previews. The gate also fails a first headline (hero line or first H2) that repeats the page title (O-13).",
+        "New post: paste the Post title into the title field (the theme does not print it; our body carries the H1).",
+        "Set the Publish date before saving: it sets the /YYYY/MM/DD/ part of the URL. Match the JSON-LD dates.",
+        "Set the slug.",
+        "Add a Custom HTML block, Text tab only, and paste the Body as one line. Never use Visual mode.",
+        "Fill every meta box: Meta Title, Meta Description, Meta Keywords, Facebook title + description + image, Twitter title + description + image, and the Excerpt. Copy each from the paste panel (boxes get crossed: on 12/17 Weekley's Meta Keywords held the description and the FB image was empty).",
+        "Leave the 'FAQ Schema' box EMPTY: FAQPage ships in our JSON-LD (Weekley, settled 12/17). A filled box makes a second FAQPage.",
+        "Save, then PM Clear Cache.",
+        "Open the live URL: one H1, breadcrumb, FAQs as headings, no line-break gaps. View source: every meta box shows the right text (keywords, og:image, twitter:*). Mark PASTED in the tracker."
+      ]
     }
   },
   "own_h1": true,
   "h1_rule": "Exactly one H1 per page, in our content, followed by the breadcrumb.",
-  "faq_rule": "FAQs as H3 question + P answer in the body; FAQPage JSON-LD only from the PM 'FAQ Schema' box.",
+  "faq_rule": "FAQs as H3 question + P answer in the body. One FAQPage per page (O-5). Its source is per store (stores.<store>.faq_schema): 'pm-box' = only the PM 'FAQ Schema' box (RC); 'in-graph' = only our @graph, box left empty (Weekley).",
   "verified": {
     "date": "2026-11-28",
     "by": "Alpha (Treg/Firecrawl P-004, browser 11/27)",
@@ -99,12 +135,13 @@
     "Set the Publish date before saving: it sets the /YYYY/MM/DD/ part of the URL. Match the JSON-LD dates.",
     "Set the slug.",
     "Add a Custom HTML block, Text tab only, and paste the Body as one line. Never use Visual mode.",
-    "Fill Meta Title, Meta Description, Meta Keywords, Facebook title and description, and the Excerpt.",
+    "Fill every meta box: Meta Title, Meta Description, Meta Keywords, Facebook title + description + image, Twitter title + description + image, and the Excerpt. Copy each from the paste panel (boxes get crossed: on 12/17 Weekley's Meta Keywords held the description and the FB image was empty).",
     "Paste each FAQ question and answer into the 'FAQ Schema' box.",
     "Save, then PM Clear Cache.",
-    "Open the live URL: one H1, breadcrumb, FAQs as headings, no line-break gaps. Mark PASTED in the tracker."
+    "Open the live URL: one H1, breadcrumb, FAQs as headings, no line-break gaps. View source: every meta box shows the right text (keywords, og:image, twitter:*). Mark PASTED in the tracker."
   ],
   "content_rules": {
     "first_headline_must_not_repeat_title": true
-  }
+  },
+  "prints_title_h1": false
 }

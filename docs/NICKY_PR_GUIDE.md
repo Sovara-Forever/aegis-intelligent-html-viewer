@@ -38,7 +38,8 @@ reviews/index.json          the list of every review (one entry per folder)
 cms-rules/<cms>.json        what each CMS keeps or strips (read it, do not change it without Sean)
 tools/paste_gate.py         the paste gate: PASS or FAIL on a paste body
 tools/review_check.py       runs every check on one review folder, including the paste gate
-docs/AGENT_RULES.md         the content rules (v3.1 overrides first, then O-1 to O-13)
+docs/AGENT_RULES.md         the content rules (v3.1 overrides first, then O-1 to O-14)
+CLAUDE.md                   repo working rules: client standards first, store -> CMS -> standards map
 CHANGELOG.md                one entry per PR, newest first
 ```
 
@@ -51,19 +52,20 @@ CHANGELOG.md                one entry per PR, newest first
 
 ## 6. Workflow A: a new review page
 
-1. **Start from the Tracker row.** Read the Actions row (title, platform, Request ID, Week of, Post title (H1), Meta title, Meta description, Primary keyword). If there is no row, stop and ask Sean or Alpha to add one first.
-2. **Branch from the latest `main`.**
-3. **Copy a recent review folder of the same CMS** (Dealer.com: a Gen Ford one; DealerOn: Moses or McHugh; Pixel Motion: RC or Weekley; WordPress Divi: KBW; Base44: J3). Rename it to your new slug.
-4. **index.html:** change only the `<title>` text.
-5. **page.html:** replace everything between the two markers with your body. Keep the markers exactly as they are. New folders use `<!--PASTE-BODY-START-->`/`<!--PASTE-BODY-END-->`. Older folders (October and November) use `<!-- PAGE CONTENT BEGINS -->`/`<!-- PAGE CONTENT ENDS -->`: leave those as they are, the checker accepts both. In an old-style folder the sha256 covers the whole page.html, and `--fix-sha` handles that for you.
+1. **Read the client standards first (PS-17, O-14).** Every store has one read-first file in the project folder, `client-standards/<client>.md` (the map is in `CLAUDE.md`). Read it before anything else and record it in `meta.json` as `"standards": {"file": "client-standards/<client>.md", "read": "YYYY-MM-DD"}`. If you can't open it, ask Sean or Alpha for it; don't build from memory. When you learn a new fact about the account, tell Alpha so the file is updated the same day.
+2. **Start from the Tracker row.** Read the Actions row (title, platform, Request ID, Week of, Post title (H1), Meta title, Meta description, Primary keyword). If there is no row, stop and ask Sean or Alpha to add one first.
+3. **Branch from the latest `main`.**
+4. **Copy a recent review folder of the same CMS** (Dealer.com: a Gen Ford one; DealerOn: Moses or McHugh; Pixel Motion: RC or Weekley; WordPress Divi: KBW; Base44: J3). Rename it to your new slug.
+5. **index.html:** change only the `<title>` text.
+6. **page.html:** replace everything between the two markers with your body. Keep the markers exactly as they are. New folders use `<!--PASTE-BODY-START-->`/`<!--PASTE-BODY-END-->`. Older folders (October and November) use `<!-- PAGE CONTENT BEGINS -->`/`<!-- PAGE CONTENT ENDS -->`: leave those as they are, the checker accepts both. In an old-style folder the sha256 covers the whole page.html, and `--fix-sha` handles that for you.
    **CMS per client:** `meta.cms_rules` must be the CMS file that lists the store under `stores` (rc and weekley = `pixel-motion`, genford and holman = `dealer-com`, moses and mchugh = `dealeron`, kbw, sip and logan = `wordpress-divi` (WordPress; SIP and Logan builders not confirmed yet), j3 = `base44`). The checker fails if they don't match. Each store's `json_ld` says where structured data goes: `in-body`, `via-val` (RC: Val adds it, never in the body), `none`, or `unverified` (confirm on the live page). A page with no JSON-LD is fine.
-6. **meta.json:** set `slug` (= folder name), `title`, `store`, `store_label`, `cms`, `cms_rules`, `post_id` ("new (not pasted)"), `created`, `status: "draft"`, and the whole `paste` block: `post_title`, `slug`, `publish_date`, `expected_url`, `category`, `meta_title`, `meta_description`, `meta_keywords`, `og_title`, `og_description`, `excerpt`, `faq`, `steps`.
-7. **notes.md:** what the page is, its sources, and a "Still open" list.
-8. **reviews/index.json:** add one entry: `slug`, `client`, `store`, `page_id`, `date` (publish date), `status`, `side_by_side: false`, `url` (the GitHub Pages review link).
-9. **Run the checks:** `python3 tools/review_check.py reviews/<slug>/ --fix-sha`, then again without `--fix-sha`. It must say PASS, except that a FAIL for open owner claims is expected while yellow marks wait on the owner (say so in the PR).
-10. **CHANGELOG.md:** add a dated entry at the top: what changed and why.
-11. **Commit, push your branch, open the PR** with the template in section 9.
-12. **Tell Sean and Alpha:** add a Run Log row on the Tracker with the PR link, and put the review link in the Actions row's "Preview link (review page)" column.
+7. **meta.json:** set `slug` (= folder name), `title`, `store`, `store_label`, `cms`, `cms_rules`, `post_id` ("new (not pasted)"), `created`, `status: "draft"`, `standards`, and the whole `paste` block: `post_title`, `slug`, `publish_date`, `expected_url`, `category`, `focus_keyphrase`, `meta_title`, `meta_description`, `meta_keywords`, `og_title`, `og_description`, `og_image`, `twitter_title`, `twitter_description`, `excerpt`, `faq`, `steps`.
+8. **notes.md:** what the page is, its sources, and a "Still open" list.
+9. **reviews/index.json:** add one entry: `slug`, `client`, `store`, `page_id`, `date` (publish date), `status`, `side_by_side: false`, `url` (the GitHub Pages review link).
+10. **Run the checks:** `python3 tools/review_check.py reviews/<slug>/ --fix-sha`, then again without `--fix-sha`. It must say PASS, except that a FAIL for open owner claims is expected while yellow marks wait on the owner (say so in the PR).
+11. **CHANGELOG.md:** add a dated entry at the top: what changed and why.
+12. **Commit, push your branch, open the PR** with the template in section 9.
+13. **Tell Sean and Alpha:** add a Run Log row on the Tracker with the PR link, and put the review link in the Actions row's "Preview link (review page)" column.
 
 ## 7. Workflow B: fixing an existing review
 

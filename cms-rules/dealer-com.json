@@ -41,11 +41,21 @@
   "stores": {
     "genford": {
       "label": "Generations Ford (generationsford.com)",
-      "json_ld": "in-body"
+      "json_ld": "in-body",
+      "site": "https://www.generationsford.com",
+      "phone": "(304) 562-3315",
+      "blog_url": "/blog/YYYY/<month>/D/<slug>.htm; offers /promotions/new/<slug>.htm",
+      "standards": "client-standards/generations-ford.md",
+      "standards_note": "Path in the project folder (/mnt/project-files/), NOT in this public repo. Read it before any work for this store (PS-17); update it in the same turn when a fact is learned."
     },
     "holman": {
       "label": "Holman GMC (Holman Motors Inc., holmangmc.com)",
-      "json_ld": "in-body"
+      "json_ld": "in-body",
+      "site": "https://www.holmangmc.com",
+      "phone": "(513) 752-3123",
+      "blog_url": "/blog/YYYY/<month>/D/<slug>.htm; offers /promotions/new/<slug>.htm",
+      "standards": "client-standards/holman-gmc.md",
+      "standards_note": "Path in the project folder (/mnt/project-files/), NOT in this public repo. Read it before any work for this store (PS-17); update it in the same turn when a fact is learned."
     }
   },
   "verified": {
@@ -56,7 +66,8 @@
       "Gen Ford A-038"
     ],
     "unverified": [
-      "tables"
+      "tables",
+      "img (used on the Gen Ford Dealer Select review; confirm it survives on the live page, then add it to allowed_tags)"
     ]
   },
   "paste_steps": [
@@ -70,5 +81,6 @@
   ],
   "content_rules": {
     "first_headline_must_not_repeat_title": true
-  }
+  },
+  "prints_title_h1": true
 }
