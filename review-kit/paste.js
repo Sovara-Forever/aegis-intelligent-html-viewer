@@ -35,13 +35,13 @@
   add('Expected URL',p.expected_url,null);
   add('Category',p.category,null);
   add('Focus keyphrase',p.focus_keyphrase,null,'One per page; must differ from sibling pages (no cannibalization).');
-  add('Meta title',p.meta_title,60);
+  add('Meta title',p.meta_title,59,'Under 60 characters.');
   add('Meta description',p.meta_description,[140,155]);
   add('Meta keywords',p.meta_keywords,null,'Comma list.',[10,15]);
-  add('Facebook / OG title',p.og_title,65);
+  add('Facebook / OG title',p.og_title,64,'Under 65 characters.');
   add('Facebook / OG description',p.og_description,[120,160]);
   add('Facebook / OG image URL',p.og_image,null,'Site-hosted image. Paste into the FB image box (and Twitter image where the CMS has one).');
-  add('Twitter title',p.twitter_title,65);
+  add('Twitter title',p.twitter_title,64);
   add('Twitter description',p.twitter_description,[120,160]);
   add('Facebook keywords (comma-separated)',p.og_keywords,null);
   add('Excerpt',p.excerpt,300);

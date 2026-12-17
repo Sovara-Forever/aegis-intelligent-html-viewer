@@ -45,7 +45,7 @@ J Turner (ads only) and Northside (prospect) have no site work here. A new store
 python3 tools/review_check.py reviews/<slug>/ --fix-sha   # after a deliberate body change
 python3 tools/review_check.py reviews/<slug>/              # must say PASS
 ```
-It runs `tools/paste_gate.py` with the store's CMS, the store's JSON-LD and FAQ policy, brand and link-host rules, the standards record and the meta pack (focus keyphrase, meta title <=60, description 140-155, 10-15 keywords, OG title <=65, OG description 120-160, OG image).
+It runs `tools/paste_gate.py` with the store's CMS, the store's JSON-LD and FAQ policy, brand and link-host rules, the standards record and the meta pack (focus keyphrase, meta title under 60, description 140-155, 10-15 keywords, OG title under 65, OG description 120-160, OG image).
 The review page (`review-kit/`) shows the CMS-saved approximation: CMS-printed H1, theme defaults, stripped JSON-LD or CSS per store, and the paste panel with every meta box. It is an approximation: confirm on the live page, then log the result in the standards file.
 
 ## 5. Workflow and PRs

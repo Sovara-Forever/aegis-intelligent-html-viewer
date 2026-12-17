@@ -12,8 +12,8 @@
 # records that it was read; FAIL from 2026-12-18 (WARN before). If the project folder is mounted (or CLIENT_STANDARDS_DIR
 # is set), the file must exist there.
 # FAQ source (O-5): stores.<store>.faq_schema "pm-box" = FAQPage only from the PM box; "in-graph" = only our @graph, box empty.
-# Meta pack (client standards, every package): focus keyphrase, meta title <=60, description 140-155, 10-15 comma keywords,
-# OG title <=65, OG description 120-160, OG image. Missing fields FAIL from 2026-12-18; lengths and counts WARN.
+# Meta pack (client standards, every package): focus keyphrase, meta title under 60, description 140-155, 10-15 comma keywords,
+# OG title under 65, OG description 120-160, OG image. Missing fields FAIL from 2026-12-18; lengths and counts WARN.
 import sys, os, re, json, hashlib, subprocess, tempfile
 
 args = sys.argv[1:]
@@ -123,9 +123,9 @@ try:
             if miss: (errs if strict else notes).append(('meta pack: ' if strict else 'WARN (meta pack FAILs from 2026-12-18): ') + 'missing paste.' + ', paste.'.join(miss))
             lw = []
             L = lambda k: len((pk.get(k) or '').strip())
-            if L('meta_title') > 60: lw.append('meta_title %d > 60' % L('meta_title'))
+            if L('meta_title') >= 60: lw.append('meta_title %d, must be under 60' % L('meta_title'))
             if L('meta_description') and not 140 <= L('meta_description') <= 155: lw.append('meta_description %d not 140-155' % L('meta_description'))
-            if L('og_title') > 65: lw.append('og_title %d > 65' % L('og_title'))
+            if L('og_title') >= 65: lw.append('og_title %d, must be under 65' % L('og_title'))
             if L('og_description') and not 120 <= L('og_description') <= 160: lw.append('og_description %d not 120-160' % L('og_description'))
             nk = len([k for k in (pk.get('meta_keywords') or '').split(',') if k.strip()])
             if nk and not 10 <= nk <= 15: lw.append('%d meta keywords, not 10-15' % nk)

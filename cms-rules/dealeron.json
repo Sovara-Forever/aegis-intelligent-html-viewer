@@ -144,7 +144,8 @@
         "strip_json_ld": false,
         "notes": "Verified 12/13: the live A-006 post kept our @graph, so the preview keeps it too."
       },
-      "phone": "304-782-0993 (Cadillac sales)"
+      "phone": "304-782-0993 (Cadillac sales)",
+      "phone_note": "[ASSUMED] from the shipped Cadillac schema (Moses standards); confirm on the public site before quoting."
     }
   },
   "allowed_tags": [

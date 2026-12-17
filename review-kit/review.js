@@ -22,13 +22,13 @@
     h=stripCss(h,rules.strip_css); if(rules.wpautop) h=autop(h); return texturize(h,rules.wptexturize);}
   const saved=cmsSave(raw);
   const flags=(rules.flag_tags||[]).filter(t=>new RegExp('<'+t+'\\b','i').test(raw));
-  const so=(cms.stores||{})[meta.store]||{};
+  const so=(cms.stores||{})[meta.store]||{}, pth=('prints_title_h1' in so)?so.prints_title_h1:cms.prints_title_h1;
   $('rules').textContent='Rules: '+cms.label+(meta.store?' / '+meta.store:'')+(rules.strip_css&&rules.strip_css.length?' · strips '+rules.strip_css.join(', '):'')+(rules.strip_json_ld?' · strips JSON-LD':'')+
     (so.json_ld?' · JSON-LD: '+so.json_ld:'')+(so.faq_schema?' · FAQPage from: '+(so.faq_schema==='pm-box'?'PM FAQ Schema box':'our @graph (box empty)'):'')+
-    (cms.prints_title_h1?' · CMS prints the title as H1':'')+(flags.length?' · FLAG: '+flags.join(','):'')+(so.standards?' · Read first: '+so.standards+' (project folder)':'');
+    (pth?' · CMS prints the title as H1'+(pth==='unverified'?' (unverified for this store)':''):'')+(flags.length?' · FLAG: '+flags.join(','):'')+(so.standards?' · Read first: '+so.standards+' (project folder)':'');
   // CMS-saved view (12/17): CMSs that print the post title get it shown as the H1 above the body, so a hero that repeats it
   // (O-13) is visible; preview_css applies theme defaults the body must override inline (PM: div/p/li #333 14px).
-  const ttl=(meta.paste&&meta.paste.post_title&&cms.prints_title_h1)?'<h1 style="font-size:30px;line-height:1.2;margin:0 0 14px;color:#111;font-family:Arial,sans-serif" title="Printed by the CMS, not part of the paste">'+meta.paste.post_title.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</h1>':'';
+  const ttl=(meta.paste&&meta.paste.post_title&&pth)?'<h1 style="font-size:30px;line-height:1.2;margin:0 0 14px;color:#111;font-family:Arial,sans-serif" title="Printed by the CMS, not part of the paste">'+(pth==='unverified'?'<span style="font-size:12px;background:#fff3c4;padding:2px 6px;margin-right:8px;vertical-align:middle">CMS H1 unverified</span>':'')+''+meta.paste.post_title.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</h1>':'';
   const wrap=(b,sv)=>'<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><base target="_blank"><style>body{margin:0;padding:12px;font-family:Arial,sans-serif;color:#111}img{max-width:100%;height:auto}'+(sv&&rules.preview_css?rules.preview_css:'')+'</style></head><body>'+(sv?ttl:'')+b+'</body></html>';
   let mode='saved'; const render=()=>{const d=wrap(mode==='saved'?saved:raw,mode==='saved'); $('desk').srcdoc=d; $('phone').srcdoc=d; $('mode').textContent='Showing: '+(mode==='saved'?'CMS-saved (approx.)':'Raw paste')+' · switch';};
   $('mode').onclick=()=>{mode=mode==='saved'?'raw':'saved';render();};
