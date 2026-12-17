@@ -1,0 +1,75 @@
+{
+ "slug": "2026-12-17-weekley-blog-used-car-timing-6d5b65",
+ "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+ "title": "Weekley blog: Best time to buy a used car in Ohio (new post), Dec 17",
+ "store": "weekley",
+ "store_label": "Weekley CDJR",
+ "cms": "Pixel Motion",
+ "cms_rules": "pixel-motion",
+ "post_id": "new post",
+ "live_url": "https://www.weekleychryslerdodgejeep.com/2026/12/17/best-time-to-buy-used-car-butler-oh/",
+ "sha256": "7a33f4216478c787aabfb2fa283540b89ff4385733e517565d6e9796b31e0917",
+ "created": "2026-12-17",
+ "status": "tested",
+ "side_by_side": false,
+ "paste": {
+  "status_note": "New year-end used-car guide. Seasonality from iSeeCars (2023 to Nov 2024 data), market from Cox Manheim Nov 2026, snow from NOAA normals, lot ranges from the Weekley SRP on 12/17. Names top in-stock MODELS with dated price ranges, not stock units (Sean 12/17). URL assumes a Dec 17, 2026 publish date: rebuild with the real date if it publishes another day.",
+  "post_title": "Best Time to Buy a Used Car in Ohio",
+  "slug": "best-time-to-buy-used-car-butler-oh",
+  "publish_date": "2026-12-17",
+  "expected_url": "https://www.weekleychryslerdodgejeep.com/2026/12/17/best-time-to-buy-used-car-butler-oh/",
+  "meta_title": "Best Time to Buy a Used Car in Ohio: Winter 2027 Guide",
+  "meta_description": "December and January are prime used-car months. See Weekley's winter 4x4 picks, a salt-belt inspection list and drive times from Butler, OH.",
+  "og_title": "Is Winter the Best Time to Buy a Used Car in Ohio?",
+  "og_description": "Year-end deals meet Ohio snow. Our Butler team picked winter-ready Jeeps, Rams and SUVs, plus what to check before you buy.",
+  "twitter_title": "Is Winter the Best Time to Buy a Used Car in Ohio?",
+  "twitter_description": "Year-end deals meet Ohio snow. Our Butler team picked winter-ready Jeeps, Rams and SUVs, plus what to check before you buy.",
+  "meta_keywords": "best time to buy a used car, best time of year to buy a used car, best months to buy a used car, cheapest month to buy a used car, best used suv for snow, used cars mansfield ohio, used cars mount vernon ohio, used cars ashland ohio, used jeep wrangler, used jeep grand cherokee for sale, used ram 1500, certified pre owned jeep, used 4x4 trucks for sale, used cars butler ohio, weekley chrysler dodge jeep",
+  "focus_keyphrase": "best time to buy a used car",
+  "og_image": "https://www.weekleychryslerdodgejeep.com/wp-content/uploads/2026/07/Comparison-LP-2.jpg",
+  "faq": [
+   {
+    "q": "What is the cheapest month to buy a used car?",
+    "a": "January. An iSeeCars study of more than 39 million used-car sales (2023 through November 2024) found deals 41.1% more likely in January than the yearly average, followed by December (32.5%) and February (31.8%). May and June were the worst."
+   },
+   {
+    "q": "Is December or January better for buying a used car in Ohio?",
+    "a": "Both are strong. New Year's Eve and New Year's Day were the single best days in the iSeeCars data (47.9% more likely to find a deal), and January was the best month. The Ohio catch: 4x4 SUVs and trucks are in peak demand once snow falls, so the biggest markdowns tend to show up on two-wheel-drive cars and vans."
+   },
+   {
+    "q": "Is MLK Day a good day to buy a used car?",
+    "a": "Yes. Martin Luther King Jr. Day (Monday, January 18, 2027) was the second-best day for used-car deals in the iSeeCars study, 43.3% more likely than average. Presidents' Day (February 15, 2027) came in at 37.6%."
+   },
+   {
+    "q": "Will used car prices drop this winter?",
+    "a": "Don't count on a big drop. Cox Automotive's Manheim Used Vehicle Value Index was 207.0 in November 2026, up 0.1% from October and 0.8% from a year earlier, so wholesale prices are basically flat. Cox says rising finance costs are the bigger thing to watch before tax season."
+   },
+   {
+    "q": "What should I check on a used car in an Ohio winter?",
+    "a": "Check the brake and fuel lines and the frame for salt rust, tread depth (at least 4/32 inch for snow), 4x4 engagement, a cold start, and the heat and defrost. Ask for the history report, and have an independent mechanic look at it if you want a second opinion."
+   },
+   {
+    "q": "How much is sales tax on a used car in Butler, Ohio?",
+    "a": "Butler is in Richland County, where the combined sales tax rate is 7.00%. In Ohio, a trade-in lowers the taxable price only when you buy a new vehicle, so on a used vehicle the tax applies to the full selling price."
+   },
+   {
+    "q": "What fees will I see on a Weekley used vehicle?",
+    "a": "Our online Final Price already includes the $398 documentation fee. Our website notes that a negotiable administration fee of up to $115 may be added. Sales tax and title and registration fees are extra."
+   },
+   {
+    "q": "Can I trade in my car at Weekley?",
+    "a": "Yes. You can get a Kelley Blue Book Instant Cash Offer on our used inventory pages with your VIN or license plate, then apply it to your next vehicle or sell it to us outright."
+   }
+  ],
+  "steps": [
+   "PixelMotion > Posts > Add New; title 'Best Time to Buy a Used Car in Ohio' (the theme does not show it; the paste owns the H1)",
+   "Set the slug to best-time-to-buy-used-car-butler-oh",
+   "Add one Custom HTML block and paste the body (one line, between the PASTE-BODY markers)",
+   "Yoast panel: focus keyphrase, SEO title, meta description; Meta SEO/FB fields from this meta; featured image Comparison-LP-2.jpg",
+   "Publish today, Dec 17 (or tell Alpha the real date so the URL and schema dates get rebuilt), then PM Clear Cache",
+   "Open the live URL: one H1, breadcrumb under it, calendar table fits on a phone, the four Shop links open used inventory",
+   "Tell Alpha 'I published the used-car guide'"
+  ],
+  "keyword_basis": "Treg DataForSEO, 12/17/2026: best time to buy a used car 2,900/mo US (Nov 5,400, KD 0); best time of year to buy a used car 1,600; best months to buy a used car 880; best used suv for snow 30. Ohio (cache 12/16): used jeep wrangler 1,300; used cars mansfield ohio 590; used ram 1500 390; used jeep grand cherokee for sale 320; used cars mount vernon ohio 170; used cars ashland ohio 140. Mansfield SERP: Weekley absent from local pack and organic for used cars mansfield ohio; PAA asks cheapest month; AI Overview for snow SUVs names Grand Cherokee 4WD and cites dealer blogs."
+ }
+}
