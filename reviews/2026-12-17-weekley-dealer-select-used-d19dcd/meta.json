@@ -1,0 +1,122 @@
+{
+ "slug": "2026-12-17-weekley-dealer-select-used-d19dcd",
+ "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+ "title": "Weekley Dealer Select used (Butler OH): 8-pick rebuild, Dec 17",
+ "store": "weekley",
+ "store_label": "Weekley CDJR",
+ "cms": "Pixel Motion",
+ "cms_rules": "pixel-motion",
+ "post_id": "4440 (live)",
+ "live_url": "https://www.weekleychryslerdodgejeep.com/dealer-select-used-butler-oh/",
+ "sha256": "129fea99e36e70622686f19131cc3f12860cca6d8c4002b08faf0eeaea7a53b4",
+ "created": "2026-12-17",
+ "status": "draft",
+ "side_by_side": false,
+ "paste": {
+  "status_note": "Full rebuild of the live Dealer Select used page from Stage 1 review + Stage 2 structure. 8 picks verified on live VDPs 12/16-17. FAQPage stays in our @graph (Sean's pick on the decision card); leave the PM FAQ Schema box EMPTY so FAQPage is not duplicated. Staff emails removed from schema.",
+  "post_title": "Dealer Select: Pre-Owned Vehicles in Butler, OH",
+  "slug": "dealer-select-used-butler-oh",
+  "publish_date": "2026-09-06 (keep)",
+  "expected_url": "https://www.weekleychryslerdodgejeep.com/dealer-select-used-butler-oh/",
+  "meta_title": "Hand-Picked Used Jeep & RAM in Butler, OH | Weekley CDJR",
+  "meta_description": "Erik Schneeg's hand-picked used Jeep and RAM 4WDs in Butler, including Stellantis Certified units. Final Prices include the doc fee. Near Mansfield.",
+  "og_title": "Hand-Picked Used Jeep & RAM in Butler, OH",
+  "og_description": "Eight 4WD Jeep and RAM picks from Erik Schneeg, five of them certified. Final Prices include the $398 doc fee.",
+  "og_image": "https://images.otf3.pixelmotiondemo.com/800x600/p5kZu-20261206002313.jpg",
+  "faq": [
+   {
+    "q": "What do I pay beyond the Final Price on a used vehicle?",
+    "a": "Every Final Price on this page already includes our $398 documentary fee. Sales tax, title and plates come on top, and Ohio charges sales tax at the rate of the county where you live (Richland County is 7.00%). Ask Erik for an itemized out-the-door worksheet before you sign."
+   },
+   {
+    "q": "Does my trade-in lower the sales tax on a used vehicle in Ohio?",
+    "a": "No. Ohio's trade-in tax credit applies only when you buy a new motor vehicle, so a used purchase is taxed on its full price. Your trade still lowers the amount you finance or pay at signing."
+   },
+   {
+    "q": "Which of these picks are certified, and what does that include?",
+    "a": "Stock 4374, 4469, 4446 and 4441 are Stellantis Certified: a 7-year/100,000-mile Powertrain Limited Warranty plus 3-month/3,000-mile Extended Care Premium coverage. Stock 4461 is Certified GO, a shorter program with 3-month/3,000-mile coverage. Ask for the written coverage sheet on any unit."
+   },
+   {
+    "q": "Which pick is best for snow on the drive to Mansfield?",
+    "a": "All eight run 4WD. For a daily commute, the Grand Cherokee Altitude X (stock 4469) adds remote start and heated seats and wheel; for plowing or heavy towing, the Cummins RAM 2500 (stock 4461) adds a block heater and plow prep."
+   },
+   {
+    "q": "Can I get pre-approved before I drive in?",
+    "a": "Yes. Fill out our pre-approval form and Erik will have numbers ready on your pick when you arrive. Financing is subject to credit approval."
+   },
+   {
+    "q": "Does this Grand Cherokee L have second-row bucket seats?",
+    "a": "Yes. Stock 4374 has second-row bucket seats, so the third row is reached through the aisle between them instead of by folding a bench."
+   },
+   {
+    "q": "What does Certified add on stock 4374?",
+    "a": "It is a Stellantis Certified unit: a 7-year/100,000-mile Powertrain Limited Warranty plus 3-month/3,000-mile Extended Care Premium coverage. Ask Erik for the written certification sheet with the in-service date."
+   },
+   {
+    "q": "Do second- and third-row riders stay warm in this one?",
+    "a": "The second row has heated seats on stock 4267, a feature many three-row SUVs at this price skip."
+   },
+   {
+    "q": "Why is it about $10,000 less than stock 4374?",
+    "a": "It is three model years older, has about 29,000 more miles and is sold as a used vehicle, not as a certified one. Same Limited trim and same 3.6L V6 and Quadra-Trac I system."
+   },
+   {
+    "q": "Is stock 4469 set up to tow?",
+    "a": "Yes. It carries the factory Trailer Tow Package with a Class IV hitch and rear load leveling. Confirm your trailer weight against the rating in the owner's manual before you hook up."
+   },
+   {
+    "q": "Can I warm it up before I walk out on a January morning?",
+    "a": "Yes. The Altitude X package on this unit includes remote start plus heated front seats and a heated steering wheel."
+   },
+   {
+    "q": "Is this Cherokee 4WD?",
+    "a": "Yes. Stock 4445 is a 4WD Latitude Lux with Selec-Terrain, the dial that sets the drivetrain for snow, sand or mud."
+   },
+   {
+    "q": "Can it pull a small trailer?",
+    "a": "The build sheet lists no factory tow group on this unit, so treat it as a commuter. Ask us before you plan to tow with it."
+   },
+   {
+    "q": "Does this 5.7L HEMI have eTorque?",
+    "a": "Yes. The equipment list on stock 4446 shows the 5.7L HEMI V8 with eTorque, the mild-hybrid system that smooths stop-and-start driving."
+   },
+   {
+    "q": "Is it ready to pull a trailer?",
+    "a": "It has a Class IV hitch, an integrated trailer brake controller and an anti-spin rear axle from the factory."
+   },
+   {
+    "q": "How does a diesel start in an Ohio cold snap?",
+    "a": "Stock 4461 has the Cold Weather Group with an engine block heater and a winter grille cover. Plug it in overnight when temperatures drop."
+   },
+   {
+    "q": "Can I put a plow on it?",
+    "a": "It has the factory Heavy Duty Snow Plow Prep Group. Ask our service team about mounting and plow weight before you buy a blade."
+   },
+   {
+    "q": "Hard top or soft top?",
+    "a": "Stock 4441 has the 3-piece hard top, so the front panels come off for summer and the roof stays quiet in winter."
+   },
+   {
+    "q": "Is the turbo four strong enough?",
+    "a": "The 2.0L turbo makes 270 hp and pairs with an 8-speed automatic. Take it up the hills on OH-97 on your test drive and decide for yourself."
+   },
+   {
+    "q": "What makes this one a Rubicon?",
+    "a": "Locking differentials, an electronic front anti-roll bar disconnect, Selec-Speed hill descent control and mud-terrain tires, all listed on stock 4467."
+   },
+   {
+    "q": "Is 67,000 miles too many?",
+    "a": "It is a one-owner truck with a clean AutoCheck report. Ask for the service records and inspect the tires and the underside on a lift before you decide."
+   }
+  ],
+  "steps": [
+   "PixelMotion > Pages > Dealer Select used (page 4440) > Custom HTML block, Text tab only",
+   "Select all in the block and replace with the paste body (one line, everything between the PASTE-BODY markers)",
+   "Meta SEO: Meta Title, Meta Description, FB/Twitter title, description and image from this meta",
+   "FAQ Schema box: leave EMPTY (FAQPage ships in our JSON-LD)",
+   "Save, then PM Clear Cache",
+   "Open the live URL: one H1, breadcrumb under it, 8 cards with photos, FAQs as headings, no line-break gaps; run Rich Results Test",
+   "Tell Alpha 'I pasted this row'"
+  ]
+ }
+}
