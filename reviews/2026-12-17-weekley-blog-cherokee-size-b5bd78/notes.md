@@ -2,7 +2,7 @@
 
 - Date: 2026-12-17
 - Status: tested (Playwright at 344, 390, 673, 1280: no sideways scroll, 1 H1, 0 gray theme text, JSON-LD parses)
-- Expected URL: /2026/12/18/jeep-cherokee-vs-grand-cherokee-size-butler-oh/ (publish date assumed)
+- Expected URL: /2026/12/17/jeep-cherokee-vs-grand-cherokee-size-butler-oh/ (Sean publishes 12/17)
 
 ## Why this post
 - Targets jeep grand cherokee size (480/mo US) and jeep cherokee vs grand cherokee size (110/mo); the hub keeps jeep grand cherokee vs cherokee (590/mo), so no cannibalization.
