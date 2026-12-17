@@ -1,0 +1,71 @@
+{
+ "slug": "2026-12-17-weekley-blog-cherokee-size-b5bd78",
+ "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+ "title": "Weekley blog: Jeep Cherokee vs Grand Cherokee size (new post), Dec 17",
+ "store": "weekley",
+ "store_label": "Weekley CDJR",
+ "cms": "Pixel Motion",
+ "cms_rules": "pixel-motion",
+ "post_id": "new post",
+ "live_url": "https://www.weekleychryslerdodgejeep.com/2026/12/18/jeep-cherokee-vs-grand-cherokee-size-butler-oh/",
+ "sha256": "4fdea363827358d719f9f27d6b8e9b97af0e458ffe987e6583b097f8a4c04fd5",
+ "created": "2026-12-17",
+ "status": "tested",
+ "side_by_side": false,
+ "paste": {
+  "status_note": "New companion post to the 2027 hub. Size numbers from the Stellantis media spec sheets (2027 Grand Cherokee, 2026 Cherokee) and jeep.com (Grand Cherokee L cargo). URL assumes a Dec 18, 2026 publish date: rebuild with the real date if it publishes another day.",
+  "post_title": "Jeep Cherokee vs Grand Cherokee Size",
+  "slug": "jeep-cherokee-vs-grand-cherokee-size-butler-oh",
+  "publish_date": "2026-12-18 (assumed)",
+  "expected_url": "https://www.weekleychryslerdodgejeep.com/2026/12/18/jeep-cherokee-vs-grand-cherokee-size-butler-oh/",
+  "meta_title": "Jeep Cherokee vs Grand Cherokee Size: 2027 Chart | Weekley",
+  "meta_description": "Grand Cherokee is 5.4 in longer and 3.3 in taller than the Cherokee, with 4.1 cu ft more cargo. Garage, car-seat, cargo and towing fit, from Jeep specs.",
+  "og_title": "Cherokee or Grand Cherokee: Which Jeep Fits Your Garage?",
+  "og_description": "5.4 inches longer, 3.3 taller, 6,200 lb towing. See the real size gap, then bring your car seats to Weekley in Butler and test both.",
+  "meta_keywords": "jeep cherokee vs grand cherokee size, jeep grand cherokee size, jeep grand cherokee dimensions, jeep cherokee dimensions, grand cherokee cargo space, jeep cherokee cargo space, grand cherokee l third row, jeep grand cherokee towing capacity, will a grand cherokee fit in my garage, jeep dealer butler ohio, weekley cdjr",
+  "focus_keyphrase": "jeep cherokee vs grand cherokee size",
+  "og_image": "https://www.weekleychryslerdodgejeep.com/wp-content/uploads/2026/07/Comparison-LP-2.jpg",
+  "faq": [
+   {
+    "q": "Is the Jeep Grand Cherokee bigger than the Cherokee?",
+    "a": "Yes. The 2027 Grand Cherokee is 193.5 inches long, 5.4 inches longer than the Cherokee at 188.1 inches. It is also 3.3 inches taller and has 4.1 more cubic feet of cargo space behind the rear seat (37.7 vs 33.6)."
+   },
+   {
+    "q": "Do the Cherokee and Grand Cherokee both seat five?",
+    "a": "Yes. Both seat five with a rear bench. If you need six or seven seats, look at the three-row Grand Cherokee L, which seats up to seven with the second-row bench."
+   },
+   {
+    "q": "Which one fits better in a garage?",
+    "a": "The Cherokee, by a little. It is 5.4 inches shorter and 3.3 inches lower. With the mirrors out, the two are only 1 inch apart in width (84.6 vs 83.6 inches), so measure your door and the space in front of the car, not just the width."
+   },
+   {
+    "q": "Which one is easier to park and turn around?",
+    "a": "The Grand Cherokee has the tighter turning circle on paper: 38.0 feet curb to curb vs 40.3 feet for the Cherokee. The Cherokee is shorter, which helps in a tight parallel spot."
+   },
+   {
+    "q": "How much cargo space does the Grand Cherokee L have?",
+    "a": "Jeep lists 17.2 cubic feet behind the third row, 46.9 cubic feet with the third row folded and 84.6 cubic feet with the second and third rows folded."
+   },
+   {
+    "q": "Which one can tow a camper?",
+    "a": "The Grand Cherokee tows up to 6,200 lb when properly equipped. The Cherokee tows up to 3,500 lb, which covers a utility trailer, small boat or pop-up camper, but most travel trailers need the Grand Cherokee."
+   },
+   {
+    "q": "Can I test my car seats in both at Weekley?",
+    "a": "Yes. Bring your car seats to 50 Main St in Butler and we will install them in both so you can check the fit and the room left for front passengers. Call (419) 883-2461 to set it up."
+   }
+  ],
+  "steps": [
+   "PixelMotion > Posts > Add New; title 'Jeep Cherokee vs Grand Cherokee Size' (the theme does not show it; the paste owns the H1)",
+   "Set the slug to jeep-cherokee-vs-grand-cherokee-size-butler-oh",
+   "Add one Custom HTML block and paste the body (one line, between the PASTE-BODY markers)",
+   "Yoast panel: focus keyphrase, SEO title, meta description; Meta SEO/FB fields from this meta; featured image Comparison-LP-2.jpg",
+   "Publish on Dec 18 (or tell Alpha the real date so the URL and schema dates get rebuilt), then PM Clear Cache",
+   "Open the live URL: one H1, breadcrumb under it, size table fits on a phone, link to the hub works",
+   "Tell Alpha 'I published the size blog'"
+  ],
+  "keyword_basis": "Treg DataForSEO Labs, US, 12/17/2026: jeep grand cherokee vs cherokee 590/mo (720 Aug-Nov, CPC $6.21), jeep grand cherokee size 480, jeep cherokee vs grand cherokee size 110, 2026 cherokee vs grand cherokee 40, jeep grand cherokee trim levels 2,900. Google AI Mode (Mansfield) answer leads with towing, 37 mpg, standard 4x4, price and 2 vs 3 rows, then asks about passengers, car seats, cargo and towing.",
+  "twitter_title": "Cherokee or Grand Cherokee: Which Jeep Fits Your Garage?",
+  "twitter_description": "5.4 inches longer, 3.3 taller, 6,200 lb towing. See the real size gap, then bring your car seats to Weekley in Butler and test both."
+ }
+}
