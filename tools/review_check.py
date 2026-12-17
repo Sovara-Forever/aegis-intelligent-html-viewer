@@ -13,7 +13,7 @@
 # is set), the file must exist there.
 # FAQ source (O-5): stores.<store>.faq_schema "pm-box" = FAQPage only from the PM box; "in-graph" = only our @graph, box empty.
 # Meta pack (client standards, every package): focus keyphrase, meta title under 60, description 140-155, 10-15 comma keywords,
-# OG title under 65, OG description 120-160, OG image. Missing fields FAIL from 2026-12-18; lengths and counts WARN.
+# OG title under 65, OG description 120-160, OG image (not on PixelMotion: images only in the HTML, Sean 12/17). Missing fields FAIL from 2026-12-18; lengths and counts WARN.
 import sys, os, re, json, hashlib, subprocess, tempfile
 
 args = sys.argv[1:]
@@ -119,6 +119,8 @@ try:
         pk = meta.get('paste')
         if pk is not None and created >= '2026-12-17':
             need = ['focus_keyphrase', 'meta_title', 'meta_description', 'meta_keywords', 'og_title', 'og_description', 'og_image']
+            # PixelMotion (Sean 12/17): pictures live only in the HTML; no Upload image box, so no OG image to supply.
+            if ((cms.get('content_rules') or {}).get('images') or {}).get('html_only'): need.remove('og_image')
             miss = [k for k in need if not (pk.get(k) or '').strip()]
             if miss: (errs if strict else notes).append(('meta pack: ' if strict else 'WARN (meta pack FAILs from 2026-12-18): ') + 'missing paste.' + ', paste.'.join(miss))
             lw = []

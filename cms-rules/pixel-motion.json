@@ -85,10 +85,10 @@
         "Set the Publish date before saving: it sets the /YYYY/MM/DD/ part of the URL. Match the JSON-LD dates.",
         "Set the slug.",
         "Add a Custom HTML block, Text tab only, and paste the Body as one line. Never use Visual mode.",
-        "Fill every meta box: Meta Title, Meta Description, Meta Keywords, Facebook title + description + image, Twitter title + description + image, and the Excerpt. Copy each from the paste panel (boxes get crossed: on 12/17 Weekley's Meta Keywords held the description and the FB image was empty).",
+        "Fill the text meta boxes: Meta Title, Meta Description, Meta Keywords, Facebook title + description, Twitter title + description, and the Excerpt. Copy each from the paste panel (boxes get crossed: on 12/17 Weekley's Meta Keywords held the description). Leave every 'Upload image' box empty: pictures go only in the HTML (Sean 12/17).",
         "Paste each FAQ question and answer into the 'FAQ Schema' box (RC: our JSON-LD is stripped; send the rest of the schema to Val).",
         "Save, then PM Clear Cache.",
-        "Open the live URL: one H1, breadcrumb, FAQs as headings, no line-break gaps. View source: every meta box shows the right text (keywords, og:image, twitter:*). Mark PASTED in the tracker."
+        "Open the live URL: one H1, breadcrumb, FAQs as headings, images load from the HTML, no line-break gaps. View source: every text meta box shows the right text (keywords, og/twitter title and description). Mark PASTED in the tracker."
       ]
     },
     "weekley": {
@@ -110,10 +110,10 @@
         "Set the Publish date before saving: it sets the /YYYY/MM/DD/ part of the URL. Match the JSON-LD dates.",
         "Set the slug.",
         "Add a Custom HTML block, Text tab only, and paste the Body as one line. Never use Visual mode.",
-        "Fill every meta box: Meta Title, Meta Description, Meta Keywords, Facebook title + description + image, Twitter title + description + image, and the Excerpt. Copy each from the paste panel (boxes get crossed: on 12/17 Weekley's Meta Keywords held the description and the FB image was empty).",
+        "Fill the text meta boxes: Meta Title, Meta Description, Meta Keywords, Facebook title + description, Twitter title + description, and the Excerpt. Copy each from the paste panel (boxes get crossed: on 12/17 Weekley's Meta Keywords held the description). Leave every 'Upload image' box empty: pictures go only in the HTML (Sean 12/17).",
         "Leave the 'FAQ Schema' box EMPTY: FAQPage ships in our JSON-LD (Weekley, settled 12/17). A filled box makes a second FAQPage.",
         "Save, then PM Clear Cache.",
-        "Open the live URL: one H1, breadcrumb, FAQs as headings, no line-break gaps. View source: every meta box shows the right text (keywords, og:image, twitter:*). Mark PASTED in the tracker."
+        "Open the live URL: one H1, breadcrumb, FAQs as headings, images load from the HTML, no line-break gaps. View source: every text meta box shows the right text (keywords, og/twitter title and description). Mark PASTED in the tracker."
       ]
     }
   },
@@ -135,13 +135,19 @@
     "Set the Publish date before saving: it sets the /YYYY/MM/DD/ part of the URL. Match the JSON-LD dates.",
     "Set the slug.",
     "Add a Custom HTML block, Text tab only, and paste the Body as one line. Never use Visual mode.",
-    "Fill every meta box: Meta Title, Meta Description, Meta Keywords, Facebook title + description + image, Twitter title + description + image, and the Excerpt. Copy each from the paste panel (boxes get crossed: on 12/17 Weekley's Meta Keywords held the description and the FB image was empty).",
+    "Fill the text meta boxes: Meta Title, Meta Description, Meta Keywords, Facebook title + description, Twitter title + description, and the Excerpt. Copy each from the paste panel (boxes get crossed: on 12/17 Weekley's Meta Keywords held the description). Leave every 'Upload image' box empty: pictures go only in the HTML (Sean 12/17).",
     "Paste each FAQ question and answer into the 'FAQ Schema' box.",
     "Save, then PM Clear Cache.",
-    "Open the live URL: one H1, breadcrumb, FAQs as headings, no line-break gaps. View source: every meta box shows the right text (keywords, og:image, twitter:*). Mark PASTED in the tracker."
+    "Open the live URL: one H1, breadcrumb, FAQs as headings, images load from the HTML, no line-break gaps. View source: every text meta box shows the right text (keywords, og/twitter title and description). Mark PASTED in the tracker."
   ],
   "content_rules": {
-    "first_headline_must_not_repeat_title": true
+    "first_headline_must_not_repeat_title": true,
+    "images": {
+      "rule": "Sean 12/17: on PixelMotion every picture is an image URL inside the HTML body. Never use any 'Upload image' box (featured image, Facebook/OG image, Twitter image or any other).",
+      "html_only": true,
+      "upload_boxes": "leave empty",
+      "enforced_from": "2026-12-17"
+    }
   },
   "prints_title_h1": false
 }

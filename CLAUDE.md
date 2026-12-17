@@ -33,7 +33,7 @@ J Turner (ads only) and Northside (prospect) have no site work here. A new store
 
 ## 3. What each CMS needs (short; the JSON files are the source)
 
-- **PixelMotion** (`pixel-motion.json`): our body owns exactly one H1 + visible breadcrumb; ONE line, no `<br>`, no `<style>`; inline color/size/weight/line-height on every text element (theme forces div/p/li to #333 14px); publish date sets `/YYYY/MM/DD/`; PM Clear Cache. FAQ schema source is per store: RC = PM "FAQ Schema" box (our JSON-LD is stripped, Val adds schema); Weekley = FAQPage in our @graph, box EMPTY.
+- **PixelMotion** (`pixel-motion.json`): our body owns exactly one H1 + visible breadcrumb; ONE line, no `<br>`, no `<style>`; inline color/size/weight/line-height on every text element (theme forces div/p/li to #333 14px); publish date sets `/YYYY/MM/DD/`; pictures go ONLY in the HTML, never in any "Upload image" box (featured, Facebook, Twitter; Sean 12/17); PM Clear Cache. FAQ schema source is per store: RC = PM "FAQ Schema" box (our JSON-LD is stripped, Val adds schema); Weekley = FAQPage in our @graph, box EMPTY.
 - **Dealer.com** (`dealer-com.json`): the CMS prints the title as H1, body starts at H2; one `<div>`, one line, exactly one JSON-LD script; paste into Desktop AND Mobile fields; SmartBlog adds its own Article schema (A-041).
 - **DealerOn** (`dealeron.json`): title prints as H1, body starts at H2; inline styles only (no `<style>` block); HTML/source view; every blog has a content image with alt + pixel width/height; Moses: links, images and schema only on www.mosesmeansmore.com, house colours + breadcrumb; McHugh JSON-LD survival unverified.
 - **WordPress / Divi** (`wordpress-divi.json`): title prints as H1; one Custom HTML block; `<style>` block allowed for KBW (Editor has no site CSS); Rank Math snippet for meta. SIP and Logan: confirm the builder on the first job.
@@ -45,7 +45,7 @@ J Turner (ads only) and Northside (prospect) have no site work here. A new store
 python3 tools/review_check.py reviews/<slug>/ --fix-sha   # after a deliberate body change
 python3 tools/review_check.py reviews/<slug>/              # must say PASS
 ```
-It runs `tools/paste_gate.py` with the store's CMS, the store's JSON-LD and FAQ policy, brand and link-host rules, the standards record and the meta pack (focus keyphrase, meta title under 60, description 140-155, 10-15 keywords, OG title under 65, OG description 120-160, OG image).
+It runs `tools/paste_gate.py` with the store's CMS, the store's JSON-LD and FAQ policy, brand and link-host rules, the standards record and the meta pack (focus keyphrase, meta title under 60, description 140-155, 10-15 keywords, OG title under 65, OG description 120-160, OG image except on PixelMotion).
 The review page (`review-kit/`) shows the CMS-saved approximation: CMS-printed H1, theme defaults, stripped JSON-LD or CSS per store, and the paste panel with every meta box. It is an approximation: confirm on the live page, then log the result in the standards file.
 
 ## 5. Workflow and PRs

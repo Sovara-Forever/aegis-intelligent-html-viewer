@@ -40,7 +40,8 @@
   add('Meta keywords',p.meta_keywords,null,'Comma list.',[10,15]);
   add('Facebook / OG title',p.og_title,64,'Under 65 characters.');
   add('Facebook / OG description',p.og_description,[120,160]);
-  add('Facebook / OG image URL',p.og_image,null,'Site-hosted image. Paste into the FB image box (and Twitter image where the CMS has one).');
+  if(meta.cms_rules==='pixel-motion'){ if(p.og_image) add('Image (HTML only)',p.og_image,null,'PixelMotion (Sean 12/17): pictures go only in the HTML body. Leave every "Upload image" box empty, including Facebook and Twitter image.'); }
+  else add('Facebook / OG image URL',p.og_image,null,'Site-hosted image. Paste into the FB image box (and Twitter image where the CMS has one).');
   add('Twitter title',p.twitter_title,64);
   add('Twitter description',p.twitter_description,[120,160]);
   add('Facebook keywords (comma-separated)',p.og_keywords,null);
