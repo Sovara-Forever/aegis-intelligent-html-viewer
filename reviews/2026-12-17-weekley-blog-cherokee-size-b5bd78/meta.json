@@ -7,17 +7,17 @@
  "cms": "Pixel Motion",
  "cms_rules": "pixel-motion",
  "post_id": "new post",
- "live_url": "https://www.weekleychryslerdodgejeep.com/2026/12/18/jeep-cherokee-vs-grand-cherokee-size-butler-oh/",
- "sha256": "4fdea363827358d719f9f27d6b8e9b97af0e458ffe987e6583b097f8a4c04fd5",
+ "live_url": "https://www.weekleychryslerdodgejeep.com/2026/12/17/jeep-cherokee-vs-grand-cherokee-size-butler-oh/",
+ "sha256": "53f863283f9ac9ede7a771a0852af1a8ce3aac5d11ee6922f9381246dd3d98ed",
  "created": "2026-12-17",
  "status": "tested",
  "side_by_side": false,
  "paste": {
-  "status_note": "New companion post to the 2027 hub. Size numbers from the Stellantis media spec sheets (2027 Grand Cherokee, 2026 Cherokee) and jeep.com (Grand Cherokee L cargo). URL assumes a Dec 18, 2026 publish date: rebuild with the real date if it publishes another day.",
+  "status_note": "New companion post to the 2027 hub. Size numbers from the Stellantis media spec sheets (2027 Grand Cherokee, 2026 Cherokee) and jeep.com (Grand Cherokee L cargo). URL assumes a Dec 17, 2026 publish date: rebuild with the real date if it publishes another day.",
   "post_title": "Jeep Cherokee vs Grand Cherokee Size",
   "slug": "jeep-cherokee-vs-grand-cherokee-size-butler-oh",
-  "publish_date": "2026-12-18 (assumed)",
-  "expected_url": "https://www.weekleychryslerdodgejeep.com/2026/12/18/jeep-cherokee-vs-grand-cherokee-size-butler-oh/",
+  "publish_date": "2026-12-17",
+  "expected_url": "https://www.weekleychryslerdodgejeep.com/2026/12/17/jeep-cherokee-vs-grand-cherokee-size-butler-oh/",
   "meta_title": "Jeep Cherokee vs Grand Cherokee Size: 2027 Chart | Weekley",
   "meta_description": "Grand Cherokee is 5.4 in longer and 3.3 in taller than the Cherokee, with 4.1 cu ft more cargo. Garage, car-seat, cargo and towing fit, from Jeep specs.",
   "og_title": "Cherokee or Grand Cherokee: Which Jeep Fits Your Garage?",
@@ -36,7 +36,7 @@
    },
    {
     "q": "Which one fits better in a garage?",
-    "a": "The Cherokee, by a little. It is 5.4 inches shorter and 3.3 inches lower. With the mirrors out, the two are only 1 inch apart in width (84.6 vs 83.6 inches), so measure your door and the space in front of the car, not just the width."
+    "a": "The Cherokee, by a little. It is 5.4 inches shorter and 3.3 inches lower. With the mirrors out, the two are only 1 inch apart in width (84.6 vs 83.6 inches), so measure your door and the space in front of the car, as well as the width."
    },
    {
     "q": "Which one is easier to park and turn around?",
@@ -60,7 +60,7 @@
    "Set the slug to jeep-cherokee-vs-grand-cherokee-size-butler-oh",
    "Add one Custom HTML block and paste the body (one line, between the PASTE-BODY markers)",
    "Yoast panel: focus keyphrase, SEO title, meta description; Meta SEO/FB fields from this meta; featured image Comparison-LP-2.jpg",
-   "Publish on Dec 18 (or tell Alpha the real date so the URL and schema dates get rebuilt), then PM Clear Cache",
+   "Publish on Dec 17, then PM Clear Cache",
    "Open the live URL: one H1, breadcrumb under it, size table fits on a phone, link to the hub works",
    "Tell Alpha 'I published the size blog'"
   ],
