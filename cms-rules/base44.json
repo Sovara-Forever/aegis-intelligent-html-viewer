@@ -45,7 +45,9 @@
       "site": "https://j3roofingwv.com",
       "contact": "/contact",
       "phone": "(304) 397-0550",
-      "json_ld": "none"
+      "json_ld": "none",
+      "standards": "client-standards/j3-roofing.md",
+      "standards_note": "Path in the project folder (/mnt/project-files/), NOT in this public repo. Read it before any work for this store (PS-17); update it in the same turn when a fact is learned."
     }
   },
   "verified": {
@@ -63,5 +65,6 @@
   ],
   "content_rules": {
     "first_headline_must_not_repeat_title": true
-  }
+  },
+  "prints_title_h1": true
 }

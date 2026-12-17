@@ -1,7 +1,7 @@
 {
   "id": "dealeron",
   "label": "DealerOn",
-  "cms_notes": "DealerOn CMS. The post title prints as the H1, so the body starts at H2. Verified 2026-11-28 on a live Moses post (P-005): divs, inline styles and H2s are kept. The old 'H2 locks to the viewport on scroll' bug is NOT confirmed: keep H2s and check the live page on scroll. Tables not tested yet.",
+  "cms_notes": "DealerOn CMS. The post title prints as the H1, so the body starts at H2. Verified 2026-11-28 on a live Moses post (P-005): divs, inline styles and H2s are kept. The old 'H2 locks to the viewport on scroll' bug is NOT confirmed: keep H2s and check the live page on scroll. Tables not tested yet. JSON-LD in the body: kept on Moses (A-006, 12/13); unverified on McHugh, so the CMS default preview still strips it.",
   "forbidden_tags": [
     "h1",
     "script",
@@ -72,11 +72,24 @@
       "allowed_link_hosts": [
         "www.mosesmeansmore.com"
       ],
-      "allowed_link_hosts_note": "Sean 12/13: Moses AutoMall = Cadillac, GM and Nissan franchise stores plus pre-owned. Every link, image, author headshot and schema URL lives on mosesmeansmore.com (never moses-cadillac.com, moseshuntingtongm.com or moses-nissan.com). Brand colours may follow the store (Cadillac red is fine)."
+      "allowed_link_hosts_note": "Sean 12/13: Moses AutoMall = Cadillac, GM and Nissan franchise stores plus pre-owned. Every link, image, author headshot and schema URL lives on mosesmeansmore.com (never moses-cadillac.com, moseshuntingtongm.com or moses-nissan.com). Brand colours may follow the store (Cadillac red is fine).",
+      "site": "https://www.mosesmeansmore.com",
+      "standards": "client-standards/moses-automall.md",
+      "standards_note": "Path in the project folder (/mnt/project-files/), NOT in this public repo. Read it before any work for this store (PS-17); update it in the same turn when a fact is learned.",
+      "render_rules": {
+        "strip_json_ld": false,
+        "notes": "Verified 12/13: the live A-006 post kept our @graph, so the preview keeps it too."
+      }
     },
     "mchugh": {
       "label": "McHugh CDJR",
-      "json_ld": "unverified"
+      "json_ld": "unverified",
+      "site": "https://www.mchughdodgejeep.com",
+      "phone": "(740) 453-0663",
+      "blog_url": "/blog/<slug>",
+      "standards": "client-standards/mchugh-cdjr.md",
+      "standards_note": "Path in the project folder (/mnt/project-files/), NOT in this public repo. Read it before any work for this store (PS-17); update it in the same turn when a fact is learned.",
+      "json_ld_note": "Unverified on McHugh: view source on the Draft and search ld+json, then set json_ld here."
     },
     "moses-cadillac": {
       "label": "Moses AutoMall Cadillac posts (published on mosesmeansmore.com/blog in Cadillac colours)",
@@ -123,7 +136,16 @@
         "www.mosesmeansmore.com"
       ],
       "allowed_link_hosts_note": "Sean 12/13: Cadillac posts live on www.mosesmeansmore.com/blog, not moses-cadillac.com. Links, images, headshots and schema URLs on mosesmeansmore.com only; Cadillac red #E5002D is allowed.",
-      "json_ld_note": "Same DealerOn site as stores.moses (A-006 live kept our JSON-LD)."
+      "json_ld_note": "Same DealerOn site as stores.moses (A-006 live kept our JSON-LD).",
+      "site": "https://www.mosesmeansmore.com",
+      "standards": "client-standards/moses-automall.md",
+      "standards_note": "Path in the project folder (/mnt/project-files/), NOT in this public repo. Read it before any work for this store (PS-17); update it in the same turn when a fact is learned.",
+      "render_rules": {
+        "strip_json_ld": false,
+        "notes": "Verified 12/13: the live A-006 post kept our @graph, so the preview keeps it too."
+      },
+      "phone": "304-782-0993 (Cadillac sales)",
+      "phone_note": "[ASSUMED] from the shipped Cadillac schema (Moses standards); confirm on the public site before quoting."
     }
   },
   "allowed_tags": [
@@ -149,9 +171,10 @@
       "McHugh A-023"
     ],
     "unverified": [
-      "JSON-LD in body",
+      "JSON-LD in body on McHugh (kept on Moses, 12/13)",
       "tables",
-      "H2 scroll behavior"
+      "H2 scroll behavior",
+      "<style> block (forbidden by the paste gate until proven)"
     ]
   },
   "paste_steps": [
@@ -184,5 +207,6 @@
       "enforced_from": "2026-12-13",
       "enforced_note": "FAIL for reviews created on or after this date; WARN for older ones."
     }
-  }
+  },
+  "prints_title_h1": true
 }

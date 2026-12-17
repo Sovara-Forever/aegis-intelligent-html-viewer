@@ -22,9 +22,15 @@
     h=stripCss(h,rules.strip_css); if(rules.wpautop) h=autop(h); return texturize(h,rules.wptexturize);}
   const saved=cmsSave(raw);
   const flags=(rules.flag_tags||[]).filter(t=>new RegExp('<'+t+'\\b','i').test(raw));
-  $('rules').textContent='Rules: '+cms.label+(meta.store?' / '+meta.store:'')+(rules.strip_css&&rules.strip_css.length?' · strips '+rules.strip_css.join(', '):'')+(rules.strip_json_ld?' · strips JSON-LD':'')+(flags.length?' · FLAG: '+flags.join(','):'');
-  const wrap=b=>'<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><base target="_blank"><style>body{margin:0;padding:12px;font-family:Arial,sans-serif;color:#111}img{max-width:100%;height:auto}</style></head><body>'+b+'</body></html>';
-  let mode='saved'; const render=()=>{const d=wrap(mode==='saved'?saved:raw); $('desk').srcdoc=d; $('phone').srcdoc=d; $('mode').textContent='Showing: '+(mode==='saved'?'CMS-saved (approx.)':'Raw paste')+' · switch';};
+  const so=(cms.stores||{})[meta.store]||{}, pth=('prints_title_h1' in so)?so.prints_title_h1:cms.prints_title_h1;
+  $('rules').textContent='Rules: '+cms.label+(meta.store?' / '+meta.store:'')+(rules.strip_css&&rules.strip_css.length?' · strips '+rules.strip_css.join(', '):'')+(rules.strip_json_ld?' · strips JSON-LD':'')+
+    (so.json_ld?' · JSON-LD: '+so.json_ld:'')+(so.faq_schema?' · FAQPage from: '+(so.faq_schema==='pm-box'?'PM FAQ Schema box':'our @graph (box empty)'):'')+
+    (pth?' · CMS prints the title as H1'+(pth==='unverified'?' (unverified for this store)':''):'')+(flags.length?' · FLAG: '+flags.join(','):'')+(so.standards?' · Read first: '+so.standards+' (project folder)':'');
+  // CMS-saved view (12/17): CMSs that print the post title get it shown as the H1 above the body, so a hero that repeats it
+  // (O-13) is visible; preview_css applies theme defaults the body must override inline (PM: div/p/li #333 14px).
+  const ttl=(meta.paste&&meta.paste.post_title&&pth)?'<h1 style="font-size:30px;line-height:1.2;margin:0 0 14px;color:#111;font-family:Arial,sans-serif" title="Printed by the CMS, not part of the paste">'+(pth==='unverified'?'<span style="font-size:12px;background:#fff3c4;padding:2px 6px;margin-right:8px;vertical-align:middle">CMS H1 unverified</span>':'')+''+meta.paste.post_title.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</h1>':'';
+  const wrap=(b,sv)=>'<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><base target="_blank"><style>body{margin:0;padding:12px;font-family:Arial,sans-serif;color:#111}img{max-width:100%;height:auto}'+(sv&&rules.preview_css?rules.preview_css:'')+'</style></head><body>'+(sv?ttl:'')+b+'</body></html>';
+  let mode='saved'; const render=()=>{const d=wrap(mode==='saved'?saved:raw,mode==='saved'); $('desk').srcdoc=d; $('phone').srcdoc=d; $('mode').textContent='Showing: '+(mode==='saved'?'CMS-saved (approx.)':'Raw paste')+' · switch';};
   $('mode').onclick=()=>{mode=mode==='saved'?'raw':'saved';render();};
   const fit=()=>{const w=$('desk-wrap').clientWidth; document.documentElement.style.setProperty('--s',Math.min(1,w/1280));}; addEventListener('resize',fit); fit(); render();
   const md=await (await fetch('notes.md',{cache:'no-store'})).text(); $('notes').innerHTML=mdToHtml(md);
@@ -48,7 +54,7 @@
       mine.forEach(t=>{if(t.c){const s=doc.createElement('mark');s.setAttribute('style',css);s.textContent=t.x;f.appendChild(s);}else f.appendChild(doc.createTextNode(t.x));}); node.parentNode.replaceChild(f,node);});
     paint(A,na,ta,'background:#ffd6d6;text-decoration:line-through'); paint(B,nb,tb,'background:#c9f7d2');
     document.getElementById('dstat').textContent='+'+add+' / −'+del+' words';
-    sec.querySelectorAll('iframe').forEach(f=>{f.srcdoc=wrap((f.dataset.k==='live'?A:B).body.innerHTML); if(f.dataset.w==='390'){f.style.width='390px';}});
+    sec.querySelectorAll('iframe').forEach(f=>{f.srcdoc=wrap((f.dataset.k==='live'?A:B).body.innerHTML,false); if(f.dataset.w==='390'){f.style.width='390px';}});
   }
   // Preview-first layout (Sean, 12/9): previews on top; everything Sean uses to enter the page goes in one closed drop-down below.
   (function(){ const main=document.querySelector('main'); if(!main||$('team')) return;

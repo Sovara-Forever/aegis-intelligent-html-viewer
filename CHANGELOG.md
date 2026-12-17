@@ -2,6 +2,18 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-17: Client standards first, per-store CMS rules, sharper previews (PS-17, Sean 12/17)
+
+- Rule (Sean 12/17): every account's read-first standards file (`/mnt/project-files/client-standards/<client>.md`) is read before any work and updated in the same turn when a fact is learned. New `CLAUDE.md` carries it into this repo with the store -> CMS -> standards map; `docs/AGENT_RULES.md` O-14 and `docs/NICKY_PR_GUIDE.md` step 1 say the same. The files stay in the project folder: the repo is public.
+- `cms-rules/*.json`: every store names its `standards` file, plus `site` and `phone` where public. Each CMS says whether it `prints_title_h1` (SIP and Logan: unverified, labelled in the preview). O-4 now records DealerOn JSON-LD per store.
+- PixelMotion: FAQ schema source is per store (`faq_schema`): RC = PM "FAQ Schema" box, Weekley = our @graph with the box EMPTY (settled 12/17; the old CMS-wide rule told Weekley the opposite). Store-specific `paste_steps` for RC and Weekley. The meta-box step now lists Twitter fields and both images, and the live check views source for them (12/17 Weekley boxes were crossed).
+- DealerOn: Moses and Moses Cadillac previews keep JSON-LD (verified live 12/13); McHugh stays "unverified". Dealer.com: `img` noted as unverified.
+- `tools/paste_gate.py`: PixelMotion now FAILs `<style>`, `<br>`, more than one line (WARN for reviews created before 2026-11-28, when O-9 started) and anything but exactly one H1. DealerOn FAILs a `<style>` block. All CMSs FAIL a non-JSON-LD `<script>` or more than one FAQPage (O-5). The hero rule is labelled O-13 only, here and in the 12/12 CHANGELOG heading (PS-17 now names the standards rule).
+- `tools/review_check.py`: standards record in `meta.json` (`standards.file` + `standards.read`), FAQ source per store, and the meta pack from the standards files (focus keyphrase, meta title under 60, description 140-155, 10-15 keywords, OG title under 65, OG description 120-160, OG image). Missing items FAIL from 2026-12-18 and WARN before; lengths WARN.
+- Preview (`review-kit/`): the CMS-saved view shows the CMS-printed H1 (Dealer.com, DealerOn, WordPress, Base44) so a repeated hero is visible, and applies the PM theme default (#333 14px) so missing inline styles show. The rules line names the JSON-LD policy, FAQ source and standards file. The paste panel adds focus keyphrase, OG image, Twitter title and description, keyword count and the standards' length ranges, and its FAQ note follows the store.
+- PixelMotion images (Sean 12/17): every picture is an image URL in the HTML. Never use any "Upload image" box (featured, Facebook/OG, Twitter). Paste steps and the panel say so. The meta pack doesn't ask PixelMotion for an OG image, and an empty FB image box is expected, not a fault.
+- No review changed status: the same 12 folders fail as before this change (all for pre-existing reasons).
+
 ## 2026-12-13: DealerOn image rule (Sean 12/13)
 
 - Rule: every DealerOn blog needs at least one content picture (byline headshots don't count). Every `<img>` needs alt text plus whole-number `width` and `height`, and gets the responsive style `width:100%;max-width:<w>px;height:auto;aspect-ratio:<w>/<h>;object-fit:cover`. DealerOn Media inserts only src and alt (as seen on the live Pathfinder guide), so add the size in Source view.
@@ -102,7 +114,7 @@ Changes to this repo, newest first. One entry per change set so Val and Sean can
 - `docs/AGENT_RULES.md` connector table points to both.
 - Existing reviews the checker flags (not changed here): sha256 mismatch on J3 freeze-thaw and shingle-vs-metal (body edited 12/11 without a new hash); 3 October reviews predate the markers; hero repeats on 10 reviews (O-13); open owner claims on J3 Dec 16/21/28.
 
-## 2026-12-12: Hero must not repeat the page title (O-13, PS-17)
+## 2026-12-12: Hero must not repeat the page title (O-13)
 
 - `tools/paste_gate.py`: new check on every CMS. The first big headline in the body (an `<h2>`, or a p/div/h2 styled 20px or larger) fails when it repeats the page title, in full (80%+ of its words) or up to its colon. Title comes from `--title "..."` or `meta.json` `paste.post_title` beside the file; without one the check is skipped and says so.
 - `cms-rules/*.json`: `content_rules.first_headline_must_not_repeat_title: true`; the paste-gate step names the new check.
