@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13",
+  "generated": "2026-12-17",
   "statuses": [
     "draft",
     "tested",
@@ -367,6 +367,26 @@
       "status": "draft",
       "side_by_side": false,
       "url": "https://sovara-forever.github.io/aegis-intelligent-html-viewer/reviews/2026-12-30-moses-cadillac-top-in-stock-33dc5c/"
+    },
+    {
+      "slug": "2026-12-17-weekley-gc-vs-cherokee-2027-4af71f",
+      "client": "Weekley CDJR",
+      "store": "weekley",
+      "page_id": "comparison page (live, slug now 2027)",
+      "date": "2026-12-17",
+      "status": "tested",
+      "side_by_side": false,
+      "url": "https://sovara-forever.github.io/aegis-intelligent-html-viewer/reviews/2026-12-17-weekley-gc-vs-cherokee-2027-4af71f/"
+    },
+    {
+      "slug": "2026-12-17-weekley-blog-cherokee-size-b5bd78",
+      "client": "Weekley CDJR",
+      "store": "weekley",
+      "page_id": "new post",
+      "date": "2026-12-17",
+      "status": "tested",
+      "side_by_side": false,
+      "url": "https://sovara-forever.github.io/aegis-intelligent-html-viewer/reviews/2026-12-17-weekley-blog-cherokee-size-b5bd78/"
     }
   ]
 }

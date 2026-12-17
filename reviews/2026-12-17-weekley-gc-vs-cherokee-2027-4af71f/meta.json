@@ -1,0 +1,70 @@
+{
+ "slug": "2026-12-17-weekley-gc-vs-cherokee-2027-4af71f",
+ "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+ "title": "Weekley 2027 Grand Cherokee vs Cherokee hub (Butler OH), Dec 17",
+ "store": "weekley",
+ "store_label": "Weekley CDJR",
+ "cms": "Pixel Motion",
+ "cms_rules": "pixel-motion",
+ "post_id": "comparison page (live, slug now 2027)",
+ "live_url": "https://www.weekleychryslerdodgejeep.com/2027-jeep-grand-cherokee-vs-cherokee-comparison/",
+ "sha256": "972151d351b39cfbf53f0c655cf11d418c91194adc6667beb480b86fdb92f119",
+ "created": "2026-12-17",
+ "status": "tested",
+ "side_by_side": false,
+ "paste": {
+  "status_note": "Hub rebuild on the 2027 URL. Schema @ids and breadcrumb now use the 2027 slug. Old /2026-.../ URL currently redirects to the homepage: 301 requested from PixelMotion support.",
+  "post_title": "2027 Jeep Grand Cherokee vs 2027 Jeep Cherokee in Butler, OH",
+  "slug": "2027-jeep-grand-cherokee-vs-cherokee-comparison",
+  "publish_date": "keep",
+  "expected_url": "https://www.weekleychryslerdodgejeep.com/2027-jeep-grand-cherokee-vs-cherokee-comparison/",
+  "meta_title": "Jeep Grand Cherokee vs Cherokee 2027 | Weekley CDJR Butler",
+  "meta_description": "Compare the 2027 Jeep Grand Cherokee vs Cherokee hybrid: towing, mpg, 4x4, trims and prices, plus real drive times from Butler, Mansfield and Ashland.",
+  "og_title": "2027 Jeep Grand Cherokee vs Cherokee: Which One Fits Your Drive?",
+  "og_description": "Towing 6,200 lb or 37 mpg hybrid? See the 2027 Grand Cherokee and Cherokee side by side, then drive both at Weekley in Butler, OH.",
+  "meta_keywords": "jeep grand cherokee vs cherokee, jeep cherokee vs grand cherokee, 2027 jeep grand cherokee vs cherokee, 2027 jeep grand cherokee, 2027 jeep cherokee, jeep cherokee hybrid, jeep grand cherokee towing capacity, jeep cherokee trailhawk, jeep dealer butler ohio, jeep dealer near mansfield ohio, weekley cdjr",
+  "focus_keyphrase": "jeep grand cherokee vs cherokee",
+  "og_image": "https://www.weekleychryslerdodgejeep.com/wp-content/uploads/2026/07/Comparison-LP-2.jpg",
+  "faq": [
+   {
+    "q": "What is new on the 2027 Grand Cherokee?",
+    "a": "Three new trims (Laredo Upland, Trailhawk and Overland), a new Gen IV automatic, and a 10.1-inch touchscreen standard on Laredo and Laredo X. The 324 hp Hurricane 4 Turbo is standard from Laredo Altitude up."
+   },
+   {
+    "q": "Does the 2027 Grand Cherokee still have a V6?",
+    "a": "Yes. The 3.6L V6 (293 hp) stays standard on Laredo and Laredo X. Every other trim uses the 2.0L Hurricane 4 Turbo."
+   },
+   {
+    "q": "How much can each one tow?",
+    "a": "The Grand Cherokee tows up to 6,200 lb when properly equipped, with either engine. The Cherokee tows up to 3,500 lb."
+   },
+   {
+    "q": "Is the 2027 Cherokee a hybrid?",
+    "a": "Yes. Every Cherokee uses a turbocharged hybrid with 210 hp and 230 lb-ft. Jeep rates it at up to 37 mpg combined; the new Trailhawk is rated 31 mpg combined."
+   },
+   {
+    "q": "Are both 4x4 for Ohio winters?",
+    "a": "Yes. Jeep Active Drive I 4x4 is standard on every Cherokee, and the Grand Cherokee offers Quadra-Trac I or Quadra-Trac II depending on trim."
+   },
+   {
+    "q": "What is the difference between the Cherokee and the Cherokee Trailhawk?",
+    "a": "The 2027 Trailhawk adds a 1-inch lift, a two-speed transfer case with low range, a locking rear axle, all-terrain tires and steel skid plates. It starts at $46,620 including destination."
+   },
+   {
+    "q": "Where can I drive both back to back?",
+    "a": "At Weekley Chrysler Dodge Jeep Ram, 50 Main St in Butler, about 23 minutes from Mansfield. Call (419) 883-2461 and we will have both ready."
+   }
+  ],
+  "steps": [
+   "PixelMotion > Pages > the comparison page > content block, Text tab only",
+   "Select all and replace with the paste body (one line, everything between the PASTE-BODY markers)",
+   "Meta SEO: SEO title, meta description, keywords, FB title, FB description, FB image = Comparison-LP-2.jpg",
+   "Update, then PM Clear Cache",
+   "Open the live URL: one H1, chips jump to sections, spec table fits on a phone; view source shows the 2027 title",
+   "Tell Alpha 'I pasted the hub'"
+  ],
+  "keyword_basis": "Treg DataForSEO Labs, US, 12/17/2026: jeep grand cherokee vs cherokee 590/mo (720 Aug-Nov, CPC $6.21), jeep grand cherokee size 480, jeep cherokee vs grand cherokee size 110, 2026 cherokee vs grand cherokee 40, jeep grand cherokee trim levels 2,900. Google AI Mode (Mansfield) answer leads with towing, 37 mpg, standard 4x4, price and 2 vs 3 rows, then asks about passengers, car seats, cargo and towing.",
+  "twitter_title": "2027 Jeep Grand Cherokee vs Cherokee: Which One Fits Your Drive?",
+  "twitter_description": "Towing 6,200 lb or 37 mpg hybrid? See the 2027 Grand Cherokee and Cherokee side by side, then drive both at Weekley in Butler, OH."
+ }
+}
