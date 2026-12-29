@@ -8,7 +8,7 @@
 - Sizes are in px. The live site has a 10px root font, so the rem sizes in the December 13 post show as 8 to 11px text.
 - Photos are the number 3 gallery photos. Photo 1 on Cadillac listings carries a moses-cadillac.com banner, which breaks the one-site rule.
 - Photos belong to two in-stock vehicles. If either sells and the photo stops loading, swap in another number 3 photo.
-- 2026-12-28 evening rewrite (Sean): every section expanded with local research. Written by Jason Moses (Owner, per Sean; the staff page says President), reviewed by Eric Bodmer (GMC Sales Manager). Phone is the main line, 304-736-5291.
+- 2026-12-28 evening rewrite (Sean): every section expanded with local research. Written by Jason Moses (President, as on the staff page), reviewed by Eric Bodmer (GMC Sales Manager). Phone is the main line, 304-736-5291.
 - Drive times: OpenStreetMap routing from the coordinates in the site's own metadata, no traffic, rounded up.
 - I-64 work: WSAZ, April and October 2026. Recheck when the Barboursville section opens.
 - Charging: U.S. Department of Energy station list. The Huntington Supercharger is listed as Tesla-only.
