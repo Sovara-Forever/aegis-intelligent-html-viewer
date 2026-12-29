@@ -1,0 +1,75 @@
+{
+ "slug": "2026-12-30-moses-cadillac-2027-xt5-a41c7e",
+ "repo": "Sovara-Forever/aegis-intelligent-html-viewer",
+ "title": "Is There a 2027 Cadillac XT5? Your 2026, 2027 and 2028 Choices in Huntington, WV",
+ "store": "moses-cadillac",
+ "store_label": "Moses AutoMall (Cadillac posts on mosesmeansmore.com)",
+ "cms": "DealerOn",
+ "cms_rules": "dealeron",
+ "post_id": "new (not pasted)",
+ "sha256": "4a6687ea4a5ff48ce9cf79b7644cfac306156e2a4920b0b8a3917a7b0874b1ab",
+ "created": "2026-12-28",
+ "status": "tested",
+ "standards": {
+  "file": "client-standards/moses-automall.md",
+  "read": "2026-12-28"
+ },
+ "paste": {
+  "post_title": "Is There a 2027 Cadillac XT5? Your 2026, 2027 and 2028 Choices in Huntington, WV",
+  "slug": "2027-cadillac-xt5-huntington-wv",
+  "publish_date": "2026-12-28",
+  "expected_url": "https://www.mosesmeansmore.com/blog/2027-cadillac-xt5-huntington-wv",
+  "category": "Huntington Cadillac Dealer",
+  "focus_keyphrase": "2027 Cadillac XT5",
+  "meta_title": "2027 Cadillac XT5: Buy, Wait or Go 2028? | Huntington, WV",
+  "meta_description": "No 2027 Cadillac XT5 is expected. See what Cadillac has said, when the redesigned XT5 is due, and which 2026 and 2027 models to shop in Huntington, WV.",
+  "meta_keywords": "2027 cadillac xt5, 2026 cadillac xt5, 2028 cadillac xt5, 2027 cadillac xt5 release date, is cadillac discontinuing the xt5, 2027 cadillac ct5, 2027 cadillac lineup, 2027 cadillac lyriq, 2027 cadillac optiq, 2027 cadillac escalade, cadillac dealer huntington wv, moses cadillac",
+  "og_title": "Is There a 2027 Cadillac XT5? What to Buy Now",
+  "og_description": "No 2027 XT5 is expected. See what Cadillac has confirmed, when the redesign is due, and which Cadillacs you can shop now in Huntington, WV.",
+  "og_image": "https://www.mosesmeansmore.com/inventoryphotos/10278/1gyknhrs2tz123855/ip/3.jpg?bg-color=FFFFFF&width=600",
+  "facecard_image": "https://www.mosesmeansmore.com/inventoryphotos/10278/1gyknhrs2tz123855/ip/3.jpg?bg-color=FFFFFF&width=600",
+  "facecard_alt": "White 2026 Cadillac XT5 Sport in the showroom at Moses AutoMall in Huntington, WV",
+  "faq": [
+   {
+    "q": "Will there be a 2027 Cadillac XT5?",
+    "a": "None is expected. GM Authority reported in June 2026 that Cadillac will skip the 2027 model year for the XT5. Cadillac has said the next-generation XT5 launches in 2027, and it is reported to be sold as a 2028 model."
+   },
+   {
+    "q": "When does the redesigned Cadillac XT5 come out?",
+    "a": "Cadillac says 2027. In 2025 it told MotorTrend to expect the second half of 2027, and in July 2026 GM said its next gas launches begin in spring 2027. No exact XT5 on-sale date, engines, fuel economy or prices have been announced."
+   },
+   {
+    "q": "Is Cadillac discontinuing the XT5?",
+    "a": "The current design is ending and the name is staying. Cadillac has confirmed a next-generation gas XT5, along with a new CT5 and the return of the XT6."
+   },
+   {
+    "q": "Is there a 2027 Cadillac CT5?",
+    "a": "None is expected either. The current CT5 is reported to end with the 2026 model year. Cadillac has confirmed a next-generation gas CT5 and has not announced a date for it. We listed eight 2026 CT5 Sport and Premium Luxury sedans on December 28, 2026, all with all-wheel drive."
+   },
+   {
+    "q": "Should I buy a 2026 XT5 or wait for the 2028?",
+    "a": "Buy a 2026 if you need an SUV before the redesign arrives or want the available V6. Wait if your current vehicle can go another year or longer and you want the new design."
+   },
+   {
+    "q": "Should I choose the XT5 turbo or the V6?",
+    "a": "Choose the V6 if you tow, carry a full load or climb hills often. Choose the 2.0L turbo if fuel economy matters more. With all-wheel drive, the turbo is rated at 21 city and 27 highway mpg, and the V6 at 18 city and 26 highway."
+   },
+   {
+    "q": "How far is Moses AutoMall from Ashland, Ironton and Charleston?",
+    "a": "Without traffic, plan on about 30 minutes from downtown Ashland, about 35 minutes from Ironton and about 50 minutes from downtown Charleston. We are at 3301 US Rt 60 in Huntington, a short drive from I-64."
+   },
+   {
+    "q": "Can a 2027 LYRIQ or OPTIQ use the Tesla Supercharger in Huntington?",
+    "a": "Do not plan on it today. Both have the matching NACS port, but the Supercharger on 18th Street West is listed as Tesla-only. Check the Tesla app before you drive there. Moses AutoMall is listed with two public DC fast-charging ports, and a 2027 LYRIQ or OPTIQ needs a GM-approved adapter to use them."
+   }
+  ],
+  "steps": [
+   "mosesmeansmore.com DealerOn > Blog > New post, category Huntington Cadillac Dealer",
+   "Title = post_title (DealerOn prints it as the H1)",
+   "Source/code view: paste everything between the PASTE-BODY markers",
+   "Fill slug, meta title, meta description, keywords and OG fields from this meta; upload the facecard (use a photo without the moses-cadillac.com banner)",
+   "Check the two photos still load (they belong to stock C26095 and C27005 and can disappear after a sale)",
+   "Publish, then tell Alpha 'I pasted this row' for the live check"
+  ]
+ }
+}
