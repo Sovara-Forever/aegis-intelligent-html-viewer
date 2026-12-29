@@ -130,6 +130,20 @@ try:
                     errs.append(msg)
                 else:
                     notes.append('WARN (older review, rule from %s): %s' % (img_rule.get('enforced_from'), msg))
+        # Excerpt-first (Sean 12/13, DealerOn): the blog list shows the first body text, so it must be the lead sentence.
+        ex_rule = (cms.get('content_rules') or {}).get('excerpt_first')
+        if ex_rule:
+            import html as _html
+            vis = re.sub(r'<script[\s\S]*?</script>', '', body)
+            pm = re.search(r'<p\b[^>]*>([\s\S]*?)</p>', vis, re.I)
+            before = _html.unescape(re.sub(r'<[^>]+>', ' ', vis[:pm.start()] if pm else vis)).strip()
+            lead = _html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', pm.group(1)))).strip() if pm else ''
+            if before or len(lead) < 60 or lead[-1:] not in '.?!':
+                msg = 'excerpt: the body must open with the lead sentence (DealerOn shows the first text in the blog list); it opens with "%s" (run tools/excerpt_first.py)' % ((before or lead)[:60])
+                if (meta.get('created') or '') >= ex_rule.get('enforced_from', ''):
+                    errs.append(msg)
+                else:
+                    notes.append('WARN: ' + msg)
 except FileNotFoundError:
     errs.append('cms-rules/%s.json does not exist (meta.cms_rules)' % meta.get('cms_rules'))
 except Exception as e:

@@ -183,6 +183,11 @@
       "host": "src must be on the store's allowed_link_hosts",
       "enforced_from": "2026-12-13",
       "enforced_note": "FAIL for reviews created on or after this date; WARN for older ones."
+    },
+    "excerpt_first": {
+      "rule": "Sean 12/13: DealerOn has no excerpt field; the blog list shows the first text of the body. The body must open with the lead paragraph (a full sentence, 60+ characters). Byline/date lines, KPIs and the visible breadcrumb come after it; the breadcrumb sits at the end of the body (DealerOn prints its own Blog / category crumb above the title, and the BreadcrumbList stays in the JSON-LD).",
+      "tool": "tools/excerpt_first.py",
+      "enforced_from": "2026-12-13"
     }
   }
 }

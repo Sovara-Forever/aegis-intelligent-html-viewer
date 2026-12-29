@@ -2,6 +2,14 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-13: DealerOn excerpt-first layout (Sean 12/13)
+
+- Why: DealerOn has no excerpt field. The blog list shows the first text of the body, so the live Cadillac Part 1 card opened with "Home › Blog › …" and the byline line.
+- `tools/excerpt_first.py` (new): puts the lead sentence first and the byline/date line after it, and moves the visible breadcrumb to the end of the body. DealerOn prints its own Blog / category crumb above the title, and the BreadcrumbList stays in the JSON-LD. It changes no words.
+- `tools/brand_restyle.py`: now adds the breadcrumb at the end of the body, not the top.
+- `tools/review_check.py` + `cms-rules/dealeron.json` content_rules.excerpt_first: FAIL (reviews created from 12/13; WARN before) if the body doesn't open with a lead sentence of 60+ characters.
+- Applied to all 8 Moses folders, and all pass. Live Cadillac Part 1 (A-092) needs a body re-paste. A-006 hasn't been re-pasted yet.
+
 ## 2026-12-13: DealerOn image rule (Sean 12/13)
 
 - Rule: every DealerOn blog needs at least one content picture (byline headshots don't count). Every `<img>` needs alt text plus whole-number `width` and `height`, and gets the responsive style `width:100%;max-width:<w>px;height:auto;aspect-ratio:<w>/<h>;object-fit:cover`. DealerOn Media inserts only src and alt (as seen on the live Pathfinder guide), so add the size in Source view.
