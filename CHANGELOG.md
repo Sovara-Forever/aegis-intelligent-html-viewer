@@ -2,6 +2,11 @@
 
 Changes to this repo, newest first. One entry per change set so Val and Sean can review them.
 
+## 2026-12-28: New Moses Cadillac post, "Is There a 2027 Cadillac XT5?"
+
+- New review folder `reviews/2026-12-30-moses-cadillac-2027-xt5-a41c7e/` (page, meta pack, notes). Nothing else on the site or in the tools changed.
+- All text sizes are in px. mosesmeansmore.com has a 10px root font, so rem sizes render at about 60% of the intended size.
+
 ## 2026-12-13: DealerOn image rule (Sean 12/13)
 
 - Rule: every DealerOn blog needs at least one content picture (byline headshots don't count). Every `<img>` needs alt text plus whole-number `width` and `height`, and gets the responsive style `width:100%;max-width:<w>px;height:auto;aspect-ratio:<w>/<h>;object-fit:cover`. DealerOn Media inserts only src and alt (as seen on the live Pathfinder guide), so add the size in Source view.
