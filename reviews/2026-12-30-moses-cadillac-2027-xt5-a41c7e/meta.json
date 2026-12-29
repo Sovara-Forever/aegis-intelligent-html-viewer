@@ -7,7 +7,7 @@
  "cms": "DealerOn",
  "cms_rules": "dealeron",
  "post_id": "new (not pasted)",
- "sha256": "fde3be93ff824fbdf599f8385f74a4f6343d4d6929df455b05beacce141421ed",
+ "sha256": "e192fe6f935efb3e8b540e8889d0ab11f2ae971f28ff0ff1d53251aa3743b97a",
  "created": "2026-12-28",
  "status": "tested",
  "standards": {
@@ -17,7 +17,7 @@
  "paste": {
   "post_title": "Is There a 2027 Cadillac XT5? Your 2026, 2027 and 2028 Choices in Huntington, WV",
   "slug": "2027-cadillac-xt5-huntington-wv",
-  "publish_date": "2026-12-30",
+  "publish_date": "2026-12-28",
   "expected_url": "https://www.mosesmeansmore.com/blog/2027-cadillac-xt5-huntington-wv",
   "category": "Huntington Cadillac Dealer",
   "focus_keyphrase": "2027 Cadillac XT5",
@@ -36,7 +36,7 @@
    },
    {
     "q": "When does the redesigned Cadillac XT5 come out?",
-    "a": "Cadillac says 2027. In 2025 it told MotorTrend to expect the second half of 2027, and in July 2026 GM said launches of its new gas Cadillacs begin in spring 2027. No exact XT5 on-sale date, engines, fuel economy or prices have been announced."
+    "a": "Cadillac says 2027. In 2025 it told MotorTrend to expect the second half of 2027, and in July 2026 GM said its next gas launches begin in spring 2027. No exact XT5 on-sale date, engines, fuel economy or prices have been announced."
    },
    {
     "q": "Is Cadillac discontinuing the XT5?",
@@ -44,11 +44,23 @@
    },
    {
     "q": "Is there a 2027 Cadillac CT5?",
-    "a": "None is expected either. The current CT5 is reported to end with the 2026 model year. Cadillac has confirmed a next-generation gas CT5 and has not announced a date for it."
+    "a": "None is expected either. The current CT5 is reported to end with the 2026 model year. Cadillac has confirmed a next-generation gas CT5 and has not announced a date for it. We listed eight 2026 CT5 Sport and Premium Luxury sedans on December 28, 2026, all with all-wheel drive."
    },
    {
     "q": "Should I buy a 2026 XT5 or wait for the 2028?",
     "a": "Buy a 2026 if you need an SUV before the redesign arrives or want the available V6. Wait if your current vehicle can go another year or longer and you want the new design."
+   },
+   {
+    "q": "Should I choose the XT5 turbo or the V6?",
+    "a": "Choose the V6 if you tow, carry a full load or climb hills often. Choose the 2.0L turbo if fuel economy matters more. With all-wheel drive, the turbo is rated at 21 city and 27 highway mpg, and the V6 at 18 city and 26 highway."
+   },
+   {
+    "q": "How far is Moses AutoMall from Ashland, Ironton and Charleston?",
+    "a": "Without traffic, plan on about 30 minutes from downtown Ashland, about 35 minutes from Ironton and about 50 minutes from downtown Charleston. We are at 3301 US Rt 60 in Huntington, a short drive from I-64."
+   },
+   {
+    "q": "Can a 2027 LYRIQ or OPTIQ use the Tesla Supercharger in Huntington?",
+    "a": "Do not plan on it today. Both have the matching NACS port, but the Supercharger on 18th Street West is listed as Tesla-only. Check the Tesla app before you drive there. Moses AutoMall is listed with two public DC fast-charging ports, and a 2027 LYRIQ or OPTIQ needs a GM-approved adapter to use them."
    }
   ],
   "steps": [

@@ -5,6 +5,7 @@ Changes to this repo, newest first. One entry per change set so Val and Sean can
 ## 2026-12-28: New Moses Cadillac post, "Is There a 2027 Cadillac XT5?"
 
 - New review folder `reviews/2026-12-30-moses-cadillac-2027-xt5-a41c7e/` (page, meta pack, notes). Nothing else on the site or in the tools changed.
+- Evening update (Sean): expanded with dated inventory, Tri-State drive times, I-64 work, charging, state taxes and owner feedback. Author is Jason Moses, reviewer is Eric Bodmer. Publish date moved to December 28.
 - All text sizes are in px. mosesmeansmore.com has a 10px root font, so rem sizes render at about 60% of the intended size.
 
 ## 2026-12-13: DealerOn image rule (Sean 12/13)
